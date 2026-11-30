@@ -6,5 +6,5 @@ Build output for [albums.siena.codes](https://albums.siena.codes): my album coll
 - `plays.json`: `captured`, `counts`, and `tracks`, my most played songs from Apple Music by play count; owned or not, these are listens, not the shelf.
 - `playlists.json`: hand-curated playlists over those songs, each with its tracks sorted by plays; Absolute Favorites is one of them.
 - `covers/<id>.jpg`: 300px cover per entry.
-- `index.html`: the grid.
+- `index.html`: the grid, with `y2k.css` and `y2k.js` from [y2k-ui](https://github.com/sienaguerrero/y2k-ui) beside it.
 - `playlists.html`: the playlists, one list at a time.
