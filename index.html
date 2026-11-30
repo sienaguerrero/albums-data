@@ -10,7 +10,8 @@
   * { box-sizing: border-box; }
   .page { max-width: 1240px; margin: 16px auto; padding: 0 16px; }
   .head { padding-bottom: 0; }
-  .head .y2k-tabs { margin-top: 14px; }
+  .head .formats { margin: 14px 0 12px; }
+  .formats small { font-size: inherit; font-weight: normal; color: var(--mute); }
   .logo-rec { --s: 36px; align-self: center; }
   .shelf-count { margin-left: auto; }
   .search { max-width: none; flex-wrap: wrap; gap: 8px; padding: 10px 16px 12px; border-top: 1px solid var(--silver); font-size: 12px; }
@@ -37,7 +38,7 @@
         <p class="y2k-tagline">every CD, record and download I own, on one shelf</p>
         <div class="y2k-lcd shelf-count">090<small>ON THE SHELF</small></div>
       </div>
-      <div class="y2k-tabs y2k-tabs-bevel" role="tablist" aria-label="Filter by format"><button type="button" class="y2k-tab" role="tab" data-value="all" aria-selected="true">All <span class="y2k-tab-count">90</span></button><button type="button" class="y2k-tab" role="tab" data-value="cd" aria-selected="false">CD <span class="y2k-tab-count">32</span></button><button type="button" class="y2k-tab" role="tab" data-value="vinyl" aria-selected="false">Vinyl <span class="y2k-tab-count">3</span></button><button type="button" class="y2k-tab" role="tab" data-value="digital" aria-selected="false">Digital <span class="y2k-tab-count">55</span></button></div>
+      <fieldset class="y2k-radios formats" aria-label="Filter by format"><label class="y2k-radio"><input type="radio" name="format" value="all" checked><span>All <small>90</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="cd"><span>CD <small>32</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="vinyl"><span>Vinyl <small>3</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="digital"><span>Digital <small>55</small></span></label></fieldset>
     </div>
     <form class="y2k-search-row search" role="search" onsubmit="return false">
       <label for="q"><b>Search the shelf:</b></label>
@@ -878,12 +879,12 @@
 </div>
 <div class="follower y2k-cd" id="follower" hidden></div>
 <script>
-  const tablist = document.querySelector(".y2k-tabs");
+  const formats = document.querySelector(".formats");
   const cards = document.querySelectorAll(".y2k-card");
   const q = document.getElementById("q");
   const hits = document.getElementById("hits");
   const empty = document.getElementById("empty");
-  let format = "all";
+  let format = formats.querySelector("input:checked").value;
   const apply = () => {
     const words = q.value.toLowerCase().split(/ +/).filter(Boolean);
     let shown = 0;
@@ -895,10 +896,11 @@
     hits.textContent = words.length ? `${shown} of ${cards.length}` : "";
     empty.classList.toggle("on", shown === 0);
   };
-  tablist.addEventListener("y2k:tab", e => {
-    format = e.detail.value;
+  formats.addEventListener("change", e => {
+    format = e.target.value;
     apply();
   });
+  if (format !== "all") apply();
   q.addEventListener("input", apply);
   document.getElementById("clear").addEventListener("click", () => { q.value = ""; apply(); q.focus(); });
 
