@@ -39,24 +39,43 @@
     select(current, false, true);
   };
 
-  Y2K.ticker = function (ticker) {
-    var btn = ticker.querySelector(".y2k-ticker-pause");
-    if (!btn || ticker.dataset.y2kReady) return;
-    ticker.dataset.y2kReady = "true";
+  Y2K.marquee = function (marquee) {
+    var btn = marquee.querySelector(".y2k-marquee-pause");
+    if (!btn || marquee.dataset.y2kReady) return;
+    marquee.dataset.y2kReady = "true";
     var set = function (paused) {
-      ticker.classList.toggle("is-paused", paused);
+      marquee.classList.toggle("is-paused", paused);
       btn.setAttribute("aria-pressed", paused ? "true" : "false");
-      btn.setAttribute("aria-label", paused ? "Resume the ticker" : "Pause the ticker");
+      btn.setAttribute("aria-label", paused ? "Resume the marquee" : "Pause the marquee");
       btn.textContent = paused ? "▶" : "‖";
     };
-    set(ticker.classList.contains("is-paused"));
-    btn.addEventListener("click", function () { set(!ticker.classList.contains("is-paused")); });
+    set(marquee.classList.contains("is-paused"));
+    btn.addEventListener("click", function () { set(!marquee.classList.contains("is-paused")); });
+  };
+
+  Y2K.player = function (player) {
+    var btn = player.querySelector("[data-play]");
+    if (!btn || player.dataset.y2kReady) return;
+    player.dataset.y2kReady = "true";
+    var stop = player.querySelector("[data-stop]");
+    var set = function (playing) {
+      player.classList.toggle("is-paused", !playing);
+      if (playing) player.classList.remove("is-stopped");
+      btn.setAttribute("aria-pressed", playing ? "true" : "false");
+      btn.setAttribute("aria-label", playing ? "Pause" : "Play");
+      btn.textContent = playing ? "\u275A\u275A" : "\u25B6";
+      player.dispatchEvent(new CustomEvent("y2k:play", { bubbles: true, detail: { playing: playing } }));
+    };
+    set(!player.classList.contains("is-paused"));
+    btn.addEventListener("click", function () { set(player.classList.contains("is-paused")); });
+    if (stop) stop.addEventListener("click", function () { set(false); player.classList.add("is-stopped"); });
   };
 
   Y2K.init = function (root) {
     root = root || document;
     root.querySelectorAll('.y2k-tabs[role="tablist"]').forEach(Y2K.tabs);
-    root.querySelectorAll(".y2k-ticker").forEach(Y2K.ticker);
+    root.querySelectorAll(".y2k-marquee").forEach(Y2K.marquee);
+    root.querySelectorAll(".y2k-winamp, .y2k-discman, .y2k-deck").forEach(Y2K.player);
   };
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { Y2K.init(); });
