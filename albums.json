@@ -1,13 +1,24 @@
 {
-  "generated": "2026-11-30T22:21:48Z",
+  "generated": "2026-12-04T05:06:29Z",
   "counts": {
-    "total": 90,
-    "cd": 32,
+    "total": 101,
+    "cd": 43,
     "vinyl": 3,
     "digital": 55,
     "partial": 26
   },
   "albums": [
+    {
+      "id": "88bit-and-save-point-video-game-lofi-super-mario-64-cd",
+      "artist": "88bit & Save Point",
+      "title": "Video Game LoFi: Super Mario 64",
+      "year": 2022,
+      "format": "cd",
+      "label": "Curaga Records",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/38130783",
+      "cover": "covers/88bit-and-save-point-video-game-lofi-super-mario-64-cd.jpg"
+    },
     {
       "id": "the-alan-parsons-project-i-robot-cd",
       "artist": "The Alan Parsons Project",
@@ -358,6 +369,29 @@
       "cover": "covers/crinkles-soundtrack-from-a-box-23-digital.jpg"
     },
     {
+      "id": "dario-marianelli-pride-and-prejudice-cd",
+      "artist": "Dario Marianelli",
+      "title": "Pride & Prejudice",
+      "year": 2005,
+      "format": "cd",
+      "variant": "Soundtrack",
+      "label": "Decca",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/7205548",
+      "cover": "covers/dario-marianelli-pride-and-prejudice-cd.jpg"
+    },
+    {
+      "id": "david-peacock-hollow-knight-piano-collections-cd",
+      "artist": "David Peacock",
+      "title": "Hollow Knight Piano Collections",
+      "year": 2019,
+      "format": "cd",
+      "label": "Materia Collective",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/25567381",
+      "cover": "covers/david-peacock-hollow-knight-piano-collections-cd.jpg"
+    },
+    {
       "id": "deadmau5-album-title-goes-here-digital",
       "artist": "deadmau5",
       "title": "> album title goes here <",
@@ -675,6 +709,29 @@
       "cover": "covers/marina-and-the-diamonds-the-family-jewels-cd.jpg"
     },
     {
+      "id": "marina-and-the-diamonds-electra-heart-cd",
+      "artist": "Marina & The Diamonds",
+      "title": "Electra Heart",
+      "year": 2012,
+      "format": "cd",
+      "label": "Elektra",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/3728172",
+      "cover": "covers/marina-and-the-diamonds-electra-heart-cd.jpg"
+    },
+    {
+      "id": "martin-o-donnell-and-michael-salvatori-oni-cd",
+      "artist": "Martin O'Donnell & Michael Salvatori",
+      "title": "Oni",
+      "year": 2001,
+      "format": "cd",
+      "variant": "Soundtrack, Best Buy promo",
+      "label": "TotalAudio",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/1733138",
+      "cover": "covers/martin-o-donnell-and-michael-salvatori-oni-cd.jpg"
+    },
+    {
       "id": "matthew-dear-modafinil-blues-digital",
       "artist": "Matthew Dear",
       "title": "Modafinil Blues",
@@ -808,6 +865,29 @@
       "cover": "covers/rufus-du-sol-bloom-digital.jpg"
     },
     {
+      "id": "s-club-don-t-stop-movin-cd",
+      "artist": "S Club",
+      "title": "Don't Stop Movin'",
+      "year": 2002,
+      "format": "cd",
+      "label": "Universal Records",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/553694",
+      "cover": "covers/s-club-don-t-stop-movin-cd.jpg"
+    },
+    {
+      "id": "sea-power-disco-elysium-cd",
+      "artist": "Sea Power",
+      "title": "Disco Elysium",
+      "year": 2020,
+      "format": "cd",
+      "variant": "Extended, 2 CDs",
+      "label": "Golden Chariot Records",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/36425494",
+      "cover": "covers/sea-power-disco-elysium-cd.jpg"
+    },
+    {
       "id": "sea-power-disco-elysium-digital",
       "artist": "Sea Power",
       "title": "Disco Elysium",
@@ -817,6 +897,17 @@
       "label": "Golden Chariot Records",
       "acquired": "2026-11-14",
       "cover": "covers/sea-power-disco-elysium-digital.jpg"
+    },
+    {
+      "id": "sebastian-skaf-piano-stories-the-elder-scrolls-cd",
+      "artist": "Sebastian Skaf",
+      "title": "Piano Stories: The Elder Scrolls",
+      "year": 2023,
+      "format": "cd",
+      "label": "Materia Collective",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/32344620",
+      "cover": "covers/sebastian-skaf-piano-stories-the-elder-scrolls-cd.jpg"
     },
     {
       "id": "snowmine-dialects-cd",
@@ -909,6 +1000,28 @@
       "cover": "covers/theodore-shapiro-severance-season-2-cd.jpg"
     },
     {
+      "id": "theophany-time-s-end-majora-s-mask-remixed-cd",
+      "artist": "Theophany",
+      "title": "Time's End: Majora's Mask Remixed",
+      "year": 2012,
+      "format": "cd",
+      "label": "Materia Collective",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/16866723",
+      "cover": "covers/theophany-time-s-end-majora-s-mask-remixed-cd.jpg"
+    },
+    {
+      "id": "theophany-time-s-end-ii-majora-s-mask-remixed-cd",
+      "artist": "Theophany",
+      "title": "Time's End II: Majora's Mask Remixed",
+      "year": 2016,
+      "format": "cd",
+      "label": "Materia Collective",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/16922322",
+      "cover": "covers/theophany-time-s-end-ii-majora-s-mask-remixed-cd.jpg"
+    },
+    {
       "id": "toad-the-wet-sprocket-ps-a-toad-retrospective-cd",
       "artist": "Toad The Wet Sprocket",
       "title": "PS (A Toad Retrospective)",
@@ -918,6 +1031,17 @@
       "label": "Columbia",
       "discogs": "https://www.discogs.com/release/1141032",
       "cover": "covers/toad-the-wet-sprocket-ps-a-toad-retrospective-cd.jpg"
+    },
+    {
+      "id": "trevor-alan-gomes-celeste-piano-collections-cd",
+      "artist": "Trevor Alan Gomes",
+      "title": "Celeste Piano Collections",
+      "year": 2019,
+      "format": "cd",
+      "label": "Materia Collective",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/15162797",
+      "cover": "covers/trevor-alan-gomes-celeste-piano-collections-cd.jpg"
     },
     {
       "id": "ulrich-schnauss-far-away-trains-passing-by-cd",
