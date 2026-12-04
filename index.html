@@ -17,6 +17,62 @@
   .search { max-width: none; flex-wrap: wrap; gap: 8px; padding: 10px 16px 12px; border-top: 1px solid var(--silver); font-size: 12px; }
   .search .y2k-input { min-width: 200px; max-width: 520px; }
   .y2k-window > .y2k-deck { cursor: pointer; }
+  .deck-lid { --disc: 122px; position: absolute; inset: 0; }
+  .deck-lid .y2k-cd { position: relative; inset: auto; --s: var(--disc); }
+  .deck-win { position: absolute; inset: 14px; border-radius: 50%; }
+  .deck-win.is-swinging { overflow: hidden; }
+  .deck-ring { position: absolute; left: -10px; top: 61px; width: 142px; height: 142px; transform: rotate(var(--rot, 0deg)); transition: transform .7s cubic-bezier(.5, 0, .2, 1); }
+  .deck-slot { position: absolute; left: 50%; top: 50%; width: 122px; height: 122px; margin: -61px; transform: rotate(var(--a)) translateY(-71px); visibility: hidden; }
+  .deck-slot.is-current, .is-swinging .deck-slot { visibility: visible; }
+  .deck-fly { display: block; transition: transform .35s ease-in, opacity .35s ease-in; }
+  .deck-fly.is-out { transform: translate(110px, -14px) rotate(25deg); opacity: 0; }
+  @media (prefers-reduced-motion: reduce) { .deck-ring, .deck-fly { transition: none; } }
+  [data-motion="reduce"] .deck-ring, [data-motion="reduce"] .deck-fly { transition: none; }
+  .deck-pod { position: absolute; left: 29px; top: 0; width: 92px; height: 150px; padding: 8px 8px 0; display: grid; grid-template-rows: auto 1fr; justify-items: center; align-items: center; border-radius: 13px; background: linear-gradient(160deg, rgba(242, 253, 255, .95), rgba(95, 216, 238, .8)); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .9), 0 0 0 1px var(--gel-deep), 0 3px 5px rgba(0, 0, 0, .3); }
+  .deck-pod-screen { width: 76px; height: 54px; padding: 3px 4px; display: grid; grid-template-rows: auto 1fr auto; gap: 2px; border: 1px solid #6d7484; border-radius: 3px; background: var(--white); font: 6px/1.2 var(--y2k-font-ui); color: var(--ink); overflow: hidden; }
+  .deck-pod-head { padding-bottom: 1px; border-bottom: 1px solid var(--silver); font-weight: bold; }
+  .deck-pod-body { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 4px; align-items: center; }
+  .deck-pod-art { width: 26px; height: 26px; background: var(--label) center / cover, var(--silver); box-shadow: 0 0 0 1px rgba(0, 0, 0, .2); }
+  .deck-pod-text { display: grid; gap: 1px; min-width: 0; }
+  .deck-pod-text > * { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .deck-pod-text b { font-size: 6.5px; }
+  .deck-pod-bar { height: 4px; border: 1px solid #6d7484; }
+  .deck-pod-bar i { display: block; width: 38%; height: 100%; background: linear-gradient(180deg, #7fa7e0, #2f63b8); animation: deck-pod-fill 20s linear infinite; }
+  @keyframes deck-pod-fill { from { width: 8%; } to { width: 92%; } }
+  .deck-pod-wheel { position: relative; width: 66px; height: 66px; border-radius: 50%; background: radial-gradient(circle at 50% 35%, var(--white) 0 55%, #8fd3e3 100%); box-shadow: inset 0 0 0 1px #8fd3e3, inset 0 1px 2px rgba(0, 0, 0, .12); font: bold 5.5px/1 var(--y2k-font-ui); color: var(--deep); }
+  .deck-pod-wheel::after { content: ""; position: absolute; inset: 22px; border-radius: 50%; background: linear-gradient(180deg, #f2fdff, #9fe3f1); box-shadow: inset 0 0 0 1px #8fd3e3, 0 1px 1px rgba(0, 0, 0, .1); }
+  .deck-pod-wheel b { position: absolute; }
+  .deck-pod-wheel b:nth-child(1) { top: 6px; left: 0; right: 0; text-align: center; }
+  .deck-pod-wheel b:nth-child(2) { left: 5px; top: 30px; }
+  .deck-pod-wheel b:nth-child(3) { right: 5px; top: 30px; }
+  .deck-pod-wheel b:nth-child(4) { bottom: 6px; left: 0; right: 0; text-align: center; }
+  @media (prefers-reduced-motion: reduce) { .deck-pod-bar i { animation: none; } }
+  [data-motion="reduce"] .deck-pod-bar i { animation: none; }
+  .deck-hifi { flex: none; width: 190px; height: 150px; margin: 4px 28px 4px 4px; display: grid; grid-template-rows: 30px repeat(3, 40px); }
+  .deck-hifi[hidden] { display: none; }
+  .deck-hifi .y2k-rec, .deck-hifi .y2k-cd { animation-play-state: paused; }
+  .deck-hifi .is-on .y2k-rec, .deck-hifi .is-on .y2k-cd { animation-play-state: running; }
+  .hifi-top { position: relative; }
+  .hifi-top::before { content: ""; position: absolute; left: 24px; top: 7px; width: 120px; height: 24px; border-radius: 50%; background: var(--black); box-shadow: 0 2px 2px rgba(0, 0, 0, .35); }
+  .hifi-platter { position: absolute; left: 24px; top: -44px; width: 120px; height: 120px; transform: scaleY(.2); }
+  .hifi-platter .y2k-rec { --s: 120px; }
+  .hifi-arm { position: absolute; right: 12px; bottom: 5px; width: 44px; height: 3px; background: linear-gradient(180deg, #dddddd, #888888); box-shadow: 0 1px 1px rgba(0, 0, 0, .4); transform-origin: right center; transform: rotate(-26deg); transition: transform .4s ease; }
+  .hifi-arm::after { content: ""; position: absolute; right: -4px; top: -3px; width: 9px; height: 9px; border-radius: 50%; background: #666666; box-shadow: 0 0 0 2px #999999; }
+  .hifi-top.is-on .hifi-arm { transform: rotate(-5deg); }
+  .hifi-unit { position: relative; padding: 0 8px; display: flex; align-items: center; gap: 6px; background: linear-gradient(180deg, var(--white), var(--silver) 45%, #b9c0cf); border: 1px solid var(--edge); border-top-color: var(--silver-lo); box-shadow: inset 0 1px 0 var(--white); }
+  .hifi-top + .hifi-unit { border-radius: 4px 4px 0 0; border-top-color: var(--edge); }
+  .hifi-unit:last-child { border-radius: 0 0 4px 4px; box-shadow: inset 0 1px 0 var(--white), 0 2px 4px rgba(0, 0, 0, .3); }
+  .hifi-name { width: 32px; flex: none; font: bold 7px/1 var(--y2k-font-ui); letter-spacing: .1em; color: var(--deep); }
+  .hifi-lcd { flex: 1; min-width: 0; height: 20px; padding: 0 5px; overflow: hidden; white-space: nowrap; text-transform: uppercase; font: bold 9px/20px var(--y2k-font-mono); color: var(--lime); background: var(--lcd-bg); border: 1px solid #0d0f13; }
+  .hifi-window { width: 28px; height: 28px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #15171c; box-shadow: inset 0 1px 2px var(--black), 0 0 0 1px var(--silver-lo); }
+  .hifi-window .y2k-cd { --s: 24px; }
+  .hifi-art { width: 24px; height: 24px; flex: none; background: var(--label, none) center / cover, #15171c; box-shadow: 0 0 0 1px #0d0f13; }
+  .hifi-top.is-empty, .is-empty .hifi-window .y2k-cd { visibility: hidden; }
+  .is-empty .hifi-art { background: #15171c; }
+  .hifi-led { width: 6px; height: 6px; flex: none; border-radius: 50%; background: #7d8494; }
+  .is-on .hifi-led { background: var(--lime); box-shadow: 0 0 5px var(--lime); }
+  @media (prefers-reduced-motion: reduce) { .hifi-arm { transition: none; } }
+  [data-motion="reduce"] .hifi-arm { transition: none; }
   .ticker { margin-top: 10px; }
   .grid { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
   .grid .y2k-card { width: auto; }
@@ -50,7 +106,13 @@
       <a class="jump" href="history.html">history &raquo;</a>
     </form>
     <div class="y2k-deck" id="deck" title="Click for another">
-      <div class="y2k-platter" aria-hidden="true"><span class="y2k-rec" id="deck-rec"><span class="y2k-shine"></span></span><span class="y2k-cd" id="deck-cd" hidden></span><span class="y2k-arm"></span></div>
+      <div class="deck-hifi" id="deck-hifi" aria-hidden="true" hidden>
+        <span class="hifi-top" data-unit="vinyl"><span class="hifi-platter"><span class="y2k-rec hifi-label"><span class="y2k-shine"></span></span></span><span class="hifi-arm"></span></span>
+        <span class="hifi-unit" data-unit="vinyl"><span class="hifi-name">PHONO</span><span class="hifi-lcd"></span><span class="hifi-led"></span></span>
+        <span class="hifi-unit" data-unit="cd"><span class="hifi-name">CD</span><span class="hifi-window"><span class="y2k-cd hifi-label"></span></span><span class="hifi-lcd"></span><span class="hifi-led"></span></span>
+        <span class="hifi-unit" data-unit="digital"><span class="hifi-name">MP3</span><span class="hifi-art hifi-label"></span><span class="hifi-lcd"></span><span class="hifi-led"></span></span>
+      </div>
+      <div class="y2k-platter" id="deck-platter" aria-hidden="true"><span class="y2k-rec" id="deck-rec"><span class="y2k-shine"></span></span><span class="y2k-discman-lid deck-lid" id="deck-lid" hidden><span class="deck-win" id="deck-win"><span class="deck-ring" id="deck-ring"><span class="deck-slot is-current" style="--a: 0deg"><span class="deck-fly"><span class="y2k-cd"></span></span></span><span class="deck-slot" style="--a: 120deg"><span class="deck-fly"><span class="y2k-cd"></span></span></span><span class="deck-slot" style="--a: 240deg"><span class="deck-fly"><span class="y2k-cd"></span></span></span></span></span></span><span class="y2k-arm" id="deck-arm"></span><span class="deck-pod" id="deck-pod" hidden><span class="deck-pod-screen"><span class="deck-pod-head">Now Playing</span><span class="deck-pod-body"><span class="deck-pod-art" id="deck-pod-art"></span><span class="deck-pod-text"><b id="deck-pod-title"></b><span id="deck-pod-artist"></span></span></span><span class="deck-pod-bar"><i></i></span></span><span class="deck-pod-wheel"><b>MENU</b><b>&#9664;&#9664;</b><b>&#9654;&#9654;</b><b>&#9654;&#10074;&#10074;</b></span></span></div>
       <div class="y2k-nowtext"><b><span class="y2k-led"></span>NOW SPINNING</b><span class="y2k-now-title" id="deck-title"></span><span id="deck-artist"></span><span id="deck-meta"></span><span class="y2k-hint">picks another every three minutes, or click</span></div>
     </div>
   </div>
@@ -974,7 +1036,7 @@
   <p class="empty y2k-bevel" id="empty">Nothing on the shelf matches that search. Keep spinning.</p>
   <footer class="y2k-footer foot">
     <span>101 on the shelf &middot; 43 CD &middot; 3 Vinyl &middot; 55 digital records, 26 of them partial</span>
-    <span>updated 12.03.2026 &middot; <a href="albums.json">albums.json</a> &middot; <a href="plays.json">plays.json</a> &middot; <a href="playlists.json">playlists.json</a> &middot; <a href="https://siena.codes">siena.codes</a></span>
+    <span>updated 12.04.2026 &middot; <a href="albums.json">albums.json</a> &middot; <a href="plays.json">plays.json</a> &middot; <a href="playlists.json">playlists.json</a> &middot; <a href="https://siena.codes">siena.codes</a></span>
     <span class="y2k-footer-notice">CD and vinyl covers: <a href="https://www.discogs.com">data provided by Discogs</a>; each one links to its release. This site uses Discogs&rsquo; API but is not affiliated with, sponsored or endorsed by Discogs. &lsquo;Discogs&rsquo; is a trademark of Zink Media, LLC.</span>
   </footer>
 </div>
@@ -1000,6 +1062,9 @@
   formats.addEventListener("change", e => {
     format = e.target.value;
     apply();
+    if (!current) return;
+    if (format !== "all" && current.dataset.format !== format) spinUp();
+    else show(current);
   });
   if (format !== "all") apply();
   q.addEventListener("input", apply);
@@ -1007,18 +1072,80 @@
 
   const deck = document.getElementById("deck");
   const deckRec = document.getElementById("deck-rec");
-  const deckCd = document.getElementById("deck-cd");
+  const deckWin = document.getElementById("deck-win");
+  const deckRing = document.getElementById("deck-ring");
+  const deckSlots = [...deckRing.children];
+  const stillMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches || !!deck.closest('[data-motion="reduce"]');
+  let cdTurns = 0, swingTimer = 0, ejectTimer = 0;
+  const loadCd = (label, animate) => {
+    const slot = deckSlots[cdTurns % 3];
+    const fly = slot.firstElementChild;
+    clearTimeout(ejectTimer);
+    fly.classList.remove("is-out");
+    if (!animate || stillMotion()) {
+      fly.firstElementChild.style.setProperty("--label", label);
+    } else if (deckWin.classList.contains("is-swinging") || Math.random() < .5) {
+      cdTurns++;
+      const next = deckSlots[cdTurns % 3];
+      next.querySelector(".y2k-cd").style.setProperty("--label", label);
+      deckSlots.forEach(s => s.classList.toggle("is-current", s === next));
+      deckWin.classList.add("is-swinging");
+      deckRing.style.setProperty("--rot", `${-120 * cdTurns}deg`);
+      clearTimeout(swingTimer);
+      swingTimer = setTimeout(() => deckWin.classList.remove("is-swinging"), 720);
+    } else {
+      fly.classList.add("is-out");
+      ejectTimer = setTimeout(() => {
+        fly.firstElementChild.style.setProperty("--label", label);
+        fly.classList.remove("is-out");
+      }, 380);
+    }
+  };
+  const deckLid = document.getElementById("deck-lid");
+  const deckArm = document.getElementById("deck-arm");
+  const deckPod = document.getElementById("deck-pod");
+  const deckPodArt = document.getElementById("deck-pod-art");
+  const deckPlatter = document.getElementById("deck-platter");
+  const deckHifi = document.getElementById("deck-hifi");
   const withCovers = [...cards].filter(c => c.dataset.cover);
   let current = null;
   const spinUp = () => {
-    if (!withCovers.length) return;
+    const pool = format === "all" ? withCovers : withCovers.filter(c => c.dataset.format === format);
+    if (!pool.length) return;
     let pick;
-    do { pick = withCovers[Math.floor(Math.random() * withCovers.length)]; } while (pick === current && withCovers.length > 1);
+    do { pick = pool[Math.floor(Math.random() * pool.length)]; } while (pick === current && pool.length > 1);
     current = pick;
+    show(pick);
+  };
+  const show = pick => {
     const isVinyl = pick.dataset.format === "vinyl";
+    const isDigital = pick.dataset.format === "digital";
+    const label = `url("${pick.dataset.cover}")`;
+    const wasCd = !deckPlatter.hidden && !deckLid.hidden;
+    deckPlatter.hidden = format === "all";
+    deckHifi.hidden = format !== "all";
+    const copies = {};
+    withCovers.forEach(c => {
+      if (c.dataset.title === pick.dataset.title && c.dataset.artist === pick.dataset.artist) copies[c.dataset.format] ??= c.dataset.cover;
+    });
+    copies[pick.dataset.format] = pick.dataset.cover;
+    deckHifi.querySelectorAll("[data-unit]").forEach(unit => {
+      const on = unit.dataset.unit === pick.dataset.format;
+      const lcd = unit.querySelector(".hifi-lcd");
+      unit.classList.toggle("is-on", on);
+      if (lcd) lcd.textContent = on ? pick.dataset.title : "";
+      const cover = copies[unit.dataset.unit];
+      unit.classList.toggle("is-empty", !cover);
+      if (cover) unit.querySelectorAll(".hifi-label").forEach(el => el.style.setProperty("--label", `url("${cover}")`));
+    });
     deckRec.hidden = !isVinyl;
-    deckCd.hidden = isVinyl;
-    (isVinyl ? deckRec : deckCd).style.setProperty("--label", `url("${pick.dataset.cover}")`);
+    deckArm.hidden = !isVinyl;
+    deckLid.hidden = isVinyl || isDigital;
+    deckPod.hidden = !isDigital;
+    if (isVinyl || isDigital) (isVinyl ? deckRec : deckPodArt).style.setProperty("--label", label);
+    else loadCd(label, wasCd && format !== "all");
+    document.getElementById("deck-pod-title").textContent = pick.dataset.title;
+    document.getElementById("deck-pod-artist").textContent = pick.dataset.artist;
     document.getElementById("deck-title").textContent = pick.dataset.title;
     document.getElementById("deck-artist").textContent = pick.dataset.artist;
     document.getElementById("deck-meta").textContent = `${pick.dataset.year} · ${pick.dataset.format}`;
