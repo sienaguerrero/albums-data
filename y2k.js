@@ -71,8 +71,113 @@
     if (stop) stop.addEventListener("click", function () { set(false); player.classList.add("is-stopped"); });
   };
 
+  var flash = function (dialog) {
+    dialog.classList.remove("is-flash");
+    void dialog.offsetWidth;
+    dialog.classList.add("is-flash");
+    var key = dialog.querySelector("[autofocus]") || dialog.querySelector(".y2k-dialog-keys button");
+    if (key) key.focus();
+  };
+
+  Y2K.dialog = function (dialog) {
+    if (dialog.dataset.y2kReady) return;
+    dialog.dataset.y2kReady = "true";
+    var pressedOutside = false;
+    var outside = function (e) {
+      var r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    dialog.addEventListener("pointerdown", function (e) { pressedOutside = e.target === dialog && outside(e); });
+    dialog.addEventListener("click", function (e) {
+      if (e.target !== dialog || !pressedOutside || !outside(e)) return;
+      pressedOutside = false;
+      if (dialog.classList.contains("y2k-alert") || dialog.dataset.dismiss === "none") flash(dialog);
+      else dialog.close("dismiss");
+    });
+    dialog.addEventListener("cancel", function () { dialog.returnValue = "cancel"; });
+    dialog.querySelectorAll("[data-close]").forEach(function (btn) {
+      btn.addEventListener("click", function () { dialog.close(btn.dataset.close || "cancel"); });
+    });
+  };
+
+  Y2K.opener = function (btn) {
+    if (btn.dataset.y2kReady) return;
+    btn.dataset.y2kReady = "true";
+    btn.addEventListener("click", function () {
+      var dialog = document.getElementById(btn.dataset.dialog);
+      if (!dialog || dialog.open) return;
+      Y2K.dialog(dialog);
+      dialog.returnValue = "";
+      dialog.showModal();
+    });
+  };
+
+  var alerts = 0;
+  Y2K.alert = function (options) {
+    options = options || {};
+    var el = function (tag, cls, text) {
+      var node = document.createElement(tag);
+      if (cls) node.className = cls;
+      if (text) node.textContent = text;
+      return node;
+    };
+    var id = "y2k-alert-" + (++alerts);
+    var dialog = el("dialog", "y2k-window y2k-dialog y2k-alert" + (options.dither ? " y2k-dialog-dither" : ""));
+    dialog.setAttribute("role", "alertdialog");
+    dialog.setAttribute("aria-labelledby", id + "-title");
+    dialog.setAttribute("aria-describedby", id + "-text");
+
+    var bar = el("div", "y2k-titlebar");
+    var title = el("p", "y2k-titlebar-title", options.title || "Alert");
+    title.id = id + "-title";
+    var winbtns = el("div", "y2k-winbtns");
+    var x = el("button", "y2k-winbtn", "×");
+    x.type = "button";
+    x.setAttribute("aria-label", "Close");
+    x.dataset.close = "cancel";
+    winbtns.appendChild(x);
+    bar.appendChild(title);
+    bar.appendChild(winbtns);
+
+    var body = el("div", "y2k-window-body");
+    var icon = el("span", "y2k-alert-icon" + (options.icon === "stop" ? " y2k-alert-icon-stop" : ""));
+    icon.setAttribute("aria-hidden", "true");
+    var text = el("div", "y2k-alert-text");
+    text.id = id + "-text";
+    text.appendChild(el("p", "", options.message || ""));
+    if (options.detail) text.appendChild(el("p", "", options.detail));
+    var keys = el("form", "y2k-dialog-keys");
+    keys.method = "dialog";
+    var buttons = options.buttons || [{ label: "OK", value: "ok", primary: true }];
+    var primary = buttons.filter(function (b) { return b.primary; })[0] || buttons[0];
+    buttons.forEach(function (b) {
+      var key = el("button", "y2k-btn" + (b.primary ? " y2k-btn-primary" : ""), b.label);
+      key.value = b.value;
+      if (b === primary) key.autofocus = true;
+      keys.appendChild(key);
+    });
+    body.appendChild(icon);
+    body.appendChild(text);
+    body.appendChild(keys);
+    dialog.appendChild(bar);
+    dialog.appendChild(body);
+    document.body.appendChild(dialog);
+    Y2K.dialog(dialog);
+
+    return new Promise(function (resolve) {
+      dialog.addEventListener("close", function () {
+        var value = dialog.returnValue || "cancel";
+        dialog.remove();
+        resolve(value);
+      });
+      dialog.showModal();
+    });
+  };
+
   Y2K.init = function (root) {
     root = root || document;
+    root.querySelectorAll(".y2k-dialog").forEach(Y2K.dialog);
+    root.querySelectorAll("[data-dialog]").forEach(Y2K.opener);
     root.querySelectorAll('.y2k-tabs[role="tablist"]').forEach(Y2K.tabs);
     root.querySelectorAll(".y2k-marquee").forEach(Y2K.marquee);
     root.querySelectorAll(".y2k-winamp, .y2k-discman, .y2k-deck").forEach(Y2K.player);
