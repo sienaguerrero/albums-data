@@ -21,6 +21,7 @@
   .grid { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
   .grid .y2k-card { width: auto; }
   .search .jump { margin-left: auto; font: bold 12px Tahoma, Verdana, sans-serif; color: var(--deep); }
+  .search .jump + .jump { margin-left: 6px; }
   .empty { display: none; margin: 30px auto; padding: 14px 18px; text-align: center; color: var(--deep); font-style: italic; }
   .empty.on { display: block; }
   .foot { margin: 16px 0 24px; }
@@ -46,6 +47,7 @@
       <button type="button" class="y2k-btn" id="clear">Clear</button>
       <span class="y2k-search-hits" id="hits"></span>
       <a class="jump" href="playlists.html">playlists &raquo;</a>
+      <a class="jump" href="history.html">history &raquo;</a>
     </form>
     <div class="y2k-deck" id="deck" title="Click for another">
       <div class="y2k-platter" aria-hidden="true"><span class="y2k-rec" id="deck-rec"><span class="y2k-shine"></span></span><span class="y2k-cd" id="deck-cd" hidden></span><span class="y2k-arm"></span></div>
