@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T23:49:36Z",
+  "generated": "2026-12-04T23:54:04Z",
   "counts": {
     "playlists": 17,
-    "tracks": 527
+    "tracks": 552
   },
   "playlists": [
     {
@@ -5224,7 +5224,7 @@
     {
       "name": "Shelf Crossover",
       "slug": "shelf-crossover",
-      "count": 63,
+      "count": 88,
       "tracks": [
         {
           "title": "On My Own",
@@ -5246,6 +5246,17 @@
           "loved": true,
           "plays": 140,
           "added": "2017-11-03",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Nothing That Has Happened So Far Has Been Anything We Could Control",
+          "artist": "Tame Impala",
+          "album": "Lonerism",
+          "length": "6:00",
+          "genre": "Alternative",
+          "loved": true,
+          "plays": 139,
+          "added": "2018-03-08",
           "captured": "2026-11-16"
         },
         {
@@ -5304,6 +5315,39 @@
           "captured": "2026-11-16"
         },
         {
+          "title": "Feels Like We Only Go Backwards",
+          "artist": "Tame Impala",
+          "album": "Lonerism",
+          "length": "3:13",
+          "genre": "Alternative",
+          "loved": true,
+          "plays": 99,
+          "added": "2018-02-09",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "The Turn of a Friendly Card, Pt. 2",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card (Bonus Track Version)",
+          "length": "3:22",
+          "genre": "Rock",
+          "loved": true,
+          "plays": 99,
+          "added": "2017-06-20",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Nothing Left to Lose",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card",
+          "length": "4:07",
+          "genre": "Rock",
+          "loved": true,
+          "plays": 96,
+          "added": "2017-06-20",
+          "captured": "2026-11-16"
+        },
+        {
           "title": "Doses & Mimosas",
           "artist": "Cherub",
           "album": "MoM & DaD",
@@ -5337,6 +5381,17 @@
           "captured": "2026-11-16"
         },
         {
+          "title": "Billie Holiday",
+          "artist": "Miike Snow",
+          "album": "Miike Snow (Deluxe Edition)",
+          "length": "3:59",
+          "genre": "Alternative",
+          "loved": true,
+          "plays": 83,
+          "added": "2012-03-18",
+          "captured": "2026-11-16"
+        },
+        {
           "title": "Instantané",
           "artist": "Paradis",
           "album": "Recto Verso",
@@ -5359,6 +5414,17 @@
           "captured": "2026-11-16"
         },
         {
+          "title": "Cough Syrup",
+          "artist": "Young The Giant",
+          "album": "Young The Giant",
+          "length": "4:11",
+          "genre": "Alternative",
+          "loved": false,
+          "plays": 81,
+          "added": "2014-04-04",
+          "captured": "2026-11-16"
+        },
+        {
           "title": "Quand Tu Souris",
           "artist": "Paradis",
           "album": "Recto Verso",
@@ -5367,6 +5433,17 @@
           "loved": true,
           "plays": 79,
           "added": "2019-10-31",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Like It Or Not",
+          "artist": "Bob Moses",
+          "album": "Days Gone By",
+          "length": "6:20",
+          "genre": "Dance & House",
+          "loved": false,
+          "plays": 76,
+          "added": "2026-04-18",
           "captured": "2026-11-16"
         },
         {
@@ -5414,6 +5491,17 @@
           "captured": "2026-11-16"
         },
         {
+          "title": "Endors Toi",
+          "artist": "Tame Impala",
+          "album": "Lonerism",
+          "length": "3:07",
+          "genre": "Alternative",
+          "loved": true,
+          "plays": 69,
+          "added": "2019-06-20",
+          "captured": "2026-11-16"
+        },
+        {
           "title": "I Want You",
           "artist": "ODESZA",
           "album": "Summer's Gone",
@@ -5444,6 +5532,28 @@
           "loved": false,
           "plays": 68,
           "added": "2017-04-08",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Talk",
+          "artist": "Bob Moses",
+          "album": "Days Gone By",
+          "length": "6:49",
+          "genre": "Dance & House",
+          "loved": false,
+          "plays": 64,
+          "added": "2026-04-18",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Snake Eyes",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card (Bonus Track Version)",
+          "length": "3:15",
+          "genre": "Rock",
+          "loved": false,
+          "plays": 63,
+          "added": "2017-06-20",
           "captured": "2026-11-16"
         },
         {
@@ -5491,6 +5601,17 @@
           "captured": "2026-11-16"
         },
         {
+          "title": "I Got",
+          "artist": "Young The Giant",
+          "album": "Young The Giant",
+          "length": "4:21",
+          "genre": "Alternative",
+          "loved": false,
+          "plays": 56,
+          "added": "2014-04-04",
+          "captured": "2026-11-16"
+        },
+        {
           "title": "Contours",
           "artist": "Paradis",
           "album": "Recto Verso",
@@ -5499,6 +5620,17 @@
           "loved": true,
           "plays": 56,
           "added": "2019-10-31",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Tearing Me Up",
+          "artist": "Bob Moses",
+          "album": "Days Gone By",
+          "length": "7:50",
+          "genre": "Dance & House",
+          "loved": false,
+          "plays": 56,
+          "added": "2026-04-18",
           "captured": "2026-11-16"
         },
         {
@@ -5521,6 +5653,17 @@
           "loved": false,
           "plays": 54,
           "added": "2017-04-04",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "The Gold Bug",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card (Bonus Track Version)",
+          "length": "4:34",
+          "genre": "Rock",
+          "loved": true,
+          "plays": 54,
+          "added": "2017-06-20",
           "captured": "2026-11-16"
         },
         {
@@ -5557,6 +5700,17 @@
           "captured": "2026-11-16"
         },
         {
+          "title": "Sunday Evening In Your Street",
+          "artist": "Ulrich Schnauss",
+          "album": "Far Away Trains Passing By",
+          "length": "6:47",
+          "genre": "Electronic",
+          "loved": true,
+          "plays": 49,
+          "added": "2018-07-03",
+          "captured": "2026-11-16"
+        },
+        {
           "title": "Malfsee",
           "artist": "Ulrich Schnauss",
           "album": "Far Away Trains Passing By",
@@ -5568,14 +5722,14 @@
           "captured": "2026-11-16"
         },
         {
-          "title": "Sunday Evening In Your Street",
-          "artist": "Ulrich Schnauss",
-          "album": "Far Away Trains Passing By",
-          "length": "6:47",
-          "genre": "Electronic",
+          "title": "Apocalypse Dreams",
+          "artist": "Tame Impala",
+          "album": "Lonerism",
+          "length": "5:57",
+          "genre": "Alternative",
           "loved": true,
           "plays": 49,
-          "added": "2018-07-03",
+          "added": "2018-03-08",
           "captured": "2026-11-16"
         },
         {
@@ -5612,6 +5766,28 @@
           "captured": "2026-11-16"
         },
         {
+          "title": "Champagne",
+          "artist": "K.Flay",
+          "album": "Every Where Is Some Where",
+          "length": "2:12",
+          "genre": "Alternative",
+          "loved": true,
+          "plays": 46,
+          "added": "2020-02-28",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Keep On Lying",
+          "artist": "Tame Impala",
+          "album": "Lonerism",
+          "length": "5:54",
+          "genre": "Alternative",
+          "loved": false,
+          "plays": 46,
+          "added": "2018-03-08",
+          "captured": "2026-11-16"
+        },
+        {
           "title": "Until the Sun Needs to Rise",
           "artist": "RÜFÜS DU SOL",
           "album": "Bloom",
@@ -5634,14 +5810,36 @@
           "captured": "2026-11-16"
         },
         {
-          "title": "Love Hurts",
-          "artist": "Incubus",
-          "album": "Light Grenades",
-          "length": "3:57",
-          "genre": "Rock",
-          "loved": true,
+          "title": "Apartment",
+          "artist": "Young The Giant",
+          "album": "Young The Giant",
+          "length": "3:54",
+          "genre": "Alternative",
+          "loved": false,
+          "plays": 45,
+          "added": "2014-04-04",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Charlie Don't Surf",
+          "artist": "The Clash",
+          "album": "Sandinista!",
+          "length": "4:54",
+          "genre": "Alternative",
+          "loved": false,
           "plays": 44,
-          "added": "2019-03-04",
+          "added": "2012-09-23",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Time",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card",
+          "length": "5:04",
+          "genre": "Rock",
+          "loved": false,
+          "plays": 44,
+          "added": "2017-06-20",
           "captured": "2026-11-16"
         },
         {
@@ -5656,14 +5854,25 @@
           "captured": "2026-11-16"
         },
         {
-          "title": "Charlie Don't Surf",
-          "artist": "The Clash",
-          "album": "Sandinista!",
-          "length": "4:54",
+          "title": "Love Hurts",
+          "artist": "Incubus",
+          "album": "Light Grenades",
+          "length": "3:57",
+          "genre": "Rock",
+          "loved": true,
+          "plays": 44,
+          "added": "2019-03-04",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Animal",
+          "artist": "Miike Snow",
+          "album": "Miike Snow",
+          "length": "4:23",
           "genre": "Alternative",
           "loved": false,
-          "plays": 44,
-          "added": "2012-09-23",
+          "plays": 43,
+          "added": "2011-07-20",
           "captured": "2026-11-16"
         },
         {
@@ -5686,6 +5895,17 @@
           "loved": false,
           "plays": 42,
           "added": "2019-09-21",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Enough To Believe",
+          "artist": "Bob Moses",
+          "album": "Battle Lines",
+          "length": "4:40",
+          "genre": "Dance & House",
+          "loved": false,
+          "plays": 41,
+          "added": "2026-04-18",
           "captured": "2026-11-16"
         },
         {
@@ -5722,6 +5942,17 @@
           "captured": "2026-11-16"
         },
         {
+          "title": "Music to Walk Home By",
+          "artist": "Tame Impala",
+          "album": "Lonerism",
+          "length": "5:12",
+          "genre": "Alternative",
+          "loved": true,
+          "plays": 39,
+          "added": "2018-03-08",
+          "captured": "2026-11-16"
+        },
+        {
           "title": "Love Forever (2019 remaster)",
           "artist": "Ulrich Schnauss",
           "album": "Goodbye",
@@ -5730,6 +5961,28 @@
           "loved": true,
           "plays": 37,
           "added": "2020-05-07",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Song for No One",
+          "artist": "Miike Snow",
+          "album": "Miike Snow",
+          "length": "4:09",
+          "genre": "Alternative",
+          "loved": false,
+          "plays": 37,
+          "added": "2011-08-02",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "If You Don't (feat. Cumulus)",
+          "artist": "ODESZA",
+          "album": "Summer's Gone",
+          "length": "3:09",
+          "genre": "Electronic",
+          "loved": false,
+          "plays": 36,
+          "added": "2017-09-10",
           "captured": "2026-11-16"
         },
         {
@@ -5744,14 +5997,14 @@
           "captured": "2026-11-16"
         },
         {
-          "title": "If You Don't (feat. Cumulus)",
-          "artist": "ODESZA",
-          "album": "Summer's Gone",
-          "length": "3:09",
-          "genre": "Electronic",
+          "title": "The Turn of a Friendly Card, Pt. 1",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card (Bonus Track Version)",
+          "length": "2:45",
+          "genre": "Rock",
           "loved": false,
           "plays": 36,
-          "added": "2017-09-10",
+          "added": "2017-06-20",
           "captured": "2026-11-16"
         },
         {
@@ -5821,25 +6074,36 @@
           "captured": "2026-11-16"
         },
         {
-          "title": "Meadow",
-          "artist": "Crinkles",
-          "album": "Soundtrack from a Box 19",
-          "length": "5:00",
-          "genre": null,
+          "title": "Tuesday Maybe",
+          "artist": "Way Out West",
+          "album": "Tuesday Maybe",
+          "length": "8:12",
+          "genre": "Dance",
           "loved": true,
           "plays": 33,
-          "added": "2021-01-19",
+          "added": "2024-03-04",
           "captured": "2026-11-16"
         },
         {
-          "title": "Too Far Away",
-          "artist": "Direct",
-          "album": "Monstercat Uncaged, Vol. 2",
-          "length": "3:55",
-          "genre": "Dance",
+          "title": "I Wouldn't Want To Be Like You",
+          "artist": "The Alan Parsons Project",
+          "album": "I Robot",
+          "length": "3:24",
+          "genre": "Soft Rock",
           "loved": false,
           "plays": 33,
-          "added": "2017-09-28",
+          "added": "2014-02-03",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Black Wave",
+          "artist": "K.Flay",
+          "album": "Every Where Is Some Where",
+          "length": "3:38",
+          "genre": "Alternative",
+          "loved": true,
+          "plays": 33,
+          "added": "2020-02-28",
           "captured": "2026-11-16"
         },
         {
@@ -5854,14 +6118,25 @@
           "captured": "2026-11-16"
         },
         {
-          "title": "I Wouldn't Want To Be Like You",
-          "artist": "The Alan Parsons Project",
-          "album": "I Robot",
-          "length": "3:24",
-          "genre": "Soft Rock",
+          "title": "Too Far Away",
+          "artist": "Direct",
+          "album": "Monstercat Uncaged, Vol. 2",
+          "length": "3:55",
+          "genre": "Dance",
           "loved": false,
           "plays": 33,
-          "added": "2014-02-03",
+          "added": "2017-09-28",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Meadow",
+          "artist": "Crinkles",
+          "album": "Soundtrack from a Box 19",
+          "length": "5:00",
+          "genre": null,
+          "loved": true,
+          "plays": 33,
+          "added": "2021-01-19",
           "captured": "2026-11-16"
         },
         {

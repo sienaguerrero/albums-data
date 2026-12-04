@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T23:49:36Z",
+  "generated": "2026-12-04T23:54:04Z",
   "counts": {
-    "total": 101,
-    "cd": 43,
+    "total": 126,
+    "cd": 68,
     "vinyl": 3,
     "digital": 55,
     "partial": 26
@@ -18,6 +18,16 @@
       "acquired": "2026-12",
       "discogs": "https://www.discogs.com/release/38130783",
       "cover": "covers/88bit-and-save-point-video-game-lofi-super-mario-64-cd.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-eye-in-the-sky-cd",
+      "artist": "The Alan Parsons Project",
+      "title": "Eye in the Sky",
+      "year": 1982,
+      "format": "cd",
+      "variant": "2026 expanded remaster",
+      "label": "Cooking Vinyl",
+      "cover": "covers/the-alan-parsons-project-eye-in-the-sky-cd.jpg"
     },
     {
       "id": "the-alan-parsons-project-i-robot-cd",
@@ -61,6 +71,17 @@
       "cover": "covers/the-alan-parsons-project-eye-in-the-sky-vinyl-cooking-vinyl.jpg"
     },
     {
+      "id": "the-alan-parsons-project-the-turn-of-a-friendly-card-cd",
+      "artist": "The Alan Parsons Project",
+      "title": "The Turn of a Friendly Card",
+      "year": 1980,
+      "format": "cd",
+      "variant": "2026 remaster",
+      "label": "Cooking Vinyl",
+      "discogs": "https://www.discogs.com/release/36911691",
+      "cover": "covers/the-alan-parsons-project-the-turn-of-a-friendly-card-cd.jpg"
+    },
+    {
       "id": "axel-thesleff-bad-karma-digital",
       "artist": "Axel Thesleff",
       "title": "Bad Karma",
@@ -71,6 +92,16 @@
       ],
       "acquired": "2026-08-05",
       "cover": "covers/axel-thesleff-bad-karma-digital.jpg"
+    },
+    {
+      "id": "bear-mccreary-so-say-we-all-cd",
+      "artist": "Bear McCreary",
+      "title": "So Say We All",
+      "year": 2021,
+      "format": "cd",
+      "label": "Sparks & Shadows",
+      "discogs": "https://www.discogs.com/release/19167841",
+      "cover": "covers/bear-mccreary-so-say-we-all-cd.jpg"
     },
     {
       "id": "benny-benassi-come-fly-away-digital",
@@ -85,13 +116,64 @@
       "cover": "covers/benny-benassi-come-fly-away-digital.jpg"
     },
     {
+      "id": "billy-joel-the-essential-billy-joel-cd",
+      "artist": "Billy Joel",
+      "title": "The Essential Billy Joel",
+      "year": 2001,
+      "format": "cd",
+      "variant": "Compilation, 2 CDs",
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/2655527",
+      "cover": "covers/billy-joel-the-essential-billy-joel-cd.jpg"
+    },
+    {
+      "id": "billy-joel-the-stranger-cd",
+      "artist": "Billy Joel",
+      "title": "The Stranger",
+      "year": 1977,
+      "format": "cd",
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/21621631",
+      "cover": "covers/billy-joel-the-stranger-cd.jpg"
+    },
+    {
+      "id": "the-black-keys-el-camino-cd",
+      "artist": "The Black Keys",
+      "title": "El Camino",
+      "year": 2011,
+      "format": "cd",
+      "label": "Nonesuch",
+      "discogs": "https://www.discogs.com/release/3269809",
+      "cover": "covers/the-black-keys-el-camino-cd.jpg"
+    },
+    {
+      "id": "bob-moses-battle-lines-cd",
+      "artist": "Bob Moses",
+      "title": "Battle Lines",
+      "year": 2018,
+      "format": "cd",
+      "label": "Domino",
+      "discogs": "https://www.discogs.com/release/12512825",
+      "cover": "covers/bob-moses-battle-lines-cd.jpg"
+    },
+    {
+      "id": "bob-moses-days-gone-by-cd",
+      "artist": "Bob Moses",
+      "title": "Days Gone By",
+      "year": 2015,
+      "format": "cd",
+      "label": "Domino",
+      "cover": "covers/bob-moses-days-gone-by-cd.jpg"
+    },
+    {
       "id": "buena-vista-social-club-buena-vista-social-club-cd",
       "artist": "Buena Vista Social Club",
       "title": "Buena Vista Social Club",
       "year": 1997,
       "format": "cd",
-      "label": "Nonesuch / World Circuit",
-      "discogs": "https://www.discogs.com/release/10922088",
+      "variant": "25th anniversary edition, 2 CDs",
+      "label": "World Circuit / BMG",
+      "discogs": "https://www.discogs.com/release/20265751",
       "cover": "covers/buena-vista-social-club-buena-vista-social-club-cd.jpg"
     },
     {
@@ -117,6 +199,17 @@
       ],
       "label": "Columbia",
       "cover": "covers/cherub-doses-and-mimosas-digital.jpg"
+    },
+    {
+      "id": "chicago-love-songs-cd",
+      "artist": "Chicago",
+      "title": "Love Songs",
+      "year": 2005,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Rhino",
+      "discogs": "https://www.discogs.com/release/6331143",
+      "cover": "covers/chicago-love-songs-cd.jpg"
     },
     {
       "id": "chris-bekker-and-farius-london-sunrise-digital",
@@ -150,6 +243,16 @@
       "label": "Atlantic",
       "discogs": "https://www.discogs.com/release/441884",
       "cover": "covers/collective-soul-collective-soul-cd.jpg"
+    },
+    {
+      "id": "counting-crows-films-about-ghosts-the-best-of-cd",
+      "artist": "Counting Crows",
+      "title": "Films About Ghosts: The Best Of…",
+      "year": 2003,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Geffen",
+      "cover": "covers/counting-crows-films-about-ghosts-the-best-of-cd.jpg"
     },
     {
       "id": "crash-test-dummies-god-shuffled-his-feet-cd",
@@ -381,6 +484,15 @@
       "cover": "covers/dario-marianelli-pride-and-prejudice-cd.jpg"
     },
     {
+      "id": "dave-matthews-band-remember-two-things-cd",
+      "artist": "Dave Matthews Band",
+      "title": "Remember Two Things",
+      "year": 1993,
+      "format": "cd",
+      "label": "Bama Rags",
+      "cover": "covers/dave-matthews-band-remember-two-things-cd.jpg"
+    },
+    {
       "id": "david-peacock-hollow-knight-piano-collections-cd",
       "artist": "David Peacock",
       "title": "Hollow Knight Piano Collections",
@@ -451,27 +563,6 @@
       "cover": "covers/eidola-the-architect-cd.jpg"
     },
     {
-      "id": "fleet-foxes-fleet-foxes-cd",
-      "artist": "Fleet Foxes",
-      "title": "Fleet Foxes",
-      "year": 2008,
-      "format": "cd",
-      "label": "Sub Pop",
-      "discogs": "https://www.discogs.com/release/1407391",
-      "cover": "covers/fleet-foxes-fleet-foxes-cd.jpg"
-    },
-    {
-      "id": "fleet-foxes-sun-giant-cd",
-      "artist": "Fleet Foxes",
-      "title": "Sun Giant",
-      "year": 2008,
-      "format": "cd",
-      "variant": "EP",
-      "label": "Sub Pop",
-      "discogs": "https://www.discogs.com/release/1352555",
-      "cover": "covers/fleet-foxes-sun-giant-cd.jpg"
-    },
-    {
       "id": "fleet-foxes-first-collection-2006-2009-cd",
       "artist": "Fleet Foxes",
       "title": "First Collection 2006-2009",
@@ -512,6 +603,17 @@
       "label": "Valley Entertainment",
       "discogs": "https://www.discogs.com/release/12062682",
       "cover": "covers/george-winston-summer-cd.jpg"
+    },
+    {
+      "id": "gipsy-kings-the-best-of-the-gipsy-kings-cd",
+      "artist": "Gipsy Kings",
+      "title": "The Best of the Gipsy Kings",
+      "year": 1995,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Nonesuch",
+      "discogs": "https://www.discogs.com/release/728151",
+      "cover": "covers/gipsy-kings-the-best-of-the-gipsy-kings-cd.jpg"
     },
     {
       "id": "grizzly-bear-veckatimest-digital",
@@ -599,6 +701,17 @@
       "cover": "covers/jakatta-visions-digital.jpg"
     },
     {
+      "id": "john-williams-schindler-s-list-cd",
+      "artist": "John Williams",
+      "title": "Schindler's List",
+      "year": 1993,
+      "format": "cd",
+      "variant": "Soundtrack",
+      "label": "MCA Records",
+      "discogs": "https://www.discogs.com/release/8207116",
+      "cover": "covers/john-williams-schindler-s-list-cd.jpg"
+    },
+    {
       "id": "juanes-un-dia-normal-cd",
       "artist": "Juanes",
       "title": "Un Día Normal",
@@ -630,6 +743,16 @@
       "cover": "covers/juanes-parce-cd.jpg"
     },
     {
+      "id": "k-flay-every-where-is-some-where-cd",
+      "artist": "K.Flay",
+      "title": "Every Where Is Some Where",
+      "year": 2017,
+      "format": "cd",
+      "label": "Interscope Records / Night Street Records",
+      "discogs": "https://www.discogs.com/release/10134188",
+      "cover": "covers/k-flay-every-where-is-some-where-cd.jpg"
+    },
+    {
       "id": "kaskade-4am-digital",
       "artist": "Kaskade",
       "title": "4AM",
@@ -641,6 +764,28 @@
       "label": "Ultra Music",
       "acquired": "2026-07-23",
       "cover": "covers/kaskade-4am-digital.jpg"
+    },
+    {
+      "id": "kendrick-lamar-damn-cd",
+      "artist": "Kendrick Lamar",
+      "title": "DAMN.",
+      "year": 2017,
+      "format": "cd",
+      "variant": "Collectors edition",
+      "label": "Aftermath Entertainment / Interscope Records / Top Dawg Entertainment",
+      "discogs": "https://www.discogs.com/release/11254474",
+      "cover": "covers/kendrick-lamar-damn-cd.jpg"
+    },
+    {
+      "id": "kendrick-lamar-good-kid-m-a-a-d-city-cd",
+      "artist": "Kendrick Lamar",
+      "title": "good kid, m.A.A.d city",
+      "year": 2012,
+      "format": "cd",
+      "variant": "Deluxe, 2 CDs",
+      "label": "Aftermath Entertainment / Interscope Records / Top Dawg Entertainment",
+      "discogs": "https://www.discogs.com/release/3976200",
+      "cover": "covers/kendrick-lamar-good-kid-m-a-a-d-city-cd.jpg"
     },
     {
       "id": "kid-cudi-man-on-the-moon-ii-cd",
@@ -742,6 +887,24 @@
       "cover": "covers/matthew-dear-modafinil-blues-digital.jpg"
     },
     {
+      "id": "miike-snow-miike-snow-cd",
+      "artist": "Miike Snow",
+      "title": "Miike Snow",
+      "year": 2009,
+      "format": "cd",
+      "label": "Downtown",
+      "discogs": "https://www.discogs.com/release/1823878",
+      "cover": "covers/miike-snow-miike-snow-cd.jpg"
+    },
+    {
+      "id": "modest-mouse-good-news-for-people-who-love-bad-news-cd",
+      "artist": "Modest Mouse",
+      "title": "Good News for People Who Love Bad News",
+      "year": 2004,
+      "format": "cd",
+      "cover": "covers/modest-mouse-good-news-for-people-who-love-bad-news-cd.jpg"
+    },
+    {
       "id": "mogwai-black-bird-digital",
       "artist": "Mogwai",
       "title": "Black Bird",
@@ -776,6 +939,17 @@
       "cover": "covers/netsky-2-digital.jpg"
     },
     {
+      "id": "no-doubt-the-singles-1992-2003-cd",
+      "artist": "No Doubt",
+      "title": "The Singles 1992–2003",
+      "year": 2003,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Interscope Records",
+      "discogs": "https://www.discogs.com/release/948640",
+      "cover": "covers/no-doubt-the-singles-1992-2003-cd.jpg"
+    },
+    {
       "id": "odesza-summers-gone-digital",
       "artist": "ODESZA",
       "title": "Summer's Gone",
@@ -783,6 +957,15 @@
       "format": "digital",
       "acquired": "2026-07-23",
       "cover": "covers/odesza-summers-gone-digital.jpg"
+    },
+    {
+      "id": "pnk-mssundaztood-cd",
+      "artist": "P!nk",
+      "title": "M!ssundaztood",
+      "year": 2001,
+      "format": "cd",
+      "label": "Arista",
+      "cover": "covers/pnk-mssundaztood-cd.jpg"
     },
     {
       "id": "paradis-recto-verso-cd",
@@ -793,17 +976,6 @@
       "label": "Barclay / Riviera",
       "discogs": "https://www.discogs.com/release/9082509",
       "cover": "covers/paradis-recto-verso-cd.jpg"
-    },
-    {
-      "id": "paradis-recto-verso-cd-white",
-      "artist": "Paradis",
-      "title": "Recto Verso",
-      "year": 2016,
-      "format": "cd",
-      "variant": "White 2018 reissue",
-      "label": "Barclay / Riviera / Universal Music France",
-      "discogs": "https://www.discogs.com/release/22054231",
-      "cover": "covers/paradis-recto-verso-cd-white.jpg"
     },
     {
       "id": "peggy-gou-moment-digital",
@@ -817,6 +989,15 @@
       "variant": "EP",
       "acquired": "2026-08-05",
       "cover": "covers/peggy-gou-moment-digital.jpg"
+    },
+    {
+      "id": "phoenix-wolfgang-amadeus-phoenix-cd",
+      "artist": "Phoenix",
+      "title": "Wolfgang Amadeus Phoenix",
+      "year": 2009,
+      "format": "cd",
+      "label": "Loyauté / Glassnote",
+      "cover": "covers/phoenix-wolfgang-amadeus-phoenix-cd.jpg"
     },
     {
       "id": "polo-and-pan-caravelle-cd",
@@ -910,6 +1091,14 @@
       "cover": "covers/sebastian-skaf-piano-stories-the-elder-scrolls-cd.jpg"
     },
     {
+      "id": "simon-and-garfunkel-sounds-of-silence-cd",
+      "artist": "Simon & Garfunkel",
+      "title": "Sounds of Silence",
+      "year": 1966,
+      "format": "cd",
+      "cover": "covers/simon-and-garfunkel-sounds-of-silence-cd.jpg"
+    },
+    {
       "id": "snowmine-dialects-cd",
       "artist": "Snowmine",
       "title": "Dialects",
@@ -990,6 +1179,15 @@
       "cover": "covers/strfkr-future-past-life-digital.jpg"
     },
     {
+      "id": "tame-impala-lonerism-cd",
+      "artist": "Tame Impala",
+      "title": "Lonerism",
+      "year": 2012,
+      "format": "cd",
+      "label": "Modular Recordings / Interscope Records",
+      "cover": "covers/tame-impala-lonerism-cd.jpg"
+    },
+    {
       "id": "theodore-shapiro-severance-season-2-cd",
       "artist": "Theodore Shapiro",
       "title": "Severance: Season 2 (Apple TV+ Original Series Soundtrack)",
@@ -1022,6 +1220,26 @@
       "cover": "covers/theophany-time-s-end-ii-majora-s-mask-remixed-cd.jpg"
     },
     {
+      "id": "toad-the-wet-sprocket-dulcinea-cd",
+      "artist": "Toad The Wet Sprocket",
+      "title": "Dulcinea",
+      "year": 1994,
+      "format": "cd",
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/436668",
+      "cover": "covers/toad-the-wet-sprocket-dulcinea-cd.jpg"
+    },
+    {
+      "id": "toad-the-wet-sprocket-fear-cd",
+      "artist": "Toad The Wet Sprocket",
+      "title": "Fear",
+      "year": 1991,
+      "format": "cd",
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/436665",
+      "cover": "covers/toad-the-wet-sprocket-fear-cd.jpg"
+    },
+    {
       "id": "toad-the-wet-sprocket-ps-a-toad-retrospective-cd",
       "artist": "Toad The Wet Sprocket",
       "title": "PS (A Toad Retrospective)",
@@ -1049,6 +1267,7 @@
       "title": "Far Away Trains Passing By",
       "year": 2001,
       "format": "cd",
+      "variant": "2 CDs",
       "label": "Domino",
       "discogs": "https://www.discogs.com/release/557096",
       "cover": "covers/ulrich-schnauss-far-away-trains-passing-by-cd.jpg"
@@ -1072,6 +1291,35 @@
       "label": "Scripted Realities",
       "discogs": "https://www.discogs.com/release/15344679",
       "cover": "covers/ulrich-schnauss-goodbye-cd.jpg"
+    },
+    {
+      "id": "way-out-west-tuesday-maybe-cd",
+      "artist": "Way Out West",
+      "title": "Tuesday Maybe",
+      "year": 2017,
+      "format": "cd",
+      "label": "Anjunadeep",
+      "discogs": "https://www.discogs.com/release/10446428",
+      "cover": "covers/way-out-west-tuesday-maybe-cd.jpg"
+    },
+    {
+      "id": "wolfgang-amadeus-mozart-mozart-musical-masterpieces-cd",
+      "artist": "Wolfgang Amadeus Mozart",
+      "title": "Mozart: Musical Masterpieces",
+      "year": 2002,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "International Masters Publishers",
+      "cover": "covers/wolfgang-amadeus-mozart-mozart-musical-masterpieces-cd.jpg"
+    },
+    {
+      "id": "young-the-giant-young-the-giant-cd",
+      "artist": "Young the Giant",
+      "title": "Young the Giant",
+      "year": 2010,
+      "format": "cd",
+      "label": "Roadrunner Records",
+      "cover": "covers/young-the-giant-young-the-giant-cd.jpg"
     }
   ]
 }
