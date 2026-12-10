@@ -9,3 +9,4 @@ Build output for [albums.siena.codes](https://albums.siena.codes): my album coll
 - `index.html`: the grid, with `y2k.css` and `y2k.js` from y2k-ui beside it.
 - `playlists.html`: the playlists, one list at a time.
 - `history.html`: short notes on the gear and formats behind the shelf, with sources.
+- `fine.html`: why I think this site is fine to have up, covers included, with sources.
