@@ -1,0 +1,1896 @@
+{
+  "generated": "2026-12-09T08:01:11Z",
+  "counts": {
+    "total": 178,
+    "cd": 85,
+    "vinyl": 33,
+    "digital": 60,
+    "partial": 27
+  },
+  "albums": [
+    {
+      "id": "88bit-and-save-point-video-game-lofi-super-mario-64-cd",
+      "artist": "88bit & Save Point",
+      "title": "Video Game LoFi: Super Mario 64",
+      "year": 2022,
+      "format": "cd",
+      "label": "Curaga Records",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/38130783",
+      "cover": "covers/88bit-and-save-point-video-game-lofi-super-mario-64-cd.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-i-robot-vinyl",
+      "artist": "The Alan Parsons Project",
+      "title": "I Robot",
+      "year": 1977,
+      "format": "vinyl",
+      "label": "Cooking Vinyl",
+      "cover": "covers/the-alan-parsons-project-i-robot-vinyl.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-the-turn-of-a-friendly-card-vinyl-arista",
+      "artist": "The Alan Parsons Project",
+      "title": "The Turn of a Friendly Card",
+      "year": 1980,
+      "format": "vinyl",
+      "label": "Arista",
+      "cover": "covers/the-alan-parsons-project-the-turn-of-a-friendly-card-vinyl-arista.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-the-turn-of-a-friendly-card-vinyl-cooking-vinyl",
+      "artist": "The Alan Parsons Project",
+      "title": "The Turn of a Friendly Card",
+      "year": 1980,
+      "format": "vinyl",
+      "variant": "Blue vinyl, 2026 remaster",
+      "label": "Cooking Vinyl",
+      "acquired": "2026-04",
+      "discogs": "https://www.discogs.com/release/37022802",
+      "cover": "covers/the-alan-parsons-project-the-turn-of-a-friendly-card-vinyl-cooking-vinyl.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-eye-in-the-sky-cd",
+      "artist": "The Alan Parsons Project",
+      "title": "Eye in the Sky",
+      "year": 1982,
+      "format": "cd",
+      "variant": "2026 expanded remaster",
+      "label": "Cooking Vinyl",
+      "acquired": "2026-04",
+      "discogs": "https://www.discogs.com/release/36945648",
+      "cover": "covers/the-alan-parsons-project-eye-in-the-sky-cd.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-i-robot-cd",
+      "artist": "The Alan Parsons Project",
+      "title": "I Robot",
+      "year": 1977,
+      "format": "cd",
+      "label": "Cooking Vinyl",
+      "discogs": "https://www.discogs.com/release/35435989",
+      "cover": "covers/the-alan-parsons-project-i-robot-cd.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-eve-vinyl",
+      "artist": "The Alan Parsons Project",
+      "title": "Eve",
+      "year": 1979,
+      "format": "vinyl",
+      "label": "Arista / EMI Electrola",
+      "discogs": "https://www.discogs.com/release/373919",
+      "cover": "covers/the-alan-parsons-project-eve-vinyl.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-eye-in-the-sky-vinyl-arista",
+      "artist": "The Alan Parsons Project",
+      "title": "Eye In The Sky",
+      "year": 1982,
+      "format": "vinyl",
+      "label": "Arista",
+      "discogs": "https://www.discogs.com/release/13165237",
+      "cover": "covers/the-alan-parsons-project-eye-in-the-sky-vinyl-arista.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-eye-in-the-sky-vinyl-cooking-vinyl",
+      "artist": "The Alan Parsons Project",
+      "title": "Eye In The Sky",
+      "year": 1982,
+      "format": "vinyl",
+      "variant": "Coke Bottle Green vinyl, 2026 remaster",
+      "label": "Cooking Vinyl / Sony Music Commercial Music Group",
+      "acquired": "2026-04",
+      "discogs": "https://www.discogs.com/release/36964191",
+      "cover": "covers/the-alan-parsons-project-eye-in-the-sky-vinyl-cooking-vinyl.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-the-turn-of-a-friendly-card-cd",
+      "artist": "The Alan Parsons Project",
+      "title": "The Turn of a Friendly Card",
+      "year": 1980,
+      "format": "cd",
+      "variant": "2026 remaster",
+      "label": "Cooking Vinyl",
+      "acquired": "2026-04",
+      "discogs": "https://www.discogs.com/release/36911691",
+      "cover": "covers/the-alan-parsons-project-the-turn-of-a-friendly-card-cd.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-ammonia-avenue-vinyl",
+      "artist": "The Alan Parsons Project",
+      "title": "Ammonia Avenue",
+      "year": 1984,
+      "format": "vinyl",
+      "variant": "Transparent red vinyl, 2026 remaster",
+      "label": "Cooking Vinyl",
+      "acquired": "2026-04",
+      "discogs": "https://www.discogs.com/release/37023036",
+      "cover": "covers/the-alan-parsons-project-ammonia-avenue-vinyl.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-the-definitive-collection-cd",
+      "artist": "The Alan Parsons Project",
+      "title": "The Definitive Collection",
+      "year": 1997,
+      "format": "cd",
+      "variant": "Compilation, 2 CDs",
+      "label": "Arista",
+      "notes": "Not ripped",
+      "cover": "covers/the-alan-parsons-project-the-definitive-collection-cd.jpg"
+    },
+    {
+      "id": "the-allman-brothers-band-a-decade-of-hits-1969-1979-cd",
+      "artist": "The Allman Brothers Band",
+      "title": "A Decade of Hits 1969–1979",
+      "year": 1991,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Polydor",
+      "notes": "Not ripped",
+      "cover": "covers/the-allman-brothers-band-a-decade-of-hits-1969-1979-cd.jpg"
+    },
+    {
+      "id": "atlus-sound-team-persona-3-reload-megamix-vinyl",
+      "artist": "Atlus Sound Team",
+      "title": "Persona 3 Reload Megamix",
+      "year": 2025,
+      "format": "vinyl",
+      "variant": "Soundtrack",
+      "label": "iam8bit",
+      "cover": "covers/atlus-sound-team-persona-3-reload-megamix-vinyl.jpg"
+    },
+    {
+      "id": "atlus-sound-team-persona-4-megamix-vinyl",
+      "artist": "Atlus Sound Team",
+      "title": "Persona 4 Megamix",
+      "year": 2025,
+      "format": "vinyl",
+      "variant": "Soundtrack",
+      "label": "iam8bit",
+      "cover": "covers/atlus-sound-team-persona-4-megamix-vinyl.jpg"
+    },
+    {
+      "id": "axel-thesleff-bad-karma-digital",
+      "artist": "Axel Thesleff",
+      "title": "Bad Karma",
+      "year": 2014,
+      "format": "digital",
+      "tracks": [
+        "Bad Karma"
+      ],
+      "acquired": "2026-08-05",
+      "cover": "covers/axel-thesleff-bad-karma-digital.jpg"
+    },
+    {
+      "id": "bear-mccreary-so-say-we-all-cd",
+      "artist": "Bear McCreary",
+      "title": "So Say We All",
+      "year": 2021,
+      "format": "cd",
+      "label": "Sparks & Shadows",
+      "discogs": "https://www.discogs.com/release/19167841",
+      "cover": "covers/bear-mccreary-so-say-we-all-cd.jpg"
+    },
+    {
+      "id": "benny-benassi-come-fly-away-digital",
+      "artist": "Benny Benassi feat. Channing",
+      "title": "Come Fly Away",
+      "year": 2013,
+      "format": "digital",
+      "tracks": [
+        "Come Fly Away (Soha & Adam K Remix)"
+      ],
+      "label": "Ultra",
+      "cover": "covers/benny-benassi-come-fly-away-digital.jpg"
+    },
+    {
+      "id": "bill-withers-bill-withers-greatest-hits-vinyl",
+      "artist": "Bill Withers",
+      "title": "Bill Withers' Greatest Hits",
+      "year": 1981,
+      "format": "vinyl",
+      "variant": "Compilation",
+      "label": "Columbia",
+      "cover": "covers/bill-withers-bill-withers-greatest-hits-vinyl.jpg"
+    },
+    {
+      "id": "billy-joel-the-stranger-vinyl",
+      "artist": "Billy Joel",
+      "title": "The Stranger",
+      "year": 1977,
+      "format": "vinyl",
+      "label": "Columbia / Legacy",
+      "cover": "covers/billy-joel-the-stranger-vinyl.jpg"
+    },
+    {
+      "id": "billy-joel-the-essential-billy-joel-cd",
+      "artist": "Billy Joel",
+      "title": "The Essential Billy Joel",
+      "year": 2001,
+      "format": "cd",
+      "variant": "Compilation, 2 CDs",
+      "discs": 2,
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/2655527",
+      "cover": "covers/billy-joel-the-essential-billy-joel-cd.jpg"
+    },
+    {
+      "id": "billy-joel-the-stranger-cd",
+      "artist": "Billy Joel",
+      "title": "The Stranger",
+      "year": 1977,
+      "format": "cd",
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/21621631",
+      "cover": "covers/billy-joel-the-stranger-cd.jpg"
+    },
+    {
+      "id": "the-black-keys-el-camino-cd",
+      "artist": "The Black Keys",
+      "title": "El Camino",
+      "year": 2011,
+      "format": "cd",
+      "label": "Nonesuch",
+      "discogs": "https://www.discogs.com/release/3269809",
+      "cover": "covers/the-black-keys-el-camino-cd.jpg"
+    },
+    {
+      "id": "bob-moses-battle-lines-cd",
+      "artist": "Bob Moses",
+      "title": "Battle Lines",
+      "year": 2018,
+      "format": "cd",
+      "label": "Domino",
+      "discogs": "https://www.discogs.com/release/12512825",
+      "cover": "covers/bob-moses-battle-lines-cd.jpg"
+    },
+    {
+      "id": "bob-moses-days-gone-by-cd",
+      "artist": "Bob Moses",
+      "title": "Days Gone By",
+      "year": 2015,
+      "format": "cd",
+      "label": "Domino",
+      "discogs": "https://www.discogs.com/release/7537181",
+      "cover": "covers/bob-moses-days-gone-by-cd.jpg"
+    },
+    {
+      "id": "bob-moses-battle-lines-vinyl",
+      "artist": "Bob Moses",
+      "title": "Battle Lines",
+      "year": 2018,
+      "format": "vinyl",
+      "label": "Domino",
+      "cover": "covers/bob-moses-battle-lines-vinyl.jpg"
+    },
+    {
+      "id": "buena-vista-social-club-buena-vista-social-club-cd",
+      "artist": "Buena Vista Social Club",
+      "title": "Buena Vista Social Club",
+      "year": 1997,
+      "format": "cd",
+      "variant": "25th anniversary edition, 2 CDs",
+      "discs": 2,
+      "label": "World Circuit / BMG",
+      "discogs": "https://www.discogs.com/release/20265751",
+      "notes": "Disc 1 not ripped",
+      "cover": "covers/buena-vista-social-club-buena-vista-social-club-cd.jpg"
+    },
+    {
+      "id": "camel-power-club-sputnik-ii-oboe-digital",
+      "artist": "Camel Power Club",
+      "title": "Sputnik II - Oboe",
+      "year": 2023,
+      "format": "digital",
+      "tracks": [
+        "Sputnik II - Oboe"
+      ],
+      "acquired": "2026-08-05",
+      "cover": "covers/camel-power-club-sputnik-ii-oboe-digital.jpg"
+    },
+    {
+      "id": "cherub-doses-and-mimosas-digital",
+      "artist": "Cherub",
+      "title": "Doses & Mimosas",
+      "year": 2013,
+      "format": "digital",
+      "tracks": [
+        "Doses & Mimosas"
+      ],
+      "label": "Columbia",
+      "cover": "covers/cherub-doses-and-mimosas-digital.jpg"
+    },
+    {
+      "id": "chicago-chicago-ix-chicago-s-greatest-hits-cd",
+      "artist": "Chicago",
+      "title": "Chicago IX: Chicago's Greatest Hits",
+      "year": 1975,
+      "format": "cd",
+      "variant": "Compilation, expanded edition",
+      "label": "Rhino",
+      "notes": "Not ripped",
+      "cover": "covers/chicago-chicago-ix-chicago-s-greatest-hits-cd.jpg"
+    },
+    {
+      "id": "chicago-love-songs-cd",
+      "artist": "Chicago",
+      "title": "Love Songs",
+      "year": 2005,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Rhino",
+      "discogs": "https://www.discogs.com/release/6331143",
+      "cover": "covers/chicago-love-songs-cd.jpg"
+    },
+    {
+      "id": "chris-bekker-and-farius-london-sunrise-digital",
+      "artist": "Chris Bekker & Farius",
+      "title": "London Sunrise",
+      "year": 2016,
+      "format": "digital",
+      "tracks": [
+        "London Sunrise (Radio Edit)"
+      ],
+      "label": "VANDIT Records",
+      "cover": "covers/chris-bekker-and-farius-london-sunrise-digital.jpg"
+    },
+    {
+      "id": "the-clash-sandinista-cd",
+      "artist": "The Clash",
+      "title": "Sandinista!",
+      "year": 1980,
+      "format": "cd",
+      "variant": "2 CDs",
+      "discs": 2,
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/228931",
+      "cover": "covers/the-clash-sandinista-cd.jpg"
+    },
+    {
+      "id": "collective-soul-collective-soul-cd",
+      "artist": "Collective Soul",
+      "title": "Collective Soul",
+      "year": 1995,
+      "format": "cd",
+      "label": "Atlantic",
+      "discogs": "https://www.discogs.com/release/441884",
+      "notes": "Not ripped",
+      "cover": "covers/collective-soul-collective-soul-cd.jpg"
+    },
+    {
+      "id": "counting-crows-films-about-ghosts-the-best-of-cd",
+      "artist": "Counting Crows",
+      "title": "Films About Ghosts: The Best Of…",
+      "year": 2003,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Geffen",
+      "discogs": "https://www.discogs.com/release/1187112",
+      "cover": "covers/counting-crows-films-about-ghosts-the-best-of-cd.jpg"
+    },
+    {
+      "id": "crash-test-dummies-god-shuffled-his-feet-cd",
+      "artist": "Crash Test Dummies",
+      "title": "God Shuffled His Feet",
+      "year": 1993,
+      "format": "cd",
+      "label": "Arista / BMG",
+      "discogs": "https://www.discogs.com/release/14951044",
+      "cover": "covers/crash-test-dummies-god-shuffled-his-feet-cd.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-1-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 1",
+      "year": 2013,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-1-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-2-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 2",
+      "year": 2013,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-2-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-3-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 3",
+      "year": 2013,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-3-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-4-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 4",
+      "year": 2013,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-4-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-5-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 5",
+      "year": 2013,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-5-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-10-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 10",
+      "year": 2014,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-10-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-11-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 11",
+      "year": 2014,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-11-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-6-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 6",
+      "year": 2014,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-6-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-7-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 7",
+      "year": 2014,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-7-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-8-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 8",
+      "year": 2014,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-8-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-9-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 9",
+      "year": 2014,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-9-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-12-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 12",
+      "year": 2015,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-12-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-13-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 13",
+      "year": 2015,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-13-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-14-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 14",
+      "year": 2015,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-14-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-15-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 15",
+      "year": 2015,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-15-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-16-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 16",
+      "year": 2016,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-16-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-17-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 17",
+      "year": 2016,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-17-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-18-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 18",
+      "year": 2017,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-18-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-19-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 19",
+      "year": 2017,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-19-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-20-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 20",
+      "year": 2017,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-20-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-21-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 21",
+      "year": 2018,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-21-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-22-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 22",
+      "year": 2019,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-22-digital.jpg"
+    },
+    {
+      "id": "crinkles-soundtrack-from-a-box-23-digital",
+      "artist": "Crinkles",
+      "title": "Soundtrack from a Box 23",
+      "year": 2020,
+      "format": "digital",
+      "acquired": "2021-08-16",
+      "cover": "covers/crinkles-soundtrack-from-a-box-23-digital.jpg"
+    },
+    {
+      "id": "the-cure-greatest-hits-cd",
+      "artist": "The Cure",
+      "title": "Greatest Hits",
+      "year": 2001,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Fiction",
+      "notes": "Not ripped",
+      "cover": "covers/the-cure-greatest-hits-cd.jpg"
+    },
+    {
+      "id": "dario-marianelli-pride-and-prejudice-cd",
+      "artist": "Dario Marianelli",
+      "title": "Pride & Prejudice",
+      "year": 2005,
+      "format": "cd",
+      "variant": "Soundtrack",
+      "label": "Decca",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/7205548",
+      "cover": "covers/dario-marianelli-pride-and-prejudice-cd.jpg"
+    },
+    {
+      "id": "dave-matthews-band-remember-two-things-cd",
+      "artist": "Dave Matthews Band",
+      "title": "Remember Two Things",
+      "year": 1993,
+      "format": "cd",
+      "label": "Bama Rags",
+      "discogs": "https://www.discogs.com/release/1579881",
+      "cover": "covers/dave-matthews-band-remember-two-things-cd.jpg"
+    },
+    {
+      "id": "david-peacock-hollow-knight-piano-collections-cd",
+      "artist": "David Peacock",
+      "title": "Hollow Knight Piano Collections",
+      "year": 2019,
+      "format": "cd",
+      "label": "Materia Collective",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/25567381",
+      "cover": "covers/david-peacock-hollow-knight-piano-collections-cd.jpg"
+    },
+    {
+      "id": "deadmau5-random-album-title-cd",
+      "artist": "deadmau5",
+      "title": "Random Album Title",
+      "year": 2008,
+      "format": "cd",
+      "label": "Ultra Records",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/1544216",
+      "notes": "Not ripped",
+      "cover": "covers/deadmau5-random-album-title-cd.jpg"
+    },
+    {
+      "id": "deadmau5-album-title-goes-here-digital",
+      "artist": "deadmau5",
+      "title": "> album title goes here <",
+      "year": 2012,
+      "format": "digital",
+      "tracks": [
+        "The Veldt (8 Minute Edit) feat. Chris James"
+      ],
+      "acquired": "2026-07-24",
+      "cover": "covers/deadmau5-album-title-goes-here-digital.jpg"
+    },
+    {
+      "id": "deadmau5-stuff-i-used-to-do-digital",
+      "artist": "deadmau5",
+      "title": "stuff i used to do",
+      "year": 2017,
+      "format": "digital",
+      "tracks": [
+        "Screen door"
+      ],
+      "acquired": "2026-07-24",
+      "cover": "covers/deadmau5-stuff-i-used-to-do-digital.jpg"
+    },
+    {
+      "id": "deadmau5-and-kaskade-i-remember-digital",
+      "artist": "deadmau5 & Kaskade",
+      "title": "I Remember",
+      "year": 2009,
+      "format": "digital",
+      "tracks": [
+        "I Remember (Vocal Mix)"
+      ],
+      "acquired": "2026-07-24",
+      "cover": "covers/deadmau5-and-kaskade-i-remember-digital.jpg"
+    },
+    {
+      "id": "direct-too-far-away-digital",
+      "artist": "Direct",
+      "title": "Too far Away",
+      "year": 2017,
+      "format": "digital",
+      "tracks": [
+        "Too far Away"
+      ],
+      "label": "Monstercat",
+      "acquired": "2026-08-05",
+      "cover": "covers/direct-too-far-away-digital.jpg"
+    },
+    {
+      "id": "earth-wind-and-fire-greatest-hits-cd",
+      "artist": "Earth, Wind & Fire",
+      "title": "Greatest Hits",
+      "year": 1998,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Columbia / Legacy",
+      "notes": "Not ripped",
+      "cover": "covers/earth-wind-and-fire-greatest-hits-cd.jpg"
+    },
+    {
+      "id": "eidola-the-architect-cd",
+      "artist": "Eidola",
+      "title": "The Architect",
+      "year": 2021,
+      "format": "cd",
+      "label": "Blue Swan Records / Rise Records",
+      "discogs": "https://www.discogs.com/release/20614147",
+      "cover": "covers/eidola-the-architect-cd.jpg"
+    },
+    {
+      "id": "fleet-foxes-first-collection-2006-2009-cd",
+      "artist": "Fleet Foxes",
+      "title": "First Collection 2006-2009",
+      "year": 2018,
+      "format": "cd",
+      "variant": "4 CDs",
+      "discs": 4,
+      "label": "Sub Pop",
+      "discogs": "https://www.discogs.com/release/37547805",
+      "cover": "covers/fleet-foxes-first-collection-2006-2009-cd.jpg"
+    },
+    {
+      "id": "fleetwood-mac-greatest-hits-cd",
+      "artist": "Fleetwood Mac",
+      "title": "Greatest Hits",
+      "year": 1988,
+      "format": "cd",
+      "variant": "Compilation, deluxe edition, 2 CDs",
+      "label": "Warner Records",
+      "notes": "Not ripped",
+      "cover": "covers/fleetwood-mac-greatest-hits-cd.jpg"
+    },
+    {
+      "id": "foster-the-people-torches-cd",
+      "artist": "Foster the People",
+      "title": "Torches",
+      "year": 2011,
+      "format": "cd",
+      "label": "StarTime International / Columbia",
+      "notes": "Not ripped",
+      "cover": "covers/foster-the-people-torches-cd.jpg"
+    },
+    {
+      "id": "george-winston-autumn-cd",
+      "artist": "George Winston",
+      "title": "Autumn",
+      "year": 1980,
+      "format": "cd",
+      "label": "Valley Entertainment",
+      "discogs": "https://www.discogs.com/release/12334857",
+      "cover": "covers/george-winston-autumn-cd.jpg"
+    },
+    {
+      "id": "george-winston-december-cd",
+      "artist": "George Winston",
+      "title": "December",
+      "year": 1982,
+      "format": "cd",
+      "variant": "20th anniversary edition",
+      "label": "Windham Hill Records / Dancing Cat Records",
+      "discogs": "https://www.discogs.com/release/30800817",
+      "cover": "covers/george-winston-december-cd.jpg"
+    },
+    {
+      "id": "george-winston-summer-cd",
+      "artist": "George Winston",
+      "title": "Summer",
+      "year": 1991,
+      "format": "cd",
+      "label": "Valley Entertainment",
+      "discogs": "https://www.discogs.com/release/12062682",
+      "cover": "covers/george-winston-summer-cd.jpg"
+    },
+    {
+      "id": "gipsy-kings-the-best-of-the-gipsy-kings-cd",
+      "artist": "Gipsy Kings",
+      "title": "The Best of the Gipsy Kings",
+      "year": 1995,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Nonesuch",
+      "discogs": "https://www.discogs.com/release/728151",
+      "cover": "covers/gipsy-kings-the-best-of-the-gipsy-kings-cd.jpg"
+    },
+    {
+      "id": "grizzly-bear-veckatimest-digital",
+      "artist": "Grizzly Bear",
+      "title": "Veckatimest",
+      "year": 2009,
+      "format": "digital",
+      "tracks": [
+        "Two Weeks"
+      ],
+      "acquired": "2026-08-05",
+      "cover": "covers/grizzly-bear-veckatimest-digital.jpg"
+    },
+    {
+      "id": "grum-deep-state-cd",
+      "artist": "Grum",
+      "title": "Deep State",
+      "year": 2019,
+      "format": "cd",
+      "label": "Anjunabeats",
+      "discogs": "https://www.discogs.com/release/14372734",
+      "notes": "Not ripped",
+      "cover": "covers/grum-deep-state-cd.jpg"
+    },
+    {
+      "id": "guy-gerber-what-to-do-digital",
+      "artist": "Guy Gerber",
+      "title": "What To Do",
+      "year": 2018,
+      "format": "digital",
+      "tracks": [
+        "What To Do (Original Mix)"
+      ],
+      "variant": "EP",
+      "acquired": "2026-07-23",
+      "cover": "covers/guy-gerber-what-to-do-digital.jpg"
+    },
+    {
+      "id": "harry-gregson-williams-and-john-powell-shrek-cd",
+      "artist": "Harry Gregson-Williams & John Powell",
+      "title": "Shrek",
+      "year": 2001,
+      "format": "cd",
+      "variant": "Soundtrack, 25th anniversary edition",
+      "label": "Varèse Sarabande",
+      "notes": "Not ripped",
+      "cover": "covers/harry-gregson-williams-and-john-powell-shrek-cd.jpg"
+    },
+    {
+      "id": "hiroshi-suzuki-cat-cd",
+      "artist": "Hiroshi Suzuki",
+      "title": "Cat",
+      "year": 1975,
+      "format": "cd",
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/6394073",
+      "cover": "covers/hiroshi-suzuki-cat-cd.jpg"
+    },
+    {
+      "id": "home-falling-into-place-digital",
+      "artist": "HOME",
+      "title": "Falling Into Place",
+      "year": 2016,
+      "format": "digital",
+      "acquired": "2026-07-24",
+      "cover": "covers/home-falling-into-place-digital.jpg"
+    },
+    {
+      "id": "imogen-heap-speak-for-yourself-cd",
+      "artist": "Imogen Heap",
+      "title": "Speak For Yourself",
+      "year": 2005,
+      "format": "cd",
+      "variant": "20th anniversary edition",
+      "label": "Megaphonic Records",
+      "discogs": "https://www.discogs.com/release/36050815",
+      "cover": "covers/imogen-heap-speak-for-yourself-cd.jpg"
+    },
+    {
+      "id": "incubus-light-grenades-cd",
+      "artist": "Incubus",
+      "title": "Light Grenades",
+      "year": 2006,
+      "format": "cd",
+      "label": "Epic / Immortal Records",
+      "discogs": "https://www.discogs.com/release/1335553",
+      "notes": "Not ripped",
+      "cover": "covers/incubus-light-grenades-cd.jpg"
+    },
+    {
+      "id": "ivy-long-distance-digital",
+      "artist": "Ivy",
+      "title": "Long Distance",
+      "year": 2000,
+      "format": "digital",
+      "tracks": [
+        "Edge Of The Ocean"
+      ],
+      "acquired": "2026-12-05",
+      "cover": "covers/ivy-long-distance-digital.jpg"
+    },
+    {
+      "id": "jakatta-visions-digital",
+      "artist": "Jakatta",
+      "title": "Visions",
+      "year": 2002,
+      "format": "digital",
+      "label": "Z Records",
+      "acquired": "2026-07-24",
+      "cover": "covers/jakatta-visions-digital.jpg"
+    },
+    {
+      "id": "jenavieve-and-the-winding-boys-sleepy-time-dream-team-cd",
+      "artist": "Jenavieve and the Winding Boys",
+      "title": "Sleepy Time Dream Team",
+      "year": 2022,
+      "format": "cd",
+      "label": "Bigtone Records",
+      "discogs": "https://www.discogs.com/release/28712833",
+      "notes": "Not ripped",
+      "cover": "covers/jenavieve-and-the-winding-boys-sleepy-time-dream-team-cd.jpg"
+    },
+    {
+      "id": "jeremy-soule-the-elder-scrolls-v-skyrim-vinyl",
+      "artist": "Jeremy Soule",
+      "title": "The Elder Scrolls V: Skyrim",
+      "year": 2011,
+      "format": "vinyl",
+      "variant": "Soundtrack, ultimate edition box set, 4 LPs",
+      "label": "Spacelab9",
+      "cover": "covers/jeremy-soule-the-elder-scrolls-v-skyrim-vinyl.jpg"
+    },
+    {
+      "id": "jeremy-soule-the-elder-scrolls-v-skyrim-atmospheres-vinyl",
+      "artist": "Jeremy Soule",
+      "title": "The Elder Scrolls V: Skyrim: Atmospheres",
+      "year": 2017,
+      "format": "vinyl",
+      "variant": "Soundtrack",
+      "label": "Spacelab9",
+      "cover": "covers/jeremy-soule-the-elder-scrolls-v-skyrim-atmospheres-vinyl.jpg"
+    },
+    {
+      "id": "jim-croce-life-and-times-vinyl",
+      "artist": "Jim Croce",
+      "title": "Life and Times",
+      "year": 1973,
+      "format": "vinyl",
+      "label": "ABC Records",
+      "cover": "covers/jim-croce-life-and-times-vinyl.jpg"
+    },
+    {
+      "id": "joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-cd",
+      "artist": "Joe Hisaishi",
+      "title": "A Symphonic Celebration: Music from the Studio Ghibli Films of Hayao Miyazaki",
+      "year": 2023,
+      "format": "cd",
+      "variant": "Royal Philharmonic Orchestra",
+      "label": "Deutsche Grammophon",
+      "notes": "Not ripped",
+      "cover": "covers/joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-cd.jpg"
+    },
+    {
+      "id": "john-williams-schindler-s-list-cd",
+      "artist": "John Williams",
+      "title": "Schindler's List",
+      "year": 1993,
+      "format": "cd",
+      "variant": "Soundtrack",
+      "label": "MCA Records",
+      "discogs": "https://www.discogs.com/release/8207116",
+      "cover": "covers/john-williams-schindler-s-list-cd.jpg"
+    },
+    {
+      "id": "juanes-un-dia-normal-cd",
+      "artist": "Juanes",
+      "title": "Un Día Normal",
+      "year": 2002,
+      "format": "cd",
+      "label": "Surco Records J.V.",
+      "discogs": "https://www.discogs.com/release/3458729",
+      "notes": "Not ripped",
+      "cover": "covers/juanes-un-dia-normal-cd.jpg"
+    },
+    {
+      "id": "juanes-un-dia-normal-vinyl",
+      "artist": "Juanes",
+      "title": "Un Día Normal",
+      "year": 2002,
+      "format": "vinyl",
+      "variant": "20th anniversary edition, 3 LPs",
+      "label": "Universal Music Latino",
+      "cover": "covers/juanes-un-dia-normal-vinyl.jpg"
+    },
+    {
+      "id": "juanes-la-vida-es-un-ratico-cd",
+      "artist": "Juanes",
+      "title": "La Vida… Es Un Ratico",
+      "year": 2007,
+      "format": "cd",
+      "variant": "Deluxe, with DVD",
+      "label": "Universal Music Latino",
+      "discogs": "https://www.discogs.com/release/14406041",
+      "notes": "Not ripped",
+      "cover": "covers/juanes-la-vida-es-un-ratico-cd.jpg"
+    },
+    {
+      "id": "juanes-parce-cd",
+      "artist": "Juanes",
+      "title": "P.A.R.C.E.",
+      "year": 2010,
+      "format": "cd",
+      "label": "Universal Music Latino",
+      "discogs": "https://www.discogs.com/release/3823398",
+      "cover": "covers/juanes-parce-cd.jpg"
+    },
+    {
+      "id": "k-flay-every-where-is-some-where-cd",
+      "artist": "K.Flay",
+      "title": "Every Where Is Some Where",
+      "year": 2017,
+      "format": "cd",
+      "label": "Interscope Records / Night Street Records",
+      "discogs": "https://www.discogs.com/release/10134188",
+      "cover": "covers/k-flay-every-where-is-some-where-cd.jpg"
+    },
+    {
+      "id": "kaskade-4am-digital",
+      "artist": "Kaskade",
+      "title": "4AM",
+      "year": 2010,
+      "format": "digital",
+      "tracks": [
+        "4AM (Adam K & Soha Mix)"
+      ],
+      "label": "Ultra Music",
+      "acquired": "2026-07-23",
+      "cover": "covers/kaskade-4am-digital.jpg"
+    },
+    {
+      "id": "kelly-clarkson-breakaway-cd",
+      "artist": "Kelly Clarkson",
+      "title": "Breakaway",
+      "year": 2004,
+      "format": "cd",
+      "label": "RCA",
+      "notes": "Not ripped",
+      "cover": "covers/kelly-clarkson-breakaway-cd.jpg"
+    },
+    {
+      "id": "kendrick-lamar-damn-cd",
+      "artist": "Kendrick Lamar",
+      "title": "DAMN.",
+      "year": 2017,
+      "format": "cd",
+      "variant": "Collectors edition",
+      "label": "Aftermath Entertainment / Interscope Records / Top Dawg Entertainment",
+      "discogs": "https://www.discogs.com/release/11254474",
+      "cover": "covers/kendrick-lamar-damn-cd.jpg"
+    },
+    {
+      "id": "kendrick-lamar-good-kid-m-a-a-d-city-cd",
+      "artist": "Kendrick Lamar",
+      "title": "good kid, m.A.A.d city",
+      "year": 2012,
+      "format": "cd",
+      "variant": "Deluxe, 2 CDs",
+      "discs": 2,
+      "label": "Aftermath Entertainment / Interscope Records / Top Dawg Entertainment",
+      "discogs": "https://www.discogs.com/release/27475695",
+      "cover": "covers/kendrick-lamar-good-kid-m-a-a-d-city-cd.jpg"
+    },
+    {
+      "id": "kid-cudi-day-n-nite-nightmare-vinyl",
+      "artist": "Kid Cudi",
+      "title": "Day 'N' Nite (Nightmare)",
+      "year": 2008,
+      "format": "vinyl",
+      "variant": "Red 7-inch single",
+      "acquired": "2026-11-19",
+      "cover": "covers/kid-cudi-day-n-nite-nightmare-vinyl.jpg"
+    },
+    {
+      "id": "kid-cudi-day-n-nite-pursuit-of-happiness-vinyl",
+      "artist": "Kid Cudi",
+      "title": "Day 'N' Nite / Pursuit Of Happiness",
+      "year": 2008,
+      "format": "vinyl",
+      "variant": "Tiny Vinyl, 4-inch single",
+      "label": "Republic Records",
+      "discogs": "https://www.discogs.com/release/36113173",
+      "cover": "covers/kid-cudi-day-n-nite-pursuit-of-happiness-vinyl.jpg"
+    },
+    {
+      "id": "kid-cudi-man-on-the-moon-the-end-of-day-digital",
+      "artist": "Kid Cudi",
+      "title": "Man On The Moon: The End Of Day",
+      "year": 2009,
+      "format": "digital",
+      "variant": "Deluxe",
+      "label": "Universal Motown",
+      "acquired": "2026-11-19",
+      "cover": "covers/kid-cudi-man-on-the-moon-the-end-of-day-digital.jpg"
+    },
+    {
+      "id": "kid-cudi-man-on-the-moon-ii-cd",
+      "artist": "Kid Cudi",
+      "title": "Man On The Moon II: The Legend Of Mr. Rager",
+      "year": 2010,
+      "format": "cd",
+      "label": "Universal Motown",
+      "discogs": "https://www.discogs.com/release/2617698",
+      "cover": "covers/kid-cudi-man-on-the-moon-ii-cd.jpg"
+    },
+    {
+      "id": "kid-cudi-man-on-the-moon-ii-digital",
+      "artist": "Kid Cudi",
+      "title": "Man On The Moon II: The Legend Of Mr. Rager",
+      "year": 2010,
+      "format": "digital",
+      "variant": "Deluxe",
+      "label": "Universal Motown",
+      "acquired": "2026-11-19",
+      "cover": "covers/kid-cudi-man-on-the-moon-ii-digital.jpg"
+    },
+    {
+      "id": "the-knocks-and-st-lucia-modern-hearts-digital",
+      "artist": "The Knocks & St. Lucia",
+      "title": "Modern Hearts",
+      "year": 2013,
+      "format": "digital",
+      "tracks": [
+        "Modern Hearts"
+      ],
+      "label": "Interscope Records",
+      "cover": "covers/the-knocks-and-st-lucia-modern-hearts-digital.jpg"
+    },
+    {
+      "id": "late-night-alumni-uncharted-digital",
+      "artist": "Late Night Alumni",
+      "title": "Uncharted",
+      "year": 2009,
+      "format": "digital",
+      "tracks": [
+        "Uncharted"
+      ],
+      "label": "Ultra",
+      "cover": "covers/late-night-alumni-uncharted-digital.jpg"
+    },
+    {
+      "id": "lauryn-hill-the-miseducation-of-lauryn-hill-cd",
+      "artist": "Lauryn Hill",
+      "title": "The Miseducation Of Lauryn Hill",
+      "year": 1998,
+      "format": "cd",
+      "label": "Ruffhouse Records",
+      "discogs": "https://www.discogs.com/release/3871638",
+      "notes": "Not ripped",
+      "cover": "covers/lauryn-hill-the-miseducation-of-lauryn-hill-cd.jpg"
+    },
+    {
+      "id": "le-youth-about-us-digital",
+      "artist": "Le Youth feat. Emme",
+      "title": "About Us",
+      "year": 2020,
+      "format": "digital",
+      "tracks": [
+        "About Us (feat. EMME)"
+      ],
+      "label": "Spinnin Deep",
+      "cover": "covers/le-youth-about-us-digital.jpg"
+    },
+    {
+      "id": "ludwig-van-beethoven-symphony-no-5-cd",
+      "artist": "Ludwig van Beethoven",
+      "title": "Symphony No. 5",
+      "year": 1982,
+      "format": "cd",
+      "variant": "Giulini, Los Angeles Philharmonic",
+      "label": "Deutsche Grammophon",
+      "cover": "covers/ludwig-van-beethoven-symphony-no-5-cd.jpg"
+    },
+    {
+      "id": "madonna-something-to-remember-cd",
+      "artist": "Madonna",
+      "title": "Something to Remember",
+      "year": 1995,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Maverick / Warner Bros. Records",
+      "notes": "Not ripped",
+      "cover": "covers/madonna-something-to-remember-cd.jpg"
+    },
+    {
+      "id": "marina-and-the-diamonds-the-family-jewels-cd",
+      "artist": "Marina & The Diamonds",
+      "title": "The Family Jewels",
+      "year": 2010,
+      "format": "cd",
+      "label": "Chop Shop Records / Atlantic",
+      "discogs": "https://www.discogs.com/release/2301439",
+      "cover": "covers/marina-and-the-diamonds-the-family-jewels-cd.jpg"
+    },
+    {
+      "id": "marina-and-the-diamonds-electra-heart-cd",
+      "artist": "Marina & The Diamonds",
+      "title": "Electra Heart",
+      "year": 2012,
+      "format": "cd",
+      "label": "Elektra",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/3728172",
+      "notes": "Not ripped",
+      "cover": "covers/marina-and-the-diamonds-electra-heart-cd.jpg"
+    },
+    {
+      "id": "martin-o-donnell-and-michael-salvatori-oni-cd",
+      "artist": "Martin O'Donnell & Michael Salvatori",
+      "title": "Oni",
+      "year": 2001,
+      "format": "cd",
+      "variant": "Soundtrack, Best Buy promo",
+      "label": "TotalAudio",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/1733138",
+      "cover": "covers/martin-o-donnell-and-michael-salvatori-oni-cd.jpg"
+    },
+    {
+      "id": "martin-o-donnell-and-michael-salvatori-halo-combat-evolved-vinyl",
+      "artist": "Martin O'Donnell & Michael Salvatori",
+      "title": "Halo: Combat Evolved",
+      "year": 2002,
+      "format": "vinyl",
+      "variant": "Soundtrack, 2 LPs",
+      "label": "Laced Records",
+      "cover": "covers/martin-o-donnell-and-michael-salvatori-halo-combat-evolved-vinyl.jpg"
+    },
+    {
+      "id": "martin-o-donnell-and-michael-salvatori-halo-2-vinyl",
+      "artist": "Martin O'Donnell & Michael Salvatori",
+      "title": "Halo 2",
+      "year": 2004,
+      "format": "vinyl",
+      "variant": "Soundtrack, 3 LPs",
+      "label": "Laced Records",
+      "cover": "covers/martin-o-donnell-and-michael-salvatori-halo-2-vinyl.jpg"
+    },
+    {
+      "id": "matthew-dear-modafinil-blues-digital",
+      "artist": "Matthew Dear",
+      "title": "Modafinil Blues",
+      "year": 2017,
+      "format": "digital",
+      "variant": "Single",
+      "acquired": "2026-08-05",
+      "cover": "covers/matthew-dear-modafinil-blues-digital.jpg"
+    },
+    {
+      "id": "miike-snow-miike-snow-cd",
+      "artist": "Miike Snow",
+      "title": "Miike Snow",
+      "year": 2009,
+      "format": "cd",
+      "label": "Downtown",
+      "discogs": "https://www.discogs.com/release/1823878",
+      "cover": "covers/miike-snow-miike-snow-cd.jpg"
+    },
+    {
+      "id": "modest-mouse-good-news-for-people-who-love-bad-news-cd",
+      "artist": "Modest Mouse",
+      "title": "Good News for People Who Love Bad News",
+      "year": 2004,
+      "format": "cd",
+      "discogs": "https://www.discogs.com/release/397686",
+      "cover": "covers/modest-mouse-good-news-for-people-who-love-bad-news-cd.jpg"
+    },
+    {
+      "id": "mogwai-black-bird-digital",
+      "artist": "Mogwai",
+      "title": "Black Bird",
+      "year": 2022,
+      "format": "digital",
+      "variant": "Soundtrack",
+      "acquired": "2026-05-19",
+      "cover": "covers/mogwai-black-bird-digital.jpg"
+    },
+    {
+      "id": "morgan-page-the-longest-road-digital",
+      "artist": "Morgan Page",
+      "title": "The Longest Road",
+      "year": 2008,
+      "format": "digital",
+      "tracks": [
+        "The Longest Road feat. Lissie (Deadmau5 Remix)"
+      ],
+      "label": "Nettwerk",
+      "cover": "covers/morgan-page-the-longest-road-digital.jpg"
+    },
+    {
+      "id": "netsky-2-digital",
+      "artist": "Netsky",
+      "title": "2",
+      "year": 2012,
+      "format": "digital",
+      "tracks": [
+        "Give & Take"
+      ],
+      "acquired": "2026-07-23",
+      "cover": "covers/netsky-2-digital.jpg"
+    },
+    {
+      "id": "no-doubt-the-singles-1992-2003-cd",
+      "artist": "No Doubt",
+      "title": "The Singles 1992–2003",
+      "year": 2003,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Interscope Records",
+      "discogs": "https://www.discogs.com/release/948640",
+      "cover": "covers/no-doubt-the-singles-1992-2003-cd.jpg"
+    },
+    {
+      "id": "odesza-summer-s-gone-vinyl",
+      "artist": "ODESZA",
+      "title": "Summer's Gone",
+      "year": 2012,
+      "format": "vinyl",
+      "variant": "10th anniversary edition, orange-in-clear LP + baby blue 7-inch",
+      "label": "Foreign Family Collective",
+      "discogs": "https://www.discogs.com/release/25276798",
+      "cover": "covers/odesza-summer-s-gone-vinyl.jpg"
+    },
+    {
+      "id": "odesza-summers-gone-digital",
+      "artist": "ODESZA",
+      "title": "Summer's Gone",
+      "year": 2012,
+      "format": "digital",
+      "acquired": "2026-07-23",
+      "cover": "covers/odesza-summers-gone-digital.jpg"
+    },
+    {
+      "id": "pnk-mssundaztood-cd",
+      "artist": "P!nk",
+      "title": "M!ssundaztood",
+      "year": 2001,
+      "format": "cd",
+      "label": "Arista",
+      "discogs": "https://www.discogs.com/release/1075831",
+      "cover": "covers/pnk-mssundaztood-cd.jpg"
+    },
+    {
+      "id": "paradis-recto-verso-cd",
+      "artist": "Paradis",
+      "title": "Recto Verso",
+      "year": 2016,
+      "format": "cd",
+      "label": "Barclay / Riviera",
+      "discogs": "https://www.discogs.com/release/9082509",
+      "cover": "covers/paradis-recto-verso-cd.jpg"
+    },
+    {
+      "id": "peggy-gou-moment-digital",
+      "artist": "Peggy Gou",
+      "title": "Moment",
+      "year": 2019,
+      "format": "digital",
+      "tracks": [
+        "Starry Night"
+      ],
+      "variant": "EP",
+      "acquired": "2026-08-05",
+      "cover": "covers/peggy-gou-moment-digital.jpg"
+    },
+    {
+      "id": "peter-murphy-love-hysteria-digital",
+      "artist": "Peter Murphy",
+      "title": "Love Hysteria",
+      "year": 1988,
+      "format": "digital",
+      "variant": "Expanded Edition",
+      "acquired": "2026-12-05",
+      "cover": "covers/peter-murphy-love-hysteria-digital.jpg"
+    },
+    {
+      "id": "phoenix-wolfgang-amadeus-phoenix-cd",
+      "artist": "Phoenix",
+      "title": "Wolfgang Amadeus Phoenix",
+      "year": 2009,
+      "format": "cd",
+      "label": "Loyauté / Glassnote",
+      "discogs": "https://www.discogs.com/release/1789461",
+      "cover": "covers/phoenix-wolfgang-amadeus-phoenix-cd.jpg"
+    },
+    {
+      "id": "polo-and-pan-caravelle-cd",
+      "artist": "Polo & Pan",
+      "title": "Caravelle",
+      "year": 2017,
+      "format": "cd",
+      "label": "Hamburger Records / Ekler'O'ShocK / Caroline Records",
+      "discogs": "https://www.discogs.com/release/10375811",
+      "cover": "covers/polo-and-pan-caravelle-cd.jpg"
+    },
+    {
+      "id": "reflekt-need-to-feel-loved-digital",
+      "artist": "Reflekt feat. Delline Bass",
+      "title": "Need To Feel Loved",
+      "year": 2004,
+      "format": "digital",
+      "tracks": [
+        "Need To Feel Loved (Adam K & Soha Vocal Mix)"
+      ],
+      "label": "Altra Moda",
+      "cover": "covers/reflekt-need-to-feel-loved-digital.jpg"
+    },
+    {
+      "id": "rufus-du-sol-unforgiven-digital",
+      "artist": "RÜFÜS DU SOL",
+      "title": "Unforgiven",
+      "year": 2014,
+      "format": "digital",
+      "tracks": [
+        "Unforgiven (The Presets Remix)"
+      ],
+      "label": "Sweat It Out",
+      "cover": "covers/rufus-du-sol-unforgiven-digital.jpg"
+    },
+    {
+      "id": "rufus-du-sol-bloom-digital",
+      "artist": "RÜFÜS DU SOL",
+      "title": "Bloom",
+      "year": 2016,
+      "format": "digital",
+      "tracks": [
+        "Until The Sun Needs To Rise"
+      ],
+      "acquired": "2026-07-23",
+      "cover": "covers/rufus-du-sol-bloom-digital.jpg"
+    },
+    {
+      "id": "s-club-don-t-stop-movin-cd",
+      "artist": "S Club",
+      "title": "Don't Stop Movin'",
+      "year": 2002,
+      "format": "cd",
+      "label": "Universal Records",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/553694",
+      "cover": "covers/s-club-don-t-stop-movin-cd.jpg"
+    },
+    {
+      "id": "sea-power-disco-elysium-cd",
+      "artist": "Sea Power",
+      "title": "Disco Elysium",
+      "year": 2020,
+      "format": "cd",
+      "variant": "Extended, 2 CDs",
+      "discs": 2,
+      "label": "Golden Chariot Records",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/36425494",
+      "cover": "covers/sea-power-disco-elysium-cd.jpg"
+    },
+    {
+      "id": "sea-power-disco-elysium-digital",
+      "artist": "Sea Power",
+      "title": "Disco Elysium",
+      "year": 2020,
+      "format": "digital",
+      "variant": "Soundtrack",
+      "label": "Golden Chariot Records",
+      "acquired": "2026-11-14",
+      "cover": "covers/sea-power-disco-elysium-digital.jpg"
+    },
+    {
+      "id": "sebastian-skaf-piano-stories-the-elder-scrolls-cd",
+      "artist": "Sebastian Skaf",
+      "title": "Piano Stories: The Elder Scrolls",
+      "year": 2023,
+      "format": "cd",
+      "label": "Materia Collective",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/32344620",
+      "cover": "covers/sebastian-skaf-piano-stories-the-elder-scrolls-cd.jpg"
+    },
+    {
+      "id": "simon-and-garfunkel-sounds-of-silence-cd",
+      "artist": "Simon & Garfunkel",
+      "title": "Sounds of Silence",
+      "year": 1966,
+      "format": "cd",
+      "discogs": "https://www.discogs.com/release/4176718",
+      "cover": "covers/simon-and-garfunkel-sounds-of-silence-cd.jpg"
+    },
+    {
+      "id": "snowboard-kids-sound-team-snowboard-kids-vinyl",
+      "artist": "Snowboard Kids Sound Team",
+      "title": "Snowboard Kids",
+      "year": 2022,
+      "format": "vinyl",
+      "variant": "Soundtrack",
+      "label": "Fangamer",
+      "cover": "covers/snowboard-kids-sound-team-snowboard-kids-vinyl.jpg"
+    },
+    {
+      "id": "snowmine-dialects-cd",
+      "artist": "Snowmine",
+      "title": "Dialects",
+      "year": 2014,
+      "format": "cd",
+      "label": "Mystery Buildings",
+      "discogs": "https://www.discogs.com/release/5548062",
+      "notes": "Not ripped",
+      "cover": "covers/snowmine-dialects-cd.jpg"
+    },
+    {
+      "id": "solomun-home-digital",
+      "artist": "Solomun",
+      "title": "Home",
+      "year": 2020,
+      "format": "digital",
+      "tracks": [
+        "Home (Club Mix)"
+      ],
+      "label": "NINL",
+      "cover": "covers/solomun-home-digital.jpg"
+    },
+    {
+      "id": "spoon-gimme-fiction-digital",
+      "artist": "Spoon",
+      "title": "Gimme Fiction",
+      "year": 2005,
+      "format": "digital",
+      "tracks": [
+        "I Turn My Camera On"
+      ],
+      "acquired": "2026-08-05",
+      "cover": "covers/spoon-gimme-fiction-digital.jpg"
+    },
+    {
+      "id": "stick-figure-set-in-stone-digital",
+      "artist": "Stick Figure",
+      "title": "Set in Stone",
+      "year": 2015,
+      "format": "digital",
+      "tracks": [
+        "Sound of the Sea",
+        "Choice is Yours (feat. Slightly Stoopid)"
+      ],
+      "acquired": "2026-08-05",
+      "cover": "covers/stick-figure-set-in-stone-digital.jpg"
+    },
+    {
+      "id": "sting-brand-new-day-cd",
+      "artist": "Sting",
+      "title": "Brand New Day",
+      "year": 1999,
+      "format": "cd",
+      "label": "A&M Records",
+      "discogs": "https://www.discogs.com/release/686416",
+      "cover": "covers/sting-brand-new-day-cd.jpg"
+    },
+    {
+      "id": "strfkr-starfucker-digital",
+      "artist": "STRFKR",
+      "title": "Starfucker",
+      "year": 2008,
+      "format": "digital",
+      "tracks": [
+        "Rawnald Gregory Erickson The Second"
+      ],
+      "acquired": "2026-08-05",
+      "cover": "covers/strfkr-starfucker-digital.jpg"
+    },
+    {
+      "id": "strfkr-future-past-life-digital",
+      "artist": "STRFKR",
+      "title": "Future Past Life",
+      "year": 2020,
+      "format": "digital",
+      "tracks": [
+        "Dear Stranger"
+      ],
+      "acquired": "2026-08-05",
+      "cover": "covers/strfkr-future-past-life-digital.jpg"
+    },
+    {
+      "id": "tame-impala-innerspeaker-cd",
+      "artist": "Tame Impala",
+      "title": "Innerspeaker",
+      "year": 2010,
+      "format": "cd",
+      "acquired": "2026-12-06",
+      "notes": "Not ripped",
+      "cover": "covers/tame-impala-innerspeaker-cd.jpg"
+    },
+    {
+      "id": "tame-impala-lonerism-cd",
+      "artist": "Tame Impala",
+      "title": "Lonerism",
+      "year": 2012,
+      "format": "cd",
+      "label": "Modular Recordings / Interscope Records",
+      "discogs": "https://www.discogs.com/release/3942318",
+      "cover": "covers/tame-impala-lonerism-cd.jpg"
+    },
+    {
+      "id": "tame-impala-currents-vinyl",
+      "artist": "Tame Impala",
+      "title": "Currents",
+      "year": 2015,
+      "format": "vinyl",
+      "variant": "2 LPs",
+      "label": "Modular Recordings / Interscope Records",
+      "cover": "covers/tame-impala-currents-vinyl.jpg"
+    },
+    {
+      "id": "theodore-shapiro-severance-season-2-cd",
+      "artist": "Theodore Shapiro",
+      "title": "Severance: Season 2 (Apple TV+ Original Series Soundtrack)",
+      "year": 2026,
+      "format": "cd",
+      "label": "Mutant",
+      "discogs": "https://www.discogs.com/release/36514804",
+      "cover": "covers/theodore-shapiro-severance-season-2-cd.jpg"
+    },
+    {
+      "id": "theophany-time-s-end-majora-s-mask-remixed-cd",
+      "artist": "Theophany",
+      "title": "Time's End: Majora's Mask Remixed",
+      "year": 2012,
+      "format": "cd",
+      "label": "Materia Collective",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/16866723",
+      "cover": "covers/theophany-time-s-end-majora-s-mask-remixed-cd.jpg"
+    },
+    {
+      "id": "theophany-time-s-end-majora-s-mask-remixed-vinyl",
+      "artist": "Theophany",
+      "title": "Time's End: Majora's Mask Remixed",
+      "year": 2012,
+      "format": "vinyl",
+      "label": "Materia Collective",
+      "cover": "covers/theophany-time-s-end-majora-s-mask-remixed-vinyl.jpg"
+    },
+    {
+      "id": "theophany-time-s-end-ii-majora-s-mask-remixed-cd",
+      "artist": "Theophany",
+      "title": "Time's End II: Majora's Mask Remixed",
+      "year": 2016,
+      "format": "cd",
+      "label": "Materia Collective",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/16922322",
+      "cover": "covers/theophany-time-s-end-ii-majora-s-mask-remixed-cd.jpg"
+    },
+    {
+      "id": "third-eye-blind-semi-charmed-life-jumper-vinyl",
+      "artist": "Third Eye Blind",
+      "title": "Semi-Charmed Life / Jumper",
+      "year": 1997,
+      "format": "vinyl",
+      "variant": "Tiny Vinyl, 4-inch single",
+      "label": "Elektra / Rhino",
+      "discogs": "https://www.discogs.com/release/35339350",
+      "cover": "covers/third-eye-blind-semi-charmed-life-jumper-vinyl.jpg"
+    },
+    {
+      "id": "third-eye-blind-third-eye-blind-cd",
+      "artist": "Third Eye Blind",
+      "title": "Third Eye Blind",
+      "year": 1997,
+      "format": "cd",
+      "variant": "20th anniversary edition, 2 CDs",
+      "label": "Elektra / Rhino",
+      "notes": "Not ripped",
+      "cover": "covers/third-eye-blind-third-eye-blind-cd.jpg"
+    },
+    {
+      "id": "toad-the-wet-sprocket-dulcinea-cd",
+      "artist": "Toad The Wet Sprocket",
+      "title": "Dulcinea",
+      "year": 1994,
+      "format": "cd",
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/436668",
+      "cover": "covers/toad-the-wet-sprocket-dulcinea-cd.jpg"
+    },
+    {
+      "id": "toad-the-wet-sprocket-fear-cd",
+      "artist": "Toad The Wet Sprocket",
+      "title": "Fear",
+      "year": 1991,
+      "format": "cd",
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/436665",
+      "cover": "covers/toad-the-wet-sprocket-fear-cd.jpg"
+    },
+    {
+      "id": "toad-the-wet-sprocket-ps-a-toad-retrospective-cd",
+      "artist": "Toad The Wet Sprocket",
+      "title": "PS (A Toad Retrospective)",
+      "year": 1999,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/1141032",
+      "cover": "covers/toad-the-wet-sprocket-ps-a-toad-retrospective-cd.jpg"
+    },
+    {
+      "id": "trevor-alan-gomes-celeste-piano-collections-cd",
+      "artist": "Trevor Alan Gomes",
+      "title": "Celeste Piano Collections",
+      "year": 2019,
+      "format": "cd",
+      "label": "Materia Collective",
+      "acquired": "2026-12",
+      "discogs": "https://www.discogs.com/release/15162797",
+      "cover": "covers/trevor-alan-gomes-celeste-piano-collections-cd.jpg"
+    },
+    {
+      "id": "ulrich-schnauss-far-away-trains-passing-by-cd",
+      "artist": "Ulrich Schnauss",
+      "title": "Far Away Trains Passing By",
+      "year": 2001,
+      "format": "cd",
+      "variant": "2 CDs",
+      "discs": 2,
+      "label": "Domino",
+      "discogs": "https://www.discogs.com/release/557096",
+      "cover": "covers/ulrich-schnauss-far-away-trains-passing-by-cd.jpg"
+    },
+    {
+      "id": "ulrich-schnauss-far-away-trains-passing-by-vinyl",
+      "artist": "Ulrich Schnauss",
+      "title": "Far Away Trains Passing By",
+      "year": 2001,
+      "format": "vinyl",
+      "variant": "2020 reissue, 3 LPs",
+      "label": "Scripted Realities",
+      "discogs": "https://www.discogs.com/release/15427950",
+      "cover": "covers/ulrich-schnauss-far-away-trains-passing-by-vinyl.jpg"
+    },
+    {
+      "id": "ulrich-schnauss-a-strangely-isolated-place-cd",
+      "artist": "Ulrich Schnauss",
+      "title": "A Strangely Isolated Place",
+      "year": 2003,
+      "format": "cd",
+      "label": "Domino / City Centre Offices",
+      "discogs": "https://www.discogs.com/release/11395678",
+      "cover": "covers/ulrich-schnauss-a-strangely-isolated-place-cd.jpg"
+    },
+    {
+      "id": "ulrich-schnauss-a-strangely-isolated-place-vinyl",
+      "artist": "Ulrich Schnauss",
+      "title": "A Strangely Isolated Place",
+      "year": 2003,
+      "format": "vinyl",
+      "variant": "2020 reissue, 2 LPs",
+      "label": "Scripted Realities",
+      "discogs": "https://www.discogs.com/release/15494329",
+      "cover": "covers/ulrich-schnauss-a-strangely-isolated-place-vinyl.jpg"
+    },
+    {
+      "id": "ulrich-schnauss-goodbye-cd",
+      "artist": "Ulrich Schnauss",
+      "title": "Goodbye",
+      "year": 2007,
+      "format": "cd",
+      "label": "Scripted Realities",
+      "discogs": "https://www.discogs.com/release/15344679",
+      "cover": "covers/ulrich-schnauss-goodbye-cd.jpg"
+    },
+    {
+      "id": "ulrich-schnauss-goodbye-vinyl",
+      "artist": "Ulrich Schnauss",
+      "title": "Goodbye",
+      "year": 2007,
+      "format": "vinyl",
+      "variant": "2020 reissue",
+      "label": "Scripted Realities",
+      "discogs": "https://www.discogs.com/release/15460558",
+      "cover": "covers/ulrich-schnauss-goodbye-vinyl.jpg"
+    },
+    {
+      "id": "ulrich-schnauss-no-further-ahead-than-tomorrow-vinyl",
+      "artist": "Ulrich Schnauss",
+      "title": "No Further Ahead Than Tomorrow",
+      "year": 2020,
+      "format": "vinyl",
+      "variant": "2 LPs",
+      "label": "Scripted Realities",
+      "discogs": "https://www.discogs.com/release/15522393",
+      "cover": "covers/ulrich-schnauss-no-further-ahead-than-tomorrow-vinyl.jpg"
+    },
+    {
+      "id": "various-artists-shrek-2-vinyl",
+      "artist": "Various Artists",
+      "title": "Shrek 2",
+      "year": 2004,
+      "format": "vinyl",
+      "variant": "Soundtrack",
+      "label": "Geffen Records",
+      "cover": "covers/various-artists-shrek-2-vinyl.jpg"
+    },
+    {
+      "id": "various-artists-sailor-moon-the-30th-anniversary-memorial-album-vinyl",
+      "artist": "Various Artists",
+      "title": "Sailor Moon: The 30th Anniversary Memorial Album",
+      "year": 2023,
+      "format": "vinyl",
+      "variant": "2 LPs",
+      "label": "King Records",
+      "cover": "covers/various-artists-sailor-moon-the-30th-anniversary-memorial-album-vinyl.jpg"
+    },
+    {
+      "id": "various-artists-the-soothing-sounds-of-the-apocalypse-vinyl",
+      "artist": "Various Artists",
+      "title": "The Soothing Sounds of the Apocalypse",
+      "year": 2024,
+      "format": "vinyl",
+      "variant": "Compilation",
+      "label": "Lakeshore Records",
+      "cover": "covers/various-artists-the-soothing-sounds-of-the-apocalypse-vinyl.jpg"
+    },
+    {
+      "id": "victor-feldman-secret-of-the-andes-vinyl",
+      "artist": "Victor Feldman",
+      "title": "Secret of the Andes",
+      "year": 1982,
+      "format": "vinyl",
+      "label": "Nautilus Recordings",
+      "cover": "covers/victor-feldman-secret-of-the-andes-vinyl.jpg"
+    },
+    {
+      "id": "way-out-west-tuesday-maybe-cd",
+      "artist": "Way Out West",
+      "title": "Tuesday Maybe",
+      "year": 2017,
+      "format": "cd",
+      "label": "Anjunadeep",
+      "discogs": "https://www.discogs.com/release/10446428",
+      "cover": "covers/way-out-west-tuesday-maybe-cd.jpg"
+    },
+    {
+      "id": "wolfgang-amadeus-mozart-mozart-musical-masterpieces-cd",
+      "artist": "Wolfgang Amadeus Mozart",
+      "title": "Mozart: Musical Masterpieces",
+      "year": 2002,
+      "format": "cd",
+      "variant": "Compilation",
+      "label": "International Masters Publishers",
+      "discogs": "https://www.discogs.com/release/3054175",
+      "cover": "covers/wolfgang-amadeus-mozart-mozart-musical-masterpieces-cd.jpg"
+    },
+    {
+      "id": "yotto-hyperfall-cd",
+      "artist": "Yotto",
+      "title": "Hyperfall",
+      "year": 2018,
+      "format": "cd",
+      "label": "Anjunadeep",
+      "notes": "Not ripped",
+      "cover": "covers/yotto-hyperfall-cd.jpg"
+    },
+    {
+      "id": "yotto-anjuna-archive-yotto-digital",
+      "artist": "Yotto",
+      "title": "Anjuna Archive: YOTTO",
+      "year": 2026,
+      "format": "digital",
+      "acquired": "2026-12-05",
+      "cover": "covers/yotto-anjuna-archive-yotto-digital.jpg"
+    },
+    {
+      "id": "young-the-giant-young-the-giant-cd",
+      "artist": "Young the Giant",
+      "title": "Young the Giant",
+      "year": 2010,
+      "format": "cd",
+      "label": "Roadrunner Records",
+      "discogs": "https://www.discogs.com/release/11070129",
+      "cover": "covers/young-the-giant-young-the-giant-cd.jpg"
+    }
+  ]
+}
