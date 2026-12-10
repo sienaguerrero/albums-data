@@ -80,7 +80,7 @@
   .hifi-window { width: 28px; height: 28px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #15171c; box-shadow: inset 0 1px 2px var(--black), 0 0 0 1px var(--silver-lo); }
   .hifi-window .y2k-cd { --s: 24px; }
   .hifi-art { width: 24px; height: 24px; flex: none; background: var(--label, none) center / cover, #15171c; box-shadow: 0 0 0 1px #0d0f13; }
-  .hifi-top.is-empty, .is-empty .hifi-window .y2k-cd { visibility: hidden; }
+  .hifi-top:not(.is-on) .hifi-platter, .hifi-top:not(.is-on) .hifi-arm, .is-empty .hifi-window .y2k-cd { visibility: hidden; }
   .is-empty .hifi-art { background: #15171c; }
   .hifi-led { width: 6px; height: 6px; flex: none; border-radius: 50%; background: #7d8494; }
   .is-on .hifi-led { background: var(--lime); box-shadow: 0 0 5px var(--lime); }
