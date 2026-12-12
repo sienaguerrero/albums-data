@@ -559,44 +559,44 @@
   text-decoration: none;
   white-space: nowrap;
   vertical-align: middle;
-  color: var(--deep);
-  background: var(--butter);
+  color: var(--b88-fg, var(--deep));
+  background: var(--b88-bg, var(--butter));
   border: 1px solid var(--black);
   box-shadow: inset 1px 1px 0 rgba(255, 255, 255, .6), inset -1px -1px 0 rgba(0, 0, 0, .35);
 }
 .y2k-b88 b { font-size: 9px; }
 a.y2k-b88:hover, .y2k-b88.is-hover { box-shadow: inset 1px 1px 0 rgba(0, 0, 0, .35), inset -1px -1px 0 rgba(255, 255, 255, .6); }
 .y2k-b88-rail { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0; padding: 0; list-style: none; }
-.y2k-b88-deep { background: var(--deep); color: var(--white); }
-.y2k-b88-sea { background: linear-gradient(180deg, var(--deep-hi), var(--deep)); color: var(--white); }
-.y2k-b88-sky { background: linear-gradient(180deg, var(--foam), var(--cyan)); color: var(--ink); }
-.y2k-b88-ink { background: var(--ink); color: var(--white); }
-.y2k-b88-paper { background: var(--paper); color: var(--ink); }
-.y2k-b88-lime { background: var(--lime); color: var(--ink); }
-.y2k-b88-hot { background: var(--hot); color: var(--ink); }
-.y2k-b88-tangerine { background: var(--tangerine); color: var(--ink); }
-.y2k-b88-neon { background: var(--neon); color: var(--ink); }
-.y2k-b88-grape { background: var(--grape); color: var(--white); }
-.y2k-b88-royal { background: var(--royal); color: var(--white); }
-.y2k-b88-lavender { --b88-lo: #a56bff; background: linear-gradient(180deg, var(--lavender), var(--b88-lo)); color: var(--ink); }
+.y2k-b88-deep { --b88-bg: var(--deep); --b88-fg: var(--white); }
+.y2k-b88-sea { --b88-bg: linear-gradient(180deg, var(--deep-hi), var(--deep)); --b88-fg: var(--white); }
+.y2k-b88-sky { --b88-bg: linear-gradient(180deg, var(--foam), var(--cyan)); --b88-fg: var(--ink); }
+.y2k-b88-ink { --b88-bg: var(--ink); --b88-fg: var(--white); }
+.y2k-b88-paper { --b88-bg: var(--paper); --b88-fg: var(--ink); }
+.y2k-b88-lime { --b88-bg: var(--lime); --b88-fg: var(--ink); }
+.y2k-b88-hot { --b88-bg: var(--hot); --b88-fg: var(--ink); }
+.y2k-b88-tangerine { --b88-bg: var(--tangerine); --b88-fg: var(--ink); }
+.y2k-b88-neon { --b88-bg: var(--neon); --b88-fg: var(--ink); }
+.y2k-b88-grape { --b88-bg: var(--grape); --b88-fg: var(--white); }
+.y2k-b88-royal { --b88-bg: var(--royal); --b88-fg: var(--white); }
+.y2k-b88-lavender { --b88-lo: #a56bff; --b88-bg: linear-gradient(180deg, var(--lavender), var(--b88-lo)); --b88-fg: var(--ink); }
 .y2k-b88-glitter {
-  background:
+  --b88-bg:
     radial-gradient(circle at 20% 30%, var(--white) 0 1px, transparent 1.5px),
     radial-gradient(circle at 70% 60%, var(--white) 0 1px, transparent 1.5px),
     linear-gradient(135deg, var(--butter), var(--foam), var(--cyan));
   background-size: 9px 9px, 13px 13px, 100% 100%;
-  color: var(--ink);
+  --b88-fg: var(--ink);
 }
 .y2k-b88-quilt {
   --quilt-gold: #f8d98c;
   --quilt-blue: #a8d4e6;
   --quilt-moss: #2b3a12;
-  background: conic-gradient(var(--quilt-gold) 0 25%, var(--quilt-blue) 0 50%, var(--quilt-gold) 0 75%, var(--quilt-blue) 0) 0 0 / 15px 15px;
-  color: var(--quilt-moss);
+  --b88-bg: conic-gradient(var(--quilt-gold) 0 25%, var(--quilt-blue) 0 50%, var(--quilt-gold) 0 75%, var(--quilt-blue) 0) 0 0 / 15px 15px;
+  --b88-fg: var(--quilt-moss);
   text-shadow: 0 0 3px var(--white), 0 0 3px var(--white);
 }
-.y2k-b88-ice { --ice: #8fd6ff; --ice-lo: #5ea9e8; background: linear-gradient(180deg, var(--white), var(--ice) 60%, var(--ice-lo)); color: var(--ink); }
-.y2k-b88-chrome { background: linear-gradient(180deg, var(--white), var(--silver) 50%, var(--silver-lo) 51%, var(--silver)); color: var(--ink); }
+.y2k-b88-ice { --ice: #8fd6ff; --ice-lo: #5ea9e8; --b88-bg: linear-gradient(180deg, var(--white), var(--ice) 60%, var(--ice-lo)); --b88-fg: var(--ink); }
+.y2k-b88-chrome { --b88-bg: linear-gradient(180deg, var(--white), var(--silver) 50%, var(--silver-lo) 51%, var(--silver)); --b88-fg: var(--ink); }
 .y2k-b88-floss {
   --floss-pink: #ff9ec7;
   --floss-gold: #ffd27a;
@@ -604,12 +604,12 @@ a.y2k-b88:hover, .y2k-b88.is-hover { box-shadow: inset 1px 1px 0 rgba(0, 0, 0, .
   --floss-blue: #8fd6ff;
   --floss-lilac: #c8a7ff;
   --floss-plum: #4a1036;
-  background:
+  --b88-bg:
     repeating-linear-gradient(180deg, rgba(255, 255, 255, 0.4) 0 1px, transparent 1px 3px),
     linear-gradient(90deg, var(--floss-pink), var(--floss-gold), var(--floss-green), var(--floss-blue), var(--floss-lilac));
-  color: var(--floss-plum);
+  --b88-fg: var(--floss-plum);
 }
-.y2k-b88-groove { --groove: #111111; background: repeating-linear-gradient(90deg, var(--groove) 0 6px, var(--vinyl-hi) 6px 12px); color: var(--lime); }
+.y2k-b88-groove { --groove: #111111; --b88-bg: repeating-linear-gradient(90deg, var(--groove) 0 6px, var(--vinyl-hi) 6px 12px); --b88-fg: var(--lime); }
 
 .y2k-progress {
   --value: 0;
