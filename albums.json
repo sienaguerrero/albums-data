@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-10T01:43:27Z",
+  "generated": "2026-12-12T21:25:40Z",
   "counts": {
-    "total": 178,
+    "total": 187,
     "cd": 85,
     "vinyl": 33,
-    "digital": 60,
+    "digital": 69,
     "partial": 27
   },
   "albums": [
@@ -20,6 +20,16 @@
       "cover": "covers/88bit-and-save-point-video-game-lofi-super-mario-64-cd.jpg"
     },
     {
+      "id": "the-alan-parsons-project-i-robot-cd",
+      "artist": "The Alan Parsons Project",
+      "title": "I Robot",
+      "year": 1977,
+      "format": "cd",
+      "label": "Cooking Vinyl",
+      "discogs": "https://www.discogs.com/release/35435989",
+      "cover": "covers/the-alan-parsons-project-i-robot-cd.jpg"
+    },
+    {
       "id": "the-alan-parsons-project-i-robot-vinyl",
       "artist": "The Alan Parsons Project",
       "title": "I Robot",
@@ -27,6 +37,28 @@
       "format": "vinyl",
       "label": "Cooking Vinyl",
       "cover": "covers/the-alan-parsons-project-i-robot-vinyl.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-eve-vinyl",
+      "artist": "The Alan Parsons Project",
+      "title": "Eve",
+      "year": 1979,
+      "format": "vinyl",
+      "label": "Arista / EMI Electrola",
+      "discogs": "https://www.discogs.com/release/373919",
+      "cover": "covers/the-alan-parsons-project-eve-vinyl.jpg"
+    },
+    {
+      "id": "the-alan-parsons-project-the-turn-of-a-friendly-card-cd",
+      "artist": "The Alan Parsons Project",
+      "title": "The Turn of a Friendly Card",
+      "year": 1980,
+      "format": "cd",
+      "variant": "2026 remaster",
+      "label": "Cooking Vinyl",
+      "acquired": "2026-04",
+      "discogs": "https://www.discogs.com/release/36911691",
+      "cover": "covers/the-alan-parsons-project-the-turn-of-a-friendly-card-cd.jpg"
     },
     {
       "id": "the-alan-parsons-project-the-turn-of-a-friendly-card-vinyl-arista",
@@ -62,26 +94,6 @@
       "cover": "covers/the-alan-parsons-project-eye-in-the-sky-cd.jpg"
     },
     {
-      "id": "the-alan-parsons-project-i-robot-cd",
-      "artist": "The Alan Parsons Project",
-      "title": "I Robot",
-      "year": 1977,
-      "format": "cd",
-      "label": "Cooking Vinyl",
-      "discogs": "https://www.discogs.com/release/35435989",
-      "cover": "covers/the-alan-parsons-project-i-robot-cd.jpg"
-    },
-    {
-      "id": "the-alan-parsons-project-eve-vinyl",
-      "artist": "The Alan Parsons Project",
-      "title": "Eve",
-      "year": 1979,
-      "format": "vinyl",
-      "label": "Arista / EMI Electrola",
-      "discogs": "https://www.discogs.com/release/373919",
-      "cover": "covers/the-alan-parsons-project-eve-vinyl.jpg"
-    },
-    {
       "id": "the-alan-parsons-project-eye-in-the-sky-vinyl-arista",
       "artist": "The Alan Parsons Project",
       "title": "Eye In The Sky",
@@ -102,18 +114,6 @@
       "acquired": "2026-04",
       "discogs": "https://www.discogs.com/release/36964191",
       "cover": "covers/the-alan-parsons-project-eye-in-the-sky-vinyl-cooking-vinyl.jpg"
-    },
-    {
-      "id": "the-alan-parsons-project-the-turn-of-a-friendly-card-cd",
-      "artist": "The Alan Parsons Project",
-      "title": "The Turn of a Friendly Card",
-      "year": 1980,
-      "format": "cd",
-      "variant": "2026 remaster",
-      "label": "Cooking Vinyl",
-      "acquired": "2026-04",
-      "discogs": "https://www.discogs.com/release/36911691",
-      "cover": "covers/the-alan-parsons-project-the-turn-of-a-friendly-card-cd.jpg"
     },
     {
       "id": "the-alan-parsons-project-ammonia-avenue-vinyl",
@@ -214,6 +214,16 @@
       "cover": "covers/bill-withers-bill-withers-greatest-hits-vinyl.jpg"
     },
     {
+      "id": "billy-joel-the-stranger-cd",
+      "artist": "Billy Joel",
+      "title": "The Stranger",
+      "year": 1977,
+      "format": "cd",
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/21621631",
+      "cover": "covers/billy-joel-the-stranger-cd.jpg"
+    },
+    {
       "id": "billy-joel-the-stranger-vinyl",
       "artist": "Billy Joel",
       "title": "The Stranger",
@@ -235,16 +245,6 @@
       "cover": "covers/billy-joel-the-essential-billy-joel-cd.jpg"
     },
     {
-      "id": "billy-joel-the-stranger-cd",
-      "artist": "Billy Joel",
-      "title": "The Stranger",
-      "year": 1977,
-      "format": "cd",
-      "label": "Columbia",
-      "discogs": "https://www.discogs.com/release/21621631",
-      "cover": "covers/billy-joel-the-stranger-cd.jpg"
-    },
-    {
       "id": "the-black-keys-el-camino-cd",
       "artist": "The Black Keys",
       "title": "El Camino",
@@ -255,16 +255,6 @@
       "cover": "covers/the-black-keys-el-camino-cd.jpg"
     },
     {
-      "id": "bob-moses-battle-lines-cd",
-      "artist": "Bob Moses",
-      "title": "Battle Lines",
-      "year": 2018,
-      "format": "cd",
-      "label": "Domino",
-      "discogs": "https://www.discogs.com/release/12512825",
-      "cover": "covers/bob-moses-battle-lines-cd.jpg"
-    },
-    {
       "id": "bob-moses-days-gone-by-cd",
       "artist": "Bob Moses",
       "title": "Days Gone By",
@@ -273,6 +263,16 @@
       "label": "Domino",
       "discogs": "https://www.discogs.com/release/7537181",
       "cover": "covers/bob-moses-days-gone-by-cd.jpg"
+    },
+    {
+      "id": "bob-moses-battle-lines-cd",
+      "artist": "Bob Moses",
+      "title": "Battle Lines",
+      "year": 2018,
+      "format": "cd",
+      "label": "Domino",
+      "discogs": "https://www.discogs.com/release/12512825",
+      "cover": "covers/bob-moses-battle-lines-cd.jpg"
     },
     {
       "id": "bob-moses-battle-lines-vinyl",
@@ -293,7 +293,6 @@
       "discs": 2,
       "label": "World Circuit / BMG",
       "discogs": "https://www.discogs.com/release/20265751",
-      "notes": "Disc 1 not ripped",
       "cover": "covers/buena-vista-social-club-buena-vista-social-club-cd.jpg"
     },
     {
@@ -775,6 +774,17 @@
       "cover": "covers/george-winston-autumn-cd.jpg"
     },
     {
+      "id": "george-winston-autumn-digital",
+      "artist": "George Winston",
+      "title": "Autumn",
+      "year": 1980,
+      "format": "digital",
+      "variant": "45th anniversary edition",
+      "label": "Dancing Cat Records",
+      "acquired": "2025-08-18",
+      "cover": "covers/george-winston-autumn-digital.jpg"
+    },
+    {
       "id": "george-winston-december-cd",
       "artist": "George Winston",
       "title": "December",
@@ -826,8 +836,17 @@
       "format": "cd",
       "label": "Anjunabeats",
       "discogs": "https://www.discogs.com/release/14372734",
-      "notes": "Not ripped",
       "cover": "covers/grum-deep-state-cd.jpg"
+    },
+    {
+      "id": "grum-deep-state-digital",
+      "artist": "Grum",
+      "title": "Deep State",
+      "year": 2019,
+      "format": "digital",
+      "label": "Anjunabeats",
+      "acquired": "2019-12-30",
+      "cover": "covers/grum-deep-state-digital.jpg"
     },
     {
       "id": "guy-gerber-what-to-do-digital",
@@ -864,6 +883,15 @@
       "cover": "covers/hiroshi-suzuki-cat-cd.jpg"
     },
     {
+      "id": "home-odyssey-digital",
+      "artist": "HOME",
+      "title": "Odyssey",
+      "year": 2014,
+      "format": "digital",
+      "acquired": "2026-07-14",
+      "cover": "covers/home-odyssey-digital.jpg"
+    },
+    {
       "id": "home-falling-into-place-digital",
       "artist": "HOME",
       "title": "Falling Into Place",
@@ -891,7 +919,6 @@
       "format": "cd",
       "label": "Epic / Immortal Records",
       "discogs": "https://www.discogs.com/release/1335553",
-      "notes": "Not ripped",
       "cover": "covers/incubus-light-grenades-cd.jpg"
     },
     {
@@ -968,6 +995,17 @@
       "cover": "covers/joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-cd.jpg"
     },
     {
+      "id": "joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-digital",
+      "artist": "Joe Hisaishi",
+      "title": "A Symphonic Celebration: Music from the Studio Ghibli Films of Hayao Miyazaki",
+      "year": 2023,
+      "format": "digital",
+      "variant": "Royal Philharmonic Orchestra",
+      "label": "Deutsche Grammophon",
+      "acquired": "2023-07-11",
+      "cover": "covers/joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-digital.jpg"
+    },
+    {
       "id": "john-williams-schindler-s-list-cd",
       "artist": "John Williams",
       "title": "Schindler's List",
@@ -1008,7 +1046,6 @@
       "variant": "Deluxe, with DVD",
       "label": "Universal Music Latino",
       "discogs": "https://www.discogs.com/release/14406041",
-      "notes": "Not ripped",
       "cover": "covers/juanes-la-vida-es-un-ratico-cd.jpg"
     },
     {
@@ -1055,17 +1092,6 @@
       "cover": "covers/kelly-clarkson-breakaway-cd.jpg"
     },
     {
-      "id": "kendrick-lamar-damn-cd",
-      "artist": "Kendrick Lamar",
-      "title": "DAMN.",
-      "year": 2017,
-      "format": "cd",
-      "variant": "Collectors edition",
-      "label": "Aftermath Entertainment / Interscope Records / Top Dawg Entertainment",
-      "discogs": "https://www.discogs.com/release/11254474",
-      "cover": "covers/kendrick-lamar-damn-cd.jpg"
-    },
-    {
       "id": "kendrick-lamar-good-kid-m-a-a-d-city-cd",
       "artist": "Kendrick Lamar",
       "title": "good kid, m.A.A.d city",
@@ -1076,6 +1102,17 @@
       "label": "Aftermath Entertainment / Interscope Records / Top Dawg Entertainment",
       "discogs": "https://www.discogs.com/release/27475695",
       "cover": "covers/kendrick-lamar-good-kid-m-a-a-d-city-cd.jpg"
+    },
+    {
+      "id": "kendrick-lamar-damn-cd",
+      "artist": "Kendrick Lamar",
+      "title": "DAMN.",
+      "year": 2017,
+      "format": "cd",
+      "variant": "Collectors edition",
+      "label": "Aftermath Entertainment / Interscope Records / Top Dawg Entertainment",
+      "discogs": "https://www.discogs.com/release/11254474",
+      "cover": "covers/kendrick-lamar-damn-cd.jpg"
     },
     {
       "id": "kid-cudi-day-n-nite-nightmare-vinyl",
@@ -1162,7 +1199,6 @@
       "format": "cd",
       "label": "Ruffhouse Records",
       "discogs": "https://www.discogs.com/release/3871638",
-      "notes": "Not ripped",
       "cover": "covers/lauryn-hill-the-miseducation-of-lauryn-hill-cd.jpg"
     },
     {
@@ -1410,6 +1446,26 @@
       "cover": "covers/polo-and-pan-caravelle-cd.jpg"
     },
     {
+      "id": "pretty-lights-taking-up-your-precious-time-digital",
+      "artist": "Pretty Lights",
+      "title": "Taking Up Your Precious Time",
+      "year": 2006,
+      "format": "digital",
+      "label": "Pretty Lights Music",
+      "acquired": "2026-07-01",
+      "cover": "covers/pretty-lights-taking-up-your-precious-time-digital.jpg"
+    },
+    {
+      "id": "pretty-lights-filling-up-the-city-skies-digital",
+      "artist": "Pretty Lights",
+      "title": "Filling Up the City Skies",
+      "year": 2008,
+      "format": "digital",
+      "label": "Pretty Lights Music",
+      "acquired": "2026-07-01",
+      "cover": "covers/pretty-lights-filling-up-the-city-skies-digital.jpg"
+    },
+    {
       "id": "reflekt-need-to-feel-loved-digital",
       "artist": "Reflekt feat. Delline Bass",
       "title": "Need To Feel Loved",
@@ -1518,7 +1574,6 @@
       "format": "cd",
       "label": "Mystery Buildings",
       "discogs": "https://www.discogs.com/release/5548062",
-      "notes": "Not ripped",
       "cover": "covers/snowmine-dialects-cd.jpg"
     },
     {
@@ -1599,7 +1654,6 @@
       "year": 2010,
       "format": "cd",
       "acquired": "2026-12-06",
-      "notes": "Not ripped",
       "cover": "covers/tame-impala-innerspeaker-cd.jpg"
     },
     {
@@ -1686,16 +1740,6 @@
       "cover": "covers/third-eye-blind-third-eye-blind-cd.jpg"
     },
     {
-      "id": "toad-the-wet-sprocket-dulcinea-cd",
-      "artist": "Toad The Wet Sprocket",
-      "title": "Dulcinea",
-      "year": 1994,
-      "format": "cd",
-      "label": "Columbia",
-      "discogs": "https://www.discogs.com/release/436668",
-      "cover": "covers/toad-the-wet-sprocket-dulcinea-cd.jpg"
-    },
-    {
       "id": "toad-the-wet-sprocket-fear-cd",
       "artist": "Toad The Wet Sprocket",
       "title": "Fear",
@@ -1704,6 +1748,16 @@
       "label": "Columbia",
       "discogs": "https://www.discogs.com/release/436665",
       "cover": "covers/toad-the-wet-sprocket-fear-cd.jpg"
+    },
+    {
+      "id": "toad-the-wet-sprocket-dulcinea-cd",
+      "artist": "Toad The Wet Sprocket",
+      "title": "Dulcinea",
+      "year": 1994,
+      "format": "cd",
+      "label": "Columbia",
+      "discogs": "https://www.discogs.com/release/436668",
+      "cover": "covers/toad-the-wet-sprocket-dulcinea-cd.jpg"
     },
     {
       "id": "toad-the-wet-sprocket-ps-a-toad-retrospective-cd",
@@ -1853,6 +1907,16 @@
       "cover": "covers/way-out-west-tuesday-maybe-cd.jpg"
     },
     {
+      "id": "way-out-west-tuesday-maybe-digital",
+      "artist": "Way Out West",
+      "title": "Tuesday Maybe",
+      "year": 2017,
+      "format": "digital",
+      "label": "Anjunadeep",
+      "acquired": "2022-12-19",
+      "cover": "covers/way-out-west-tuesday-maybe-digital.jpg"
+    },
+    {
       "id": "wolfgang-amadeus-mozart-mozart-musical-masterpieces-cd",
       "artist": "Wolfgang Amadeus Mozart",
       "title": "Mozart: Musical Masterpieces",
@@ -1864,6 +1928,17 @@
       "cover": "covers/wolfgang-amadeus-mozart-mozart-musical-masterpieces-cd.jpg"
     },
     {
+      "id": "yotto-wondering-digital",
+      "artist": "Yotto",
+      "title": "Wondering",
+      "year": 2015,
+      "format": "digital",
+      "variant": "EP",
+      "label": "Anjunadeep",
+      "acquired": "2023-07-09",
+      "cover": "covers/yotto-wondering-digital.jpg"
+    },
+    {
       "id": "yotto-hyperfall-cd",
       "artist": "Yotto",
       "title": "Hyperfall",
@@ -1872,6 +1947,16 @@
       "label": "Anjunadeep",
       "notes": "Not ripped",
       "cover": "covers/yotto-hyperfall-cd.jpg"
+    },
+    {
+      "id": "yotto-hyperfall-digital",
+      "artist": "Yotto",
+      "title": "Hyperfall",
+      "year": 2018,
+      "format": "digital",
+      "label": "Anjunadeep",
+      "acquired": "2022-12-06",
+      "cover": "covers/yotto-hyperfall-digital.jpg"
     },
     {
       "id": "yotto-anjuna-archive-yotto-digital",

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T01:43:28Z",
+  "generated": "2026-12-12T21:25:40Z",
   "counts": {
     "playlists": 17,
-    "tracks": 581
+    "tracks": 583
   },
   "playlists": [
     {
@@ -5268,7 +5268,7 @@
     {
       "name": "Shelf Crossover",
       "slug": "shelf-crossover",
-      "count": 113,
+      "count": 115,
       "tracks": [
         {
           "title": "The Less I Know the Better",
@@ -5414,17 +5414,6 @@
           "captured": "2026-11-16"
         },
         {
-          "title": "The Turn of a Friendly Card, Pt. 2",
-          "artist": "The Alan Parsons Project",
-          "album": "The Turn of a Friendly Card (Bonus Track Version)",
-          "length": "3:22",
-          "genre": "Rock",
-          "loved": true,
-          "plays": 99,
-          "added": "2017-06-20",
-          "captured": "2026-11-16"
-        },
-        {
           "title": "Feels Like We Only Go Backwards",
           "artist": "Tame Impala",
           "album": "Lonerism",
@@ -5436,6 +5425,17 @@
           "captured": "2026-11-16"
         },
         {
+          "title": "The Turn of a Friendly Card, Pt. 2",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card (Bonus Track Version)",
+          "length": "3:22",
+          "genre": "Rock",
+          "loved": true,
+          "plays": 99,
+          "added": "2017-06-20",
+          "captured": "2026-11-16"
+        },
+        {
           "title": "Nothing Left to Lose",
           "artist": "The Alan Parsons Project",
           "album": "The Turn of a Friendly Card",
@@ -5444,6 +5444,17 @@
           "loved": true,
           "plays": 96,
           "added": "2017-06-20",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Resonance",
+          "artist": "Home",
+          "album": "Odyssey",
+          "length": "3:33",
+          "genre": "Electronic",
+          "loved": true,
+          "plays": 96,
+          "added": "2018-03-19",
           "captured": "2026-11-16"
         },
         {
@@ -6467,6 +6478,17 @@
           "loved": true,
           "plays": 31,
           "added": "2019-10-31",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Finally Moving",
+          "artist": "Pretty Lights",
+          "album": "Taking Up Your Precious Time",
+          "length": "4:38",
+          "genre": "Electronic",
+          "loved": true,
+          "plays": 31,
+          "added": "2012-01-25",
           "captured": "2026-12-04"
         },
         {
