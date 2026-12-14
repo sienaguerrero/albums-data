@@ -122,6 +122,10 @@
   .empty { display: none; margin: 30px auto; padding: 14px 18px; text-align: center; color: var(--deep); font-style: italic; }
   .empty.on { display: block; }
   .foot { margin: 16px 0 24px; }
+  @media (max-width: 430px) {
+    #deck { flex-wrap: wrap; }
+    .grid { gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
   .follower { position: fixed; left: 0; top: 0; z-index: 50; pointer-events: none; --s: 22px; margin: 10px 0 0 12px; opacity: .95; }
   .follower[hidden] { display: none; }
 </style>
@@ -136,13 +140,14 @@
         <p class="y2k-tagline">every CD, record, and download I own, all on one shelf!</p>
         <div class="y2k-lcd shelf-count">187<small>ON THE SHELF</small></div>
       </div>
-      <fieldset class="y2k-radios formats" aria-label="Filter by format"><label class="y2k-radio"><input type="radio" name="format" value="all" checked><span>All <small>187</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="cd"><span>CD <small>85</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="vinyl"><span>Vinyl <small>33</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="digital"><span>Digital <small>69</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="special"><span>Special <small>7</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="unripped"><span>Not ripped <small>11</small></span></label></fieldset>
+      <fieldset class="y2k-radios formats" aria-label="Filter by format"><label class="y2k-radio"><input type="radio" name="format" value="all" checked><span>All <small>187</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="cd"><span>CD <small>85</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="vinyl"><span>Vinyl <small>33</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="digital"><span>Digital <small>69</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="special"><span>Special <small>7</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="unripped"><span>Not ripped <small>6</small></span></label></fieldset>
     </div>
     <form class="y2k-search-row search" role="search" onsubmit="return false">
       <label for="q"><b>Search the shelf:</b></label>
       <input class="y2k-input" id="q" type="search" placeholder="try an artist, a title, or a track" autocomplete="off">
       <button type="button" class="y2k-btn" id="clear">Clear</button>
       <span class="y2k-search-hits" id="hits"></span>
+      <a class="jump" href="months.html">this month &raquo;</a>
       <a class="jump" href="playlists.html">playlists &raquo;</a>
       <a class="jump" href="history.html">history &raquo;</a>
       <a class="jump" href="fine.html">why it&rsquo;s fine &raquo;</a>
@@ -263,7 +268,7 @@
     <span class="y2k-card-note">Transparent red vinyl, 2026 remaster</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-unripped="1" data-title="The Definitive Collection" data-artist="The Alan Parsons Project" data-year="1997" data-discs="1" data-cover="covers/the-alan-parsons-project-the-definitive-collection-cd.jpg" data-text="the alan parsons project the definitive collection arista compilation, 2 cds">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-title="The Definitive Collection" data-artist="The Alan Parsons Project" data-year="1997" data-discs="1" data-cover="covers/the-alan-parsons-project-the-definitive-collection-cd.jpg" data-text="the alan parsons project the definitive collection arista compilation, 2 cds">
   <div class="y2k-sleeve"><img src="covers/the-alan-parsons-project-the-definitive-collection-cd.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="The Definitive Collection">The Definitive Collection</span>
@@ -695,7 +700,7 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-unripped="1" data-title="Greatest Hits" data-artist="The Cure" data-year="2001" data-discs="1" data-cover="covers/the-cure-greatest-hits-cd.jpg" data-text="the cure greatest hits fiction compilation">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Greatest Hits" data-artist="The Cure" data-year="2001" data-discs="1" data-cover="covers/the-cure-greatest-hits-cd.jpg" data-text="the cure greatest hits fiction compilation">
   <div class="y2k-sleeve"><img src="covers/the-cure-greatest-hits-cd.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Greatest Hits">Greatest Hits</span>
@@ -812,7 +817,7 @@
     <span class="y2k-card-note">Compilation, deluxe edition, 2 CDs</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-unripped="1" data-title="Torches" data-artist="Foster the People" data-year="2011" data-discs="1" data-cover="covers/foster-the-people-torches-cd.jpg" data-text="foster the people torches startime international / columbia">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Torches" data-artist="Foster the People" data-year="2011" data-discs="1" data-cover="covers/foster-the-people-torches-cd.jpg" data-text="foster the people torches startime international / columbia">
   <div class="y2k-sleeve"><img src="covers/foster-the-people-torches-cd.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Torches">Torches</span>
@@ -1091,7 +1096,7 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-unripped="1" data-title="Breakaway" data-artist="Kelly Clarkson" data-year="2004" data-discs="1" data-cover="covers/kelly-clarkson-breakaway-cd.jpg" data-text="kelly clarkson breakaway rca">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Breakaway" data-artist="Kelly Clarkson" data-year="2004" data-discs="1" data-cover="covers/kelly-clarkson-breakaway-cd.jpg" data-text="kelly clarkson breakaway rca">
   <div class="y2k-sleeve"><img src="covers/kelly-clarkson-breakaway-cd.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Breakaway">Breakaway</span>
@@ -1208,7 +1213,7 @@
     <span class="y2k-card-note">Giulini, Los Angeles Philharmonic</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-unripped="1" data-title="Something to Remember" data-artist="Madonna" data-year="1995" data-discs="1" data-cover="covers/madonna-something-to-remember-cd.jpg" data-text="madonna something to remember maverick / warner bros. records compilation">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Something to Remember" data-artist="Madonna" data-year="1995" data-discs="1" data-cover="covers/madonna-something-to-remember-cd.jpg" data-text="madonna something to remember maverick / warner bros. records compilation">
   <div class="y2k-sleeve"><img src="covers/madonna-something-to-remember-cd.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Something to Remember">Something to Remember</span>
@@ -1852,7 +1857,7 @@
   <p class="empty y2k-bevel" id="empty">Nothing on the shelf matches that search. Keep spinning.</p>
   <footer class="y2k-footer foot">
     <span>187 on the shelf &middot; 85 CD &middot; 33 Vinyl &middot; 69 digital records, 27 of them partial</span>
-    <span>updated 12.12.2026 &middot; <a href="albums.json">albums.json</a> &middot; <a href="plays.json">plays.json</a> &middot; <a href="playlists.json">playlists.json</a> &middot; <a href="https://siena.codes">siena.codes</a></span>
+    <span>updated 12.13.2026 &middot; <a href="albums.json">albums.json</a> &middot; <a href="plays.json">plays.json</a> &middot; <a href="playlists.json">playlists.json</a> &middot; <a href="months.json">months.json</a> &middot;<a href="https://siena.codes">siena.codes</a></span>
     <span class="y2k-footer-notice">CD and vinyl covers: <a href="https://www.discogs.com">data provided by Discogs</a>, each linked to its release, except some from the <a href="https://coverartarchive.org">Cover Art Archive</a>. This site uses Discogs&rsquo; API but is not affiliated with, sponsored or endorsed by Discogs. &lsquo;Discogs&rsquo; is a trademark of Zink Media, LLC.</span>
   </footer>
 </div>

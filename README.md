@@ -8,5 +8,7 @@ Build output for [albums.siena.codes](https://albums.siena.codes): my album coll
 - `covers/<id>.jpg`: 300px cover per entry, with a light cyan tint, scanlines and grain baked in.
 - `index.html`: the grid, with `y2k.css` and `y2k.js` from y2k-ui beside it.
 - `playlists.html`: the playlists, one list at a time.
+- `months.json`: what I was listening to each month, newest month first, each with its songs in playlist order.
+- `months.html`: the months, one at a time, opening on the newest.
 - `history.html`: short notes on the gear and formats behind the shelf, with sources.
 - `fine.html`: why I think this site is fine to have up, covers included, with sources.
