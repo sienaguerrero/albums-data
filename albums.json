@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T23:06:28Z",
+  "generated": "2026-12-14T03:55:22Z",
   "counts": {
     "total": 187,
     "cd": 85,
@@ -135,7 +135,7 @@
       "format": "cd",
       "variant": "Compilation, 2 CDs",
       "label": "Arista",
-      "notes": "Not ripped",
+      "notes": "Disc 1 only",
       "cover": "covers/the-alan-parsons-project-the-definitive-collection-cd.jpg"
     },
     {
@@ -610,7 +610,6 @@
       "format": "cd",
       "variant": "Compilation",
       "label": "Fiction",
-      "notes": "Not ripped",
       "cover": "covers/the-cure-greatest-hits-cd.jpg"
     },
     {
@@ -757,7 +756,6 @@
       "year": 2011,
       "format": "cd",
       "label": "StarTime International / Columbia",
-      "notes": "Not ripped",
       "cover": "covers/foster-the-people-torches-cd.jpg"
     },
     {
@@ -1083,7 +1081,6 @@
       "year": 2004,
       "format": "cd",
       "label": "RCA",
-      "notes": "Not ripped",
       "cover": "covers/kelly-clarkson-breakaway-cd.jpg"
     },
     {
@@ -1226,7 +1223,6 @@
       "format": "cd",
       "variant": "Compilation",
       "label": "Maverick / Warner Bros. Records",
-      "notes": "Not ripped",
       "cover": "covers/madonna-something-to-remember-cd.jpg"
     },
     {

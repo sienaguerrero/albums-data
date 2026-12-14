@@ -1,0 +1,1916 @@
+{
+  "generated": "2026-12-14T03:55:22Z",
+  "counts": {
+    "months": 51,
+    "tracks": 310
+  },
+  "months": [
+    {
+      "month": "2026-12",
+      "name": "December 2026",
+      "count": 1,
+      "tracks": [
+        {
+          "title": "Hold Me Closer",
+          "artist": "Elton John & Britney Spears",
+          "album": null
+        }
+      ]
+    },
+    {
+      "month": "2026-10",
+      "name": "October 2026",
+      "count": 8,
+      "tracks": [
+        {
+          "title": "Ordinary World",
+          "artist": "Duran Duran",
+          "album": "Duran Duran (The Wedding Album)"
+        },
+        {
+          "title": "Amana",
+          "artist": "Maz & VXSION",
+          "album": "Amana - Single"
+        },
+        {
+          "title": "Midnight In a Perfect World",
+          "artist": "DJ Shadow",
+          "album": "Endtroducing (Deluxe Edition)"
+        },
+        {
+          "title": "December",
+          "artist": "Collective Soul",
+          "album": "Collective Soul"
+        },
+        {
+          "title": "Nothing Happens In June (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Einfeld (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Innerbloom",
+          "artist": "RÜFÜS DU SOL",
+          "album": "Bloom"
+        },
+        {
+          "title": "Control",
+          "artist": "Painted Palms",
+          "album": "Horizons"
+        }
+      ]
+    },
+    {
+      "month": "2026-09",
+      "name": "September 2026",
+      "count": 3,
+      "tracks": [
+        {
+          "title": "Pili Pili",
+          "artist": "Polo & Pan",
+          "album": "Feel Good - EP"
+        },
+        {
+          "title": "Molasses",
+          "artist": "Hiatus Kaiyote",
+          "album": "Choose Your Weapon"
+        },
+        {
+          "title": "Fall In Love",
+          "artist": "Phantogram",
+          "album": "Voices (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "month": "2026-08",
+      "name": "August 2026",
+      "count": 19,
+      "tracks": [
+        {
+          "title": "Fire on the Horizon",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "In This Love",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Sound of the Sea",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Choice Is Yours (feat. Slightly Stoopid)",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Mind Block (feat. Eric Rachmany)",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Sentenced",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Out the Door",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Weary Eyes",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Smokin' Love (feat. Collie Buddz)",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Shadow",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "One of Those Days",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "All My Love",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Sunshine and Rain",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Smiles on Faces (feat. KBong)",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Unforgiven (The Presets Remix)",
+          "artist": "RÜFÜS DU SOL",
+          "album": "Atlas (Light/Dark Deluxe Edition)"
+        },
+        {
+          "title": "Teardrop",
+          "artist": "Massive Attack",
+          "album": "Mezzanine"
+        },
+        {
+          "title": "Chasseur d'Ivoire",
+          "artist": "Polo & Pan",
+          "album": "Caravelle"
+        },
+        {
+          "title": "Mexicali",
+          "artist": "Polo & Pan",
+          "album": "Caravelle"
+        },
+        {
+          "title": "cœur croisé",
+          "artist": "Polo & Pan",
+          "album": "Caravelle"
+        }
+      ]
+    },
+    {
+      "month": "2026-07",
+      "name": "July 2026",
+      "count": 5,
+      "tracks": [
+        {
+          "title": "Elara",
+          "artist": "Parra for Cuva",
+          "album": "Veiled In Blue - EP"
+        },
+        {
+          "title": "Phat Knacker",
+          "artist": "Alucidnation",
+          "album": "Intrinsic"
+        },
+        {
+          "title": "Drivin' My Life Away",
+          "artist": "Eddie Rabbitt",
+          "album": "Horizon"
+        },
+        {
+          "title": "Dream of Love (feat. Mimi Page)",
+          "artist": "Nox Vahn",
+          "album": "Dream of Love - EP"
+        },
+        {
+          "title": "La Rua Madureira",
+          "artist": "Bon Entendeur & Nino Ferrer",
+          "album": "Aller-retour"
+        }
+      ]
+    },
+    {
+      "month": "2026-06",
+      "name": "June 2026",
+      "count": 15,
+      "tracks": [
+        {
+          "title": "Days Gone By",
+          "artist": "Bob Moses",
+          "album": "Days Gone By"
+        },
+        {
+          "title": "Touch And Go",
+          "artist": "Bob Moses",
+          "album": "Days Gone By"
+        },
+        {
+          "title": "Enough To Believe",
+          "artist": "Bob Moses",
+          "album": "Battle Lines"
+        },
+        {
+          "title": "Moon",
+          "artist": "Kid Francescoli",
+          "album": "Play Me Again"
+        },
+        {
+          "title": "Tantrum",
+          "artist": "Nora En Pure",
+          "album": "Tantrum - Single"
+        },
+        {
+          "title": "Choice Is Yours (feat. Slightly Stoopid)",
+          "artist": "Stick Figure",
+          "album": "Set in Stone"
+        },
+        {
+          "title": "Imperfect Views",
+          "artist": "Rogue",
+          "album": "Monstercat 5 Year Anniversary"
+        },
+        {
+          "title": "Home",
+          "artist": "Solomun",
+          "album": "Nobody Is Not Loved"
+        },
+        {
+          "title": "My Vision (feat. Seal)",
+          "artist": "Jakatta",
+          "album": "Visions"
+        },
+        {
+          "title": "Paint Me Silver",
+          "artist": "Pond",
+          "album": "The Weather"
+        },
+        {
+          "title": "December",
+          "artist": "Collective Soul",
+          "album": "Collective Soul"
+        },
+        {
+          "title": "Tuesday Maybe",
+          "artist": "Way Out West",
+          "album": "Tuesday Maybe"
+        },
+        {
+          "title": "Mugen",
+          "artist": "Nicolas Masseyeff",
+          "album": "The Motherland"
+        },
+        {
+          "title": "You & Me (feat. Eliza Doolittle) [Flume Remix]",
+          "artist": "Disclosure",
+          "album": "Settle (The Remixes)"
+        },
+        {
+          "title": "Stars (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        }
+      ]
+    },
+    {
+      "month": "2026-05",
+      "name": "May 2026",
+      "count": 2,
+      "tracks": [
+        {
+          "title": "Rock That Body",
+          "artist": "Black Eyed Peas",
+          "album": "THE E.N.D. (THE ENERGY NEVER DIES)"
+        },
+        {
+          "title": "Golden Brown",
+          "artist": "The Stranglers",
+          "album": "The UA Singles 1977-1982"
+        }
+      ]
+    },
+    {
+      "month": "2026-04",
+      "name": "April 2026",
+      "count": 1,
+      "tracks": [
+        {
+          "title": "Luh Ya",
+          "artist": "Marsha Ambrosius",
+          "album": "Nyla"
+        }
+      ]
+    },
+    {
+      "month": "2026-03",
+      "name": "March 2026",
+      "count": 4,
+      "tracks": [
+        {
+          "title": "Crazy For You",
+          "artist": "Ulrich Schnauss",
+          "album": "Far Away Trains Passing By [Disc 2]"
+        },
+        {
+          "title": "Wherever You Are",
+          "artist": "Ulrich Schnauss",
+          "album": "Far Away Trains Passing By [Disc 2]"
+        },
+        {
+          "title": "She's So Mean",
+          "artist": "Matchbox Twenty",
+          "album": "North (Deluxe Version)"
+        },
+        {
+          "title": "Hypnotic Gestures (feat. Ulrich Schnauss)",
+          "artist": "Sinius & Atmospheric Research",
+          "album": "Hypnotic Gestures (feat. Ulrich Schnauss) - Single"
+        }
+      ]
+    },
+    {
+      "month": "2026-02",
+      "name": "February 2026",
+      "count": 6,
+      "tracks": [
+        {
+          "title": "The Veldt (feat. Chris James) [8 Minute Edit]",
+          "artist": "deadmau5",
+          "album": "> album title goes here < (Deluxe)"
+        },
+        {
+          "title": "Loser",
+          "artist": "Beck",
+          "album": "Mellow Gold"
+        },
+        {
+          "title": "Eye in the Sky",
+          "artist": "The Alan Parsons Project",
+          "album": "Eye In the Sky"
+        },
+        {
+          "title": "Six Days",
+          "artist": "DJ Shadow",
+          "album": "The Private Press (Expanded Edition)"
+        },
+        {
+          "title": "Time",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card"
+        },
+        {
+          "title": "Once In A Lifetime",
+          "artist": "Talking Heads",
+          "album": "Remain in Light"
+        }
+      ]
+    },
+    {
+      "month": "2026-01",
+      "name": "January 2026",
+      "count": 4,
+      "tracks": [
+        {
+          "title": "Indigo Eyes",
+          "artist": "Peter Murphy",
+          "album": "Love Hysteria"
+        },
+        {
+          "title": "Cuts You Up",
+          "artist": "Peter Murphy",
+          "album": "Deep"
+        },
+        {
+          "title": "Another Day in Paradise (2016 Remastered)",
+          "artist": "Phil Collins",
+          "album": "...But Seriously (Remastered)"
+        },
+        {
+          "title": "Time",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card"
+        }
+      ]
+    },
+    {
+      "month": "2025-12",
+      "name": "December 2025",
+      "count": 10,
+      "tracks": [
+        {
+          "title": "Sherpa",
+          "artist": "Peter Murphy",
+          "album": "Silver Shade"
+        },
+        {
+          "title": "Mundian to Bach Ke (Moonbootica Mix)",
+          "artist": "Panjabi MC",
+          "album": "Mundian to Bach Ke - Single"
+        },
+        {
+          "title": "Silver Springs (Live)",
+          "artist": "Fleetwood Mac",
+          "album": "The Dance (Live)"
+        },
+        {
+          "title": "Rope",
+          "artist": "Foo Fighters",
+          "album": "Wasting Light"
+        },
+        {
+          "title": "Another Day in Paradise (2016 Remastered)",
+          "artist": "Phil Collins",
+          "album": "...But Seriously (Remastered)"
+        },
+        {
+          "title": "Indigo Eyes",
+          "artist": "Peter Murphy",
+          "album": "Love Hysteria"
+        },
+        {
+          "title": "Silver Shade",
+          "artist": "Peter Murphy",
+          "album": "Silver Shade"
+        },
+        {
+          "title": "Dig",
+          "artist": "Incubus",
+          "album": "Light Grenades"
+        },
+        {
+          "title": "Six Days",
+          "artist": "DJ Shadow",
+          "album": "The Private Press (Expanded Edition)"
+        },
+        {
+          "title": "Ritual Union",
+          "artist": "Little Dragon",
+          "album": "Ritual Union"
+        }
+      ]
+    },
+    {
+      "month": "2025-11",
+      "name": "November 2025",
+      "count": 6,
+      "tracks": [
+        {
+          "title": "Eye in the Sky",
+          "artist": "The Alan Parsons Project",
+          "album": "Eye In the Sky"
+        },
+        {
+          "title": "Mammagamma (Instrumental)",
+          "artist": "The Alan Parsons Project",
+          "album": "Eye In the Sky"
+        },
+        {
+          "title": "The Gold Bug",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card"
+        },
+        {
+          "title": "Wherever You Are (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Runaway (feat. Pusha T)",
+          "artist": "Kanye West",
+          "album": "My Beautiful Dark Twisted Fantasy"
+        },
+        {
+          "title": "Underwander",
+          "artist": "Joey Fehrenbach",
+          "album": "Don't Wake Me"
+        }
+      ]
+    },
+    {
+      "month": "2025-10",
+      "name": "October 2025",
+      "count": 17,
+      "tracks": [
+        {
+          "title": "The Way",
+          "artist": "Sultan + Shepard",
+          "album": "Echoes of Life: Night"
+        },
+        {
+          "title": "Tuesday Maybe",
+          "artist": "Way Out West",
+          "album": "Tuesday Maybe"
+        },
+        {
+          "title": "United In Grief",
+          "artist": "Kendrick Lamar",
+          "album": "Mr. Morale & The Big Steppers"
+        },
+        {
+          "title": "Einfeld (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Goodbye (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Eye in the Sky",
+          "artist": "The Alan Parsons Project",
+          "album": "Eye In the Sky"
+        },
+        {
+          "title": "River Down Below",
+          "artist": "Riverside",
+          "album": "Wasteland"
+        },
+        {
+          "title": "Nothing Left to Lose",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card"
+        },
+        {
+          "title": "Silence and I",
+          "artist": "The Alan Parsons Project",
+          "album": "Eye In the Sky"
+        },
+        {
+          "title": "Always Something There to Remind Me (2018 Remaster)",
+          "artist": "Naked Eyes",
+          "album": "Naked Eyes"
+        },
+        {
+          "title": "Mammagamma (Instrumental)",
+          "artist": "The Alan Parsons Project",
+          "album": "Eye In the Sky"
+        },
+        {
+          "title": "Stars (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Personal Space",
+          "artist": "Yotto",
+          "album": "Personal Space / Mulholland 99 - Single"
+        },
+        {
+          "title": "Slowly",
+          "artist": "Yotto",
+          "album": "Wondering - Single"
+        },
+        {
+          "title": "Waves (Robin Schulz Radio Edit)",
+          "artist": "Mr. Probz",
+          "album": "Waves (Robin Schulz Radio Edit) - Single"
+        },
+        {
+          "title": "Once In A Lifetime",
+          "artist": "Talking Heads",
+          "album": "Remain in Light"
+        },
+        {
+          "title": "Midnight in a Perfect World",
+          "artist": "DJ Shadow",
+          "album": "Endtroducing....."
+        }
+      ]
+    },
+    {
+      "month": "2025-09",
+      "name": "September 2025",
+      "count": 8,
+      "tracks": [
+        {
+          "title": "The Lung",
+          "artist": "Hiatus Kaiyote",
+          "album": "Choose Your Weapon"
+        },
+        {
+          "title": "Tri-State",
+          "artist": "Above & Beyond",
+          "album": "Tri-State"
+        },
+        {
+          "title": "United In Grief",
+          "artist": "Kendrick Lamar",
+          "album": "Mr. Morale & The Big Steppers"
+        },
+        {
+          "title": "Home",
+          "artist": "Solomun",
+          "album": "Nobody Is Not Loved"
+        },
+        {
+          "title": "Highway",
+          "artist": "Crinkles",
+          "album": "Soundtrack from a Box 22"
+        },
+        {
+          "title": "Hypnos",
+          "artist": "Crinkles",
+          "album": "Soundtrack from a Box 22"
+        },
+        {
+          "title": "Saturn",
+          "artist": "Crinkles",
+          "album": "Soundtrack from a Box 22"
+        },
+        {
+          "title": "Roses",
+          "artist": "ABRA",
+          "album": "Rose"
+        }
+      ]
+    },
+    {
+      "month": "2025-08",
+      "name": "August 2025",
+      "count": 6,
+      "tracks": [
+        {
+          "title": "Dust In the Wind",
+          "artist": "Kansas",
+          "album": "Point of Know Return (Expanded Edition)"
+        },
+        {
+          "title": "Chiquitita",
+          "artist": "ABBA",
+          "album": "Voulez-Vous (Bonus Track Version)"
+        },
+        {
+          "title": "Love Letter (feat. The Knocks)",
+          "artist": "ODESZA",
+          "album": "The Last Goodbye"
+        },
+        {
+          "title": "Wherever You Are (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "I'm So Excited",
+          "artist": "The Pointer Sisters",
+          "album": "The Pointer Sisters: Hits!"
+        },
+        {
+          "title": "Afraid To Feel",
+          "artist": "LF SYSTEM",
+          "album": "Afraid To Feel - Single"
+        }
+      ]
+    },
+    {
+      "month": "2025-07",
+      "name": "July 2025",
+      "count": 3,
+      "tracks": [
+        {
+          "title": "Purple Rain",
+          "artist": "Prince & The Revolution",
+          "album": "Purple Rain (Deluxe Expanded Edition) [2015 Paisley Park Remaster]"
+        },
+        {
+          "title": "Chiquitita",
+          "artist": "ABBA",
+          "album": "Voulez-Vous (Bonus Track Version)"
+        },
+        {
+          "title": "Dust In the Wind",
+          "artist": "Kansas",
+          "album": "Point of Know Return (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "month": "2025-06",
+      "name": "June 2025",
+      "count": 1,
+      "tracks": [
+        {
+          "title": "Our House",
+          "artist": "Madness",
+          "album": "Madness"
+        }
+      ]
+    },
+    {
+      "month": "2025-05",
+      "name": "May 2025",
+      "count": 6,
+      "tracks": [
+        {
+          "title": "Uptown Girl",
+          "artist": "Billy Joel",
+          "album": "The Essential Billy Joel"
+        },
+        {
+          "title": "Eminence Front",
+          "artist": "The Who",
+          "album": "Maximum As & Bs - The Complete Singles"
+        },
+        {
+          "title": "You Don't Get Me High Anymore",
+          "artist": "Phantogram",
+          "album": "Three"
+        },
+        {
+          "title": "Espionage",
+          "artist": "Rainbow Kitten Surprise",
+          "album": "Espionage - Single"
+        },
+        {
+          "title": "Beggin'",
+          "artist": "Madcon",
+          "album": "Conquest"
+        },
+        {
+          "title": "Tantrum",
+          "artist": "Nora En Pure",
+          "album": "Tantrum - Single"
+        }
+      ]
+    },
+    {
+      "month": "2025-03",
+      "name": "March 2025",
+      "count": 6,
+      "tracks": [
+        {
+          "title": "Too Sweet",
+          "artist": "Hozier",
+          "album": "Unheard - EP"
+        },
+        {
+          "title": "Genesis",
+          "artist": "Grimes",
+          "album": "Visions"
+        },
+        {
+          "title": "No Return (Extended Version)",
+          "artist": "Craig Wedren & Anna Waronker",
+          "album": "Blood Hive (Original Score from the Showtime Series Yellowjackets)"
+        },
+        {
+          "title": "DENIAL IS A RIVER",
+          "artist": "Doechii",
+          "album": "Alligator Bites Never Heal"
+        },
+        {
+          "title": "Party Up (Up in Here)",
+          "artist": "DMX",
+          "album": "...And Then There Was X"
+        },
+        {
+          "title": "Never Tear Us Apart",
+          "artist": "Paloma Faith",
+          "album": "Fall to Grace"
+        }
+      ]
+    },
+    {
+      "month": "2025-02",
+      "name": "February 2025",
+      "count": 5,
+      "tracks": [
+        {
+          "title": "Unforgiven (The Presets Remix)",
+          "artist": "RÜFÜS DU SOL",
+          "album": "Atlas (Light/Dark Deluxe Edition)"
+        },
+        {
+          "title": "Messy",
+          "artist": "Lola Young",
+          "album": "This Wasn't Meant For You Anyway"
+        },
+        {
+          "title": "Lost",
+          "artist": "Frank Ocean",
+          "album": "channel ORANGE"
+        },
+        {
+          "title": "DENIAL IS A RIVER",
+          "artist": "Doechii",
+          "album": "Alligator Bites Never Heal"
+        },
+        {
+          "title": "Beggin'",
+          "artist": "Madcon",
+          "album": "Conquest"
+        }
+      ]
+    },
+    {
+      "month": "2024-12",
+      "name": "December 2024",
+      "count": 3,
+      "tracks": [
+        {
+          "title": "Old Man",
+          "artist": "Neil Young",
+          "album": "Greatest Hits"
+        },
+        {
+          "title": "Goodbye (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Always Something There to Remind Me (2018 Remaster)",
+          "artist": "Naked Eyes",
+          "album": "Naked Eyes"
+        }
+      ]
+    },
+    {
+      "month": "2024-10",
+      "name": "October 2024",
+      "count": 1,
+      "tracks": [
+        {
+          "title": "Ants Marching",
+          "artist": "Dave Matthews Band",
+          "album": "Under the Table and Dreaming"
+        }
+      ]
+    },
+    {
+      "month": "2024-08",
+      "name": "August 2024",
+      "count": 5,
+      "tracks": [
+        {
+          "title": "Always Something There to Remind Me (2018 Remaster)",
+          "artist": "Naked Eyes",
+          "album": "Naked Eyes"
+        },
+        {
+          "title": "Tantrum",
+          "artist": "Nora En Pure",
+          "album": "Tantrum - Single"
+        },
+        {
+          "title": "Resonance",
+          "artist": "Home",
+          "album": "Odyssey"
+        },
+        {
+          "title": "Endors Toi",
+          "artist": "Tame Impala",
+          "album": "Lonerism"
+        },
+        {
+          "title": "The Lung",
+          "artist": "Hiatus Kaiyote",
+          "album": "Choose Your Weapon"
+        }
+      ]
+    },
+    {
+      "month": "2024-07",
+      "name": "July 2024",
+      "count": 8,
+      "tracks": [
+        {
+          "title": "Girl With The Leek",
+          "artist": "Sea Chanties",
+          "album": "Girl With The Leek - Single"
+        },
+        {
+          "title": "Fade Away (feat. SPELLES)",
+          "artist": "Claptone",
+          "album": "Closer"
+        },
+        {
+          "title": "Home",
+          "artist": "Solomun",
+          "album": "Nobody Is Not Loved"
+        },
+        {
+          "title": "Einfeld (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Save It for Later",
+          "artist": "The English Beat",
+          "album": "Special Beat Service (Remastered)"
+        },
+        {
+          "title": "Everywhere",
+          "artist": "Fleetwood Mac",
+          "album": "The Very Best of Fleetwood Mac (Remastered)"
+        },
+        {
+          "title": "Take My Chance (CVMPANILE Remix)",
+          "artist": "MK",
+          "album": "Take My Chance (CVMPANILE Remix) - Single"
+        },
+        {
+          "title": "Touch and Go",
+          "artist": "Bob Moses",
+          "album": "Days Gone By (Never Enough Edition)"
+        }
+      ]
+    },
+    {
+      "month": "2024-06",
+      "name": "June 2024",
+      "count": 11,
+      "tracks": [
+        {
+          "title": "Atmosphere",
+          "artist": "FISHER & Kita Alexander",
+          "album": "Atmosphere - Single"
+        },
+        {
+          "title": "Take My Chance (CVMPANILE Remix)",
+          "artist": "MK",
+          "album": "Take My Chance (CVMPANILE Remix) - Single"
+        },
+        {
+          "title": "Sunshine (My Girl)",
+          "artist": "Wuki",
+          "album": "Sunshine (My Girl) - Single"
+        },
+        {
+          "title": "Modafinil Blues",
+          "artist": "Matthew Dear",
+          "album": "Bunny"
+        },
+        {
+          "title": "Fade Away (feat. SPELLES)",
+          "artist": "Claptone",
+          "album": "Closer"
+        },
+        {
+          "title": "Home",
+          "artist": "Solomun",
+          "album": "Nobody Is Not Loved"
+        },
+        {
+          "title": "Human",
+          "artist": "Sevdaliza",
+          "album": "Human - Single"
+        },
+        {
+          "title": "Tubthumping",
+          "artist": "Chumbawamba",
+          "album": "Tubthumper"
+        },
+        {
+          "title": "Love Letter (feat. The Knocks)",
+          "artist": "ODESZA",
+          "album": "The Last Goodbye"
+        },
+        {
+          "title": "Cœur d'artichaut",
+          "artist": "Polo & Pan",
+          "album": "Dorothy"
+        },
+        {
+          "title": "Wondering (feat. CAPS)",
+          "artist": "Yotto",
+          "album": "Wondering - Single"
+        }
+      ]
+    },
+    {
+      "month": "2024-05",
+      "name": "May 2024",
+      "count": 6,
+      "tracks": [
+        {
+          "title": "This Is the Day",
+          "artist": "The The",
+          "album": "Soul Mining"
+        },
+        {
+          "title": "Atmosphere",
+          "artist": "FISHER & Kita Alexander",
+          "album": "Atmosphere - Single"
+        },
+        {
+          "title": "Sunshine (My Girl)",
+          "artist": "Wuki",
+          "album": "Sunshine (My Girl) - Single"
+        },
+        {
+          "title": "Modafinil Blues",
+          "artist": "Matthew Dear",
+          "album": "Bunny"
+        },
+        {
+          "title": "Fade Away (feat. SPELLES)",
+          "artist": "Claptone",
+          "album": "Closer"
+        },
+        {
+          "title": "Home",
+          "artist": "Solomun",
+          "album": "Nobody Is Not Loved"
+        }
+      ]
+    },
+    {
+      "month": "2024-03",
+      "name": "March 2024",
+      "count": 3,
+      "tracks": [
+        {
+          "title": "Home",
+          "artist": "Solomun",
+          "album": "Nobody Is Not Loved"
+        },
+        {
+          "title": "Hold Me Closer",
+          "artist": "Elton John & Britney Spears",
+          "album": "Hold Me Closer - Single"
+        },
+        {
+          "title": "I Miss You (feat. Julia Michaels)",
+          "artist": "Clean Bandit",
+          "album": "What Is Love? (Deluxe)"
+        }
+      ]
+    },
+    {
+      "month": "2023-11",
+      "name": "November 2023",
+      "count": 6,
+      "tracks": [
+        {
+          "title": "Stars (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Personal Space",
+          "artist": "Yotto",
+          "album": "Personal Space / Mulholland 99 - Single"
+        },
+        {
+          "title": "Slowly",
+          "artist": "Yotto",
+          "album": "Wondering - Single"
+        },
+        {
+          "title": "Waves (Robin Schulz Radio Edit)",
+          "artist": "Mr. Probz",
+          "album": "Waves (Robin Schulz Radio Edit) - Single"
+        },
+        {
+          "title": "Once In A Lifetime",
+          "artist": "Talking Heads",
+          "album": "Remain in Light"
+        },
+        {
+          "title": "Midnight in a Perfect World",
+          "artist": "DJ Shadow",
+          "album": "Endtroducing....."
+        }
+      ]
+    },
+    {
+      "month": "2023-10",
+      "name": "October 2023",
+      "count": 2,
+      "tracks": [
+        {
+          "title": "Moon",
+          "artist": "Kid Francescoli",
+          "album": "Play Me Again"
+        },
+        {
+          "title": "Daydreamin' (feat. Jill Scott)",
+          "artist": "Lupe Fiasco",
+          "album": "Lupe Fiasco's Food & Liquor"
+        }
+      ]
+    },
+    {
+      "month": "2023-09",
+      "name": "September 2023",
+      "count": 6,
+      "tracks": [
+        {
+          "title": "Resonance",
+          "artist": "Home",
+          "album": "Odyssey"
+        },
+        {
+          "title": "Patience",
+          "artist": "Tame Impala",
+          "album": "Patience - Single"
+        },
+        {
+          "title": "Chacun Pour Soi",
+          "artist": "Paradis",
+          "album": "Recto Verso"
+        },
+        {
+          "title": "Miroir (Deux)",
+          "artist": "Paradis",
+          "album": "Recto Verso"
+        },
+        {
+          "title": "Endors Toi",
+          "artist": "Tame Impala",
+          "album": "Lonerism"
+        },
+        {
+          "title": "Contours",
+          "artist": "Paradis",
+          "album": "Recto Verso"
+        }
+      ]
+    },
+    {
+      "month": "2023-06",
+      "name": "June 2023",
+      "count": 9,
+      "tracks": [
+        {
+          "title": "Stars (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Nothing Happens In June (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Wherever You Are (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Einfeld (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Goodbye (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Love Forever (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "In Between the Years (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Malfsee",
+          "artist": "Ulrich Schnauss",
+          "album": "Far Away Trains Passing By"
+        },
+        {
+          "title": "Sunday Evening In Your Street (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        }
+      ]
+    },
+    {
+      "month": "2023-05",
+      "name": "May 2023",
+      "count": 3,
+      "tracks": [
+        {
+          "title": "Remind Me (Someone Else's Radio Remix)",
+          "artist": "Röyksopp",
+          "album": "Remind Me - Single"
+        },
+        {
+          "title": "What Would You Do?",
+          "artist": "City High",
+          "album": "City High"
+        },
+        {
+          "title": "Ordinary World",
+          "artist": "Duran Duran",
+          "album": "Duran Duran (The Wedding Album)"
+        }
+      ]
+    },
+    {
+      "month": "2023-03",
+      "name": "March 2023",
+      "count": 2,
+      "tracks": [
+        {
+          "title": "Aces",
+          "artist": "dkj",
+          "album": "Aces - Single"
+        },
+        {
+          "title": "Monolith",
+          "artist": "Crinkles",
+          "album": "Soundtrack from a Box 22"
+        }
+      ]
+    },
+    {
+      "month": "2023-02",
+      "name": "February 2023",
+      "count": 1,
+      "tracks": [
+        {
+          "title": "Prophet",
+          "artist": "King Princess",
+          "album": "Prophet - Single"
+        }
+      ]
+    },
+    {
+      "month": "2023-01",
+      "name": "January 2023",
+      "count": 6,
+      "tracks": [
+        {
+          "title": "Carnival",
+          "artist": "Natalie Merchant",
+          "album": "Tigerlily"
+        },
+        {
+          "title": "Rely",
+          "artist": "ODESZA",
+          "album": "Summer's Gone"
+        },
+        {
+          "title": "Once In A Lifetime",
+          "artist": "Talking Heads",
+          "album": "Remain in Light"
+        },
+        {
+          "title": "The Machine",
+          "artist": "Schenk",
+          "album": "Machine - Single"
+        },
+        {
+          "title": "Home (Club Mix)",
+          "artist": "Solomun",
+          "album": "Home - Single"
+        },
+        {
+          "title": "Human",
+          "artist": "Sevdaliza",
+          "album": "Human - Single"
+        }
+      ]
+    },
+    {
+      "month": "2022-11",
+      "name": "November 2022",
+      "count": 1,
+      "tracks": [
+        {
+          "title": "We Are the People (The Shapeshifters Vocal Remix)",
+          "artist": "Empire of the Sun",
+          "album": "Walking On a Dream (Special Edition)"
+        }
+      ]
+    },
+    {
+      "month": "2022-07",
+      "name": "July 2022",
+      "count": 1,
+      "tracks": [
+        {
+          "title": "Ritual Union",
+          "artist": "Little Dragon",
+          "album": "Ritual Union"
+        }
+      ]
+    },
+    {
+      "month": "2022-03",
+      "name": "March 2022",
+      "count": 11,
+      "tracks": [
+        {
+          "title": "Gypsy Woman (She's Homeless) (La Da Dee La Da Da) [Radio Mix]",
+          "artist": "Crystal Waters",
+          "album": "Surprise"
+        },
+        {
+          "title": "Starry Night",
+          "artist": "Peggy Gou",
+          "album": "Moment - EP"
+        },
+        {
+          "title": "Levitating (feat. DaBaby)",
+          "artist": "Dua Lipa",
+          "album": "Levitating (feat. DaBaby) - Single"
+        },
+        {
+          "title": "Lost in Yesterday",
+          "artist": "Tame Impala",
+          "album": "The Slow Rush"
+        },
+        {
+          "title": "Save Your Tears (Remix)",
+          "artist": "The Weeknd & Ariana Grande",
+          "album": "Save Your Tears (Remix) - Single"
+        },
+        {
+          "title": "Magic",
+          "artist": "Kylie Minogue",
+          "album": "DISCO"
+        },
+        {
+          "title": "Cold Heart (PNAU Remix)",
+          "artist": "Elton John & Dua Lipa",
+          "album": "The Lockdown Sessions (Christmas Edition)"
+        },
+        {
+          "title": "She's So Mean",
+          "artist": "Matchbox Twenty",
+          "album": "North (Deluxe Version)"
+        },
+        {
+          "title": "Kiss Me More (feat. SZA)",
+          "artist": "Doja Cat",
+          "album": "Planet Her (Deluxe)"
+        },
+        {
+          "title": "Sinners Prayer",
+          "artist": "Raphael Saadiq",
+          "album": "Jimmy Lee"
+        },
+        {
+          "title": "bonus Every Kind of People",
+          "artist": "S Club",
+          "album": null
+        }
+      ]
+    },
+    {
+      "month": "2022-01",
+      "name": "January 2022",
+      "count": 14,
+      "tracks": [
+        {
+          "title": "You & Me (feat. Eliza Doolittle) [Flume Remix]",
+          "artist": "Disclosure",
+          "album": "Settle (The Remixes)"
+        },
+        {
+          "title": "It Ain't Me",
+          "artist": "Kygo & Selena Gomez",
+          "album": "It Ain't Me - Single"
+        },
+        {
+          "title": "Paint Me Silver",
+          "artist": "Pond",
+          "album": "The Weather"
+        },
+        {
+          "title": "About Us",
+          "artist": "Le Youth",
+          "album": "About Us - Single"
+        },
+        {
+          "title": "The Difference (feat. Toro y Moi)",
+          "artist": "Flume",
+          "album": "The Difference (feat. Toro y Moi) - Single"
+        },
+        {
+          "title": "Rushing Back (feat. Vera Blue)",
+          "artist": "Flume",
+          "album": "Rushing Back (Alternate Versions) [feat. Vera Blue] - EP"
+        },
+        {
+          "title": "Roll Back (Tokimonsta Remix)",
+          "artist": "George FitzGerald & Lil Silva",
+          "album": "All That Must Be (Remixes)"
+        },
+        {
+          "title": "Porto",
+          "artist": "Worakls",
+          "album": "Utopia / Porto - Single"
+        },
+        {
+          "title": "What to Do (&Me Remix)",
+          "artist": "Guy Gerber",
+          "album": "What to Do (Remixes) - Single"
+        },
+        {
+          "title": "Kantsu",
+          "artist": "Yotto",
+          "album": "Radiate"
+        },
+        {
+          "title": "What to Do",
+          "artist": "Guy Gerber",
+          "album": "What to Do - Single"
+        },
+        {
+          "title": "Forge",
+          "artist": "Crinkles",
+          "album": "Soundtrack from a Box 12"
+        },
+        {
+          "title": "Dear Stranger",
+          "artist": "STRFKR",
+          "album": "Future Past Life"
+        },
+        {
+          "title": "Starry Night",
+          "artist": "Peggy Gou",
+          "album": "Moment - EP"
+        }
+      ]
+    },
+    {
+      "month": "2021-10",
+      "name": "October 2021",
+      "count": 4,
+      "tracks": [
+        {
+          "title": "Rushing Back (feat. Vera Blue)",
+          "artist": "Flume",
+          "album": "Rushing Back (Alternate Versions) [feat. Vera Blue] - EP"
+        },
+        {
+          "title": "Oh, Miles (feat. Julia Church)",
+          "artist": "Lane 8",
+          "album": "Oh, Miles (feat. Julia Church) - Single"
+        },
+        {
+          "title": "Roll Back (Tokimonsta Remix)",
+          "artist": "George FitzGerald & Lil Silva",
+          "album": "All That Must Be (Remixes)"
+        },
+        {
+          "title": "Spiritual (Mriya) [feat. Brooke Tomlinson]",
+          "artist": "Curbi",
+          "album": "Spiritual (Mriya) [feat. Brooke Tomlinson] - Single"
+        }
+      ]
+    },
+    {
+      "month": "2021-05",
+      "name": "May 2021",
+      "count": 7,
+      "tracks": [
+        {
+          "title": "Geronimo",
+          "artist": "Sheppard",
+          "album": "Geronimo (Remixes) - EP"
+        },
+        {
+          "title": "Smoke & Mirrors",
+          "artist": "TOKiMONSTA",
+          "album": "Cosmic Intoxication"
+        },
+        {
+          "title": "Porto",
+          "artist": "Worakls",
+          "album": "Utopia / Porto - Single"
+        },
+        {
+          "title": "Why Why Why Why Why",
+          "artist": "Sault",
+          "album": "5"
+        },
+        {
+          "title": "A Higher Place",
+          "artist": "Adam Levine",
+          "album": "Begin Again (Music From and Inspired By the Original Motion Picture)"
+        },
+        {
+          "title": "Laxx",
+          "artist": "Tim Ayre",
+          "album": "Tim Ayre - EP"
+        },
+        {
+          "title": "High",
+          "artist": "Sir Sly",
+          "album": "Don't You Worry, Honey"
+        }
+      ]
+    },
+    {
+      "month": "2021-04",
+      "name": "April 2021",
+      "count": 6,
+      "tracks": [
+        {
+          "title": "High",
+          "artist": "Sir Sly",
+          "album": "Don't You Worry, Honey"
+        },
+        {
+          "title": "Heat Waves",
+          "artist": "Glass Animals",
+          "album": "Dreamland"
+        },
+        {
+          "title": "The Order of Death",
+          "artist": "Public Image Ltd.",
+          "album": "This is What You Want ... This Is What You Get"
+        },
+        {
+          "title": "I Wanna Get Better",
+          "artist": "Bleachers",
+          "album": "Strange Desire"
+        },
+        {
+          "title": "Amaris",
+          "artist": "Ulrich Schnauss & Jonas Munk",
+          "album": "Passage"
+        },
+        {
+          "title": "Smoke & Mirrors",
+          "artist": "TOKiMONSTA",
+          "album": "Cosmic Intoxication"
+        }
+      ]
+    },
+    {
+      "month": "2021-02",
+      "name": "February 2021",
+      "count": 4,
+      "tracks": [
+        {
+          "title": "Meadow",
+          "artist": "Crinkles",
+          "album": "Soundtrack from a Box 19"
+        },
+        {
+          "title": "Cassette",
+          "artist": "Crinkles",
+          "album": "Soundtrack from a Box 21"
+        },
+        {
+          "title": "Zeal",
+          "artist": "Crinkles",
+          "album": "Soundtrack from a Box 14"
+        },
+        {
+          "title": "Surge",
+          "artist": "Crinkles",
+          "album": "Soundtrack from a Box 17"
+        }
+      ]
+    },
+    {
+      "month": "2020-12",
+      "name": "December 2020",
+      "count": 3,
+      "tracks": [
+        {
+          "title": "Simplicity Is Bliss",
+          "artist": "RÜFÜS DU SOL",
+          "album": "Atlas"
+        },
+        {
+          "title": "I Turn My Camera On (John McEntire Remix)",
+          "artist": "Spoon",
+          "album": "Sister Jack - Single"
+        },
+        {
+          "title": "We Were Young",
+          "artist": "ODESZA",
+          "album": "Summer's Gone (10 Year Anniversary Edition)"
+        }
+      ]
+    },
+    {
+      "month": "2020-09",
+      "name": "September 2020",
+      "count": 7,
+      "tracks": [
+        {
+          "title": "Doing Yoga",
+          "artist": "Kazy Lambist",
+          "album": "On You (Radio Edit) - Single"
+        },
+        {
+          "title": "Free Bird",
+          "artist": "Lynyrd Skynyrd",
+          "album": "Pronounced' Leh-'Nerd 'Skin-'Nerd"
+        },
+        {
+          "title": "I Turn My Camera On (John McEntire Remix)",
+          "artist": "Spoon",
+          "album": "Sister Jack - Single"
+        },
+        {
+          "title": "Wherever You Are (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Stars (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Crazy For You (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "December",
+          "artist": "Collective Soul",
+          "album": "Collective Soul"
+        }
+      ]
+    },
+    {
+      "month": "2020-08",
+      "name": "August 2020",
+      "count": 9,
+      "tracks": [
+        {
+          "title": "I Turn My Camera On (John McEntire Remix)",
+          "artist": "Spoon",
+          "album": "Sister Jack - Single"
+        },
+        {
+          "title": "What to Do (&Me Remix)",
+          "artist": "Guy Gerber",
+          "album": "What to Do (Remixes) - Single"
+        },
+        {
+          "title": "Need To Feel Loved (feat. Delline Bass) [Adam K & Soha Vocal Mix]",
+          "artist": "Reflekt",
+          "album": "Need To Feel Loved (feat. Delline Bass)"
+        },
+        {
+          "title": "Crazy For You (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Free Bird",
+          "artist": "Lynyrd Skynyrd",
+          "album": "Pronounced' Leh-'Nerd 'Skin-'Nerd"
+        },
+        {
+          "title": "Ventura Highway",
+          "artist": "America",
+          "album": "Homecoming"
+        },
+        {
+          "title": "A Horse With No Name",
+          "artist": "America",
+          "album": "America"
+        },
+        {
+          "title": "Wherever You Are (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        },
+        {
+          "title": "Stars (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Now Is a Timeless Present: A Retrospective"
+        }
+      ]
+    },
+    {
+      "month": "2020-07",
+      "name": "July 2020",
+      "count": 10,
+      "tracks": [
+        {
+          "title": "The High Road (2018)",
+          "artist": "JoJo",
+          "album": "The High Road (2018)"
+        },
+        {
+          "title": "All for You",
+          "artist": "Stick Figure",
+          "album": "World on Fire"
+        },
+        {
+          "title": "When Love Takes Over (feat. Kelly Rowland)",
+          "artist": "David Guetta",
+          "album": "One Love (Deluxe)"
+        },
+        {
+          "title": "Ventura Highway",
+          "artist": "America",
+          "album": "Homecoming"
+        },
+        {
+          "title": "I Turn My Camera On (John McEntire Remix)",
+          "artist": "Spoon",
+          "album": "Sister Jack - Single"
+        },
+        {
+          "title": "Slam Dunk (Da Funk)",
+          "artist": "Five",
+          "album": "5ive"
+        },
+        {
+          "title": "What to Do (&Me Remix)",
+          "artist": "Guy Gerber",
+          "album": "What to Do (Remixes) - Single"
+        },
+        {
+          "title": "Free Bird",
+          "artist": "Lynyrd Skynyrd",
+          "album": "Pronounced' Leh-'Nerd 'Skin-'Nerd"
+        },
+        {
+          "title": "Just What I Needed",
+          "artist": "The Cars",
+          "album": "The Cars (Deluxe Edition)"
+        },
+        {
+          "title": "Doing Yoga",
+          "artist": "Kazy Lambist",
+          "album": "On You (Radio Edit) - Single"
+        }
+      ]
+    },
+    {
+      "month": "2020-06",
+      "name": "June 2020",
+      "count": 1,
+      "tracks": [
+        {
+          "title": "Kings Season feat. Blitz The Ambassador and Ledeunff",
+          "artist": "C2C",
+          "album": "Tetra"
+        }
+      ]
+    },
+    {
+      "month": "2020-05",
+      "name": "May 2020",
+      "count": 14,
+      "tracks": [
+        {
+          "title": "This Is the Day",
+          "artist": "The The",
+          "album": "Soul Mining"
+        },
+        {
+          "title": "Criminal",
+          "artist": "Fiona Apple",
+          "album": "Tidal"
+        },
+        {
+          "title": "Pink Houses",
+          "artist": "John Cougar Mellencamp",
+          "album": "The Best That I Could Do: 1978-1988"
+        },
+        {
+          "title": "All for You",
+          "artist": "Stick Figure",
+          "album": "World on Fire"
+        },
+        {
+          "title": "Sunrise",
+          "artist": "Norah Jones",
+          "album": "Feels Like Home"
+        },
+        {
+          "title": "Fantasy",
+          "artist": "Mariah Carey",
+          "album": "Daydream"
+        },
+        {
+          "title": "Unforgiven (The Presets Remix)",
+          "artist": "RÜFÜS DU SOL",
+          "album": "Atlas (Light/Dark Deluxe Edition)"
+        },
+        {
+          "title": "What to Do",
+          "artist": "Guy Gerber",
+          "album": "What to Do - Single"
+        },
+        {
+          "title": "Stars (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Goodbye"
+        },
+        {
+          "title": "Einfeld (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Goodbye"
+        },
+        {
+          "title": "Here Today Gone Tomorrow (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Goodbye"
+        },
+        {
+          "title": "Goodbye (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Goodbye"
+        },
+        {
+          "title": "Love Forever (2019 remaster)",
+          "artist": "Ulrich Schnauss",
+          "album": "Goodbye"
+        },
+        {
+          "title": "Toes",
+          "artist": "Glass Animals",
+          "album": "Zaba"
+        }
+      ]
+    },
+    {
+      "month": "2020-04",
+      "name": "April 2020",
+      "count": 10,
+      "tracks": [
+        {
+          "title": "Criminal",
+          "artist": "Fiona Apple",
+          "album": "Tidal"
+        },
+        {
+          "title": "Pink Houses",
+          "artist": "John Cougar Mellencamp",
+          "album": "The Best That I Could Do: 1978-1988"
+        },
+        {
+          "title": "All for You",
+          "artist": "Stick Figure",
+          "album": "World on Fire"
+        },
+        {
+          "title": "Sunrise",
+          "artist": "Norah Jones",
+          "album": "Feels Like Home"
+        },
+        {
+          "title": "The First Cut Is the Deepest",
+          "artist": "Sheryl Crow",
+          "album": "The Very Best of Sheryl Crow"
+        },
+        {
+          "title": "What to Do",
+          "artist": "Guy Gerber",
+          "album": "What to Do - Single"
+        },
+        {
+          "title": "Four Winds",
+          "artist": "Opia",
+          "album": "Four Winds - Single"
+        },
+        {
+          "title": "Fantasy",
+          "artist": "Mariah Carey",
+          "album": "Daydream"
+        },
+        {
+          "title": "Unforgiven (The Presets Remix)",
+          "artist": "RÜFÜS DU SOL",
+          "album": "Atlas (Light/Dark Deluxe Edition)"
+        },
+        {
+          "title": "She Knows (feat. Amber Coffman & Cults)",
+          "artist": "J. Cole",
+          "album": "Born Sinner"
+        }
+      ]
+    }
+  ]
+}
