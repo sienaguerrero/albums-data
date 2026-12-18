@@ -71,6 +71,16 @@
     if (stop) stop.addEventListener("click", function () { set(false); player.classList.add("is-stopped"); });
   };
 
+  Y2K.loading = function (region, on) {
+    region.setAttribute("aria-busy", on ? "true" : "false");
+    var id = region.dataset.status;
+    var status = id && document.getElementById(id);
+    if (!status) return;
+    var busy = Array.prototype.some.call(document.querySelectorAll('[data-status][aria-busy="true"]'), function (r) { return r.dataset.status === id; });
+    var text = busy ? "Loading" : "";
+    if (status.textContent !== text) status.textContent = text;
+  };
+
   var flash = function (dialog) {
     dialog.classList.remove("is-flash");
     void dialog.offsetWidth;
@@ -241,9 +251,119 @@
     });
   };
 
+  var WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  Y2K.calendar = function (calendar) {
+    var now = new Date();
+    var asked = /^(\d{4})-(0[1-9]|1[0-2])$/.exec(calendar.dataset.month || "");
+    var year = asked ? Number(asked[1]) : now.getFullYear();
+    var month = asked ? Number(asked[2]) - 1 : now.getMonth();
+    var first = new Date(year, month, 1);
+    var blanks = first.getDay();
+    var days = new Date(year, month + 1, 0).getDate();
+    var today = year === now.getFullYear() && month === now.getMonth() ? now.getDate() : 0;
+
+    var table = document.createElement("table");
+    table.createCaption().textContent = first.toLocaleDateString("en-US", { month: "long", year: "numeric" });
+    var head = table.createTHead().insertRow();
+    WEEKDAYS.forEach(function (name) {
+      var th = document.createElement("th");
+      th.scope = "col";
+      th.abbr = name;
+      th.textContent = name.slice(0, 2);
+      head.appendChild(th);
+    });
+    var body = table.createTBody();
+    var row;
+    for (var i = 0; i < Math.ceil((blanks + days) / 7) * 7; i++) {
+      if (i % 7 === 0) row = body.insertRow();
+      var cell = row.insertCell();
+      var day = i - blanks + 1;
+      if (day < 1 || day > days) continue;
+      cell.textContent = day;
+      if (day === today) cell.setAttribute("aria-current", "date");
+    }
+    calendar.textContent = "";
+    calendar.appendChild(table);
+  };
+
+  Y2K.wizard = function (wizard) {
+    var steps = Array.prototype.slice.call(wizard.querySelectorAll(".y2k-wizard-step"));
+    var back = wizard.querySelector("[data-back]");
+    var next = wizard.querySelector("[data-next]");
+    var finish = wizard.querySelector('.y2k-wizard-keys [type="submit"]');
+    if (!steps.length || !back || !next || !finish || wizard.dataset.y2kReady) return;
+    wizard.dataset.y2kReady = "true";
+    wizard.noValidate = true;
+    var count = wizard.querySelector(".y2k-wizard-count");
+    var last = steps.length - 1;
+    var at = 0;
+    var show = function (i) {
+      at = i;
+      steps.forEach(function (step, n) { step.hidden = n !== i; });
+      back.disabled = i === 0;
+      next.hidden = i === last;
+      finish.hidden = i !== last;
+      if (count) count.textContent = "Step " + (i + 1) + " of " + steps.length;
+    };
+    var go = function (i) {
+      show(i);
+      steps[i].focus();
+    };
+    var valid = function () {
+      return Array.prototype.every.call(steps[at].querySelectorAll("input, select, textarea"), function (field) { return field.reportValidity(); });
+    };
+    steps.forEach(function (step) { step.setAttribute("tabindex", "-1"); });
+    back.addEventListener("click", function () { go(at - 1); });
+    next.addEventListener("click", function () { if (valid()) go(at + 1); });
+    finish.addEventListener("click", function (e) { if (e.detail > 1) e.preventDefault(); });
+    wizard.addEventListener("submit", function (e) {
+      var ok = valid();
+      if (ok && at === last) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      if (ok) go(at + 1);
+    }, true);
+    wizard.addEventListener("reset", function () { show(0); });
+    show(0);
+  };
+
+  Y2K.list = function (list) {
+    var table = list.querySelector("table");
+    if (!table || !table.tHead || !table.tBodies.length || list.dataset.y2kReady) return;
+    list.dataset.y2kReady = "true";
+    var body = table.tBodies[0];
+    var heads = Array.prototype.slice.call(table.tHead.rows[0].cells);
+    var value = function (row, i) {
+      var cell = row.cells[i];
+      return cell.dataset.value || cell.textContent.trim();
+    };
+    var compare = function (a, b) {
+      if (a !== "" && b !== "" && !isNaN(a - b)) return a - b;
+      return a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" });
+    };
+    heads.forEach(function (head, i) {
+      if (!head.hasAttribute("data-sort")) return;
+      var button = document.createElement("button");
+      button.type = "button";
+      while (head.firstChild) button.appendChild(head.firstChild);
+      head.appendChild(button);
+      button.addEventListener("click", function () {
+        var down = head.getAttribute("aria-sort") === "ascending";
+        heads.forEach(function (other) { other.removeAttribute("aria-sort"); });
+        head.setAttribute("aria-sort", down ? "descending" : "ascending");
+        Array.prototype.slice.call(body.rows)
+          .sort(function (a, b) { return compare(value(a, i), value(b, i)) * (down ? -1 : 1); })
+          .forEach(function (row) { body.appendChild(row); });
+      });
+    });
+  };
+
   Y2K.init = function (root) {
     root = root || document;
     root.querySelectorAll(".y2k-poll").forEach(Y2K.poll);
+    root.querySelectorAll(".y2k-calendar").forEach(function (c) { if (!c.querySelector("table")) Y2K.calendar(c); });
+    root.querySelectorAll(".y2k-list").forEach(Y2K.list);
+    root.querySelectorAll(".y2k-wizard").forEach(Y2K.wizard);
     root.querySelectorAll(".y2k-dialog").forEach(Y2K.dialog);
     root.querySelectorAll("[data-dialog]").forEach(Y2K.opener);
     root.querySelectorAll('.y2k-tabs[role="tablist"]').forEach(Y2K.tabs);
