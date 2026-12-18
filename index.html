@@ -19,6 +19,11 @@
   .head { padding-bottom: 0; }
   .head .formats { margin: 14px 0 12px; }
   .formats small { font-size: inherit; font-weight: normal; color: var(--mute); }
+  .card-also { display: none; }
+  .grid.is-all .card-also { display: contents; }
+  .grid.is-all .y2k-card[data-group] { cursor: pointer; }
+  .card-flip { padding: 0 5px; border: 1px solid var(--silver); border-radius: 3px; background: var(--white); font: inherit; color: var(--deep); cursor: pointer; }
+  .card-flip:hover { border-color: var(--deep); }
   .logo-rec { --s: 36px; align-self: center; }
   .shelf-count { margin-left: auto; }
   .search { max-width: none; flex-wrap: wrap; gap: 8px; padding: 10px 16px 12px; border-top: 1px solid var(--silver); font-size: 12px; }
@@ -76,7 +81,7 @@
   .hifi-top + .hifi-unit { border-radius: 4px 4px 0 0; border-top-color: var(--edge); }
   .hifi-unit:last-child { border-radius: 0 0 4px 4px; box-shadow: inset 0 1px 0 var(--white), 0 2px 4px rgba(0, 0, 0, .3); }
   .hifi-name { width: 32px; flex: none; font: bold 7px/1 var(--y2k-font-ui); letter-spacing: .1em; color: var(--deep); }
-  .hifi-lcd { flex: 1; min-width: 0; height: 20px; padding: 0 5px; overflow: hidden; white-space: nowrap; text-transform: uppercase; font: bold 9px/20px var(--y2k-font-mono); color: var(--lime); background: var(--lcd-bg); border: 1px solid #0d0f13; }
+  .hifi-lcd { flex: 1; min-width: 0; height: 20px; padding: 0 5px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; text-transform: uppercase; font: bold 9px/20px var(--y2k-font-mono); color: var(--lime); background: var(--lcd-bg); border: 1px solid #0d0f13; }
   .hifi-window { width: 28px; height: 28px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #15171c; box-shadow: inset 0 1px 2px var(--black), 0 0 0 1px var(--silver-lo); }
   .hifi-window .y2k-cd { --s: 24px; }
   .hifi-art { width: 24px; height: 24px; flex: none; background: var(--label, none) center / cover, #15171c; box-shadow: 0 0 0 1px #0d0f13; }
@@ -138,19 +143,18 @@
       <div class="y2k-logo-row">
         <h1 class="y2k-wordmark">albums</h1><span class="y2k-rec logo-rec" aria-hidden="true"><span class="y2k-shine"></span></span>
         <p class="y2k-tagline">every CD, record, and download I own, all on one shelf!</p>
-        <div class="y2k-lcd shelf-count">187<small>ON THE SHELF</small></div>
+        <div class="y2k-lcd shelf-count">186<small>ON THE SHELF</small></div>
       </div>
-      <fieldset class="y2k-radios formats" aria-label="Filter by format"><label class="y2k-radio"><input type="radio" name="format" value="all" checked><span>All <small>187</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="cd"><span>CD <small>85</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="vinyl"><span>Vinyl <small>33</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="digital"><span>Digital <small>69</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="special"><span>Special <small>7</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="unripped"><span>Not ripped <small>5</small></span></label></fieldset>
+      <fieldset class="y2k-radios formats" aria-label="Filter by format"><label class="y2k-radio"><input type="radio" name="format" value="all" checked><span>All <small>166</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="cd"><span>CD <small>84</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="vinyl"><span>Vinyl <small>33</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="digital"><span>Digital <small>69</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="special"><span>Special <small>7</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="unripped"><span>Not ripped <small>1</small></span></label></fieldset>
     </div>
     <form class="y2k-search-row search" role="search" onsubmit="return false">
       <label for="q"><b>Search the shelf:</b></label>
-      <input class="y2k-input" id="q" type="search" placeholder="try an artist, a title, or a track" autocomplete="off">
+      <input class="y2k-input" id="q" type="search" placeholder="woooow try ur fave title, track, album..." autocomplete="off">
       <button type="button" class="y2k-btn" id="clear">Clear</button>
       <span class="y2k-search-hits" id="hits"></span>
       <a class="jump" href="months.html">this month &raquo;</a>
       <a class="jump" href="playlists.html">playlists &raquo;</a>
       <a class="jump" href="history.html">history &raquo;</a>
-      <a class="jump" href="fine.html">why it&rsquo;s fine &raquo;</a>
     </form>
     <div class="y2k-deck" id="deck" title="Click for another">
       <div class="deck-hifi" id="deck-hifi" aria-hidden="true" hidden>
@@ -160,7 +164,7 @@
         <span class="hifi-unit" data-unit="digital"><span class="hifi-name">MP3</span><span class="hifi-art hifi-label"></span><span class="hifi-lcd"></span><span class="hifi-led"></span></span>
       </div>
       <div class="y2k-platter" id="deck-platter" aria-hidden="true"><span class="y2k-rec" id="deck-rec"><span class="y2k-shine"></span></span><span class="y2k-discman-lid deck-lid" id="deck-lid" hidden><span class="deck-win" id="deck-win"><span class="deck-ring" id="deck-ring"><span class="deck-slot is-current" style="--a: 0deg"><span class="deck-fly"><span class="y2k-cd"></span></span></span><span class="deck-slot" style="--a: 120deg"><span class="deck-fly"><span class="y2k-cd"></span></span></span><span class="deck-slot" style="--a: 240deg"><span class="deck-fly"><span class="y2k-cd"></span></span></span></span></span></span><span class="y2k-arm" id="deck-arm"></span><span class="deck-pod" id="deck-pod" hidden><span class="deck-pod-screen"><span class="deck-pod-head">Now Playing</span><span class="deck-pod-body"><span class="deck-pod-art" id="deck-pod-art"></span><span class="deck-pod-text"><b id="deck-pod-title"></b><span id="deck-pod-artist"></span></span></span><span class="deck-pod-bar"><i></i></span></span><span class="deck-pod-wheel"><b>MENU</b><b>&#9664;&#9664;</b><b>&#9654;&#9654;</b><b>&#9654;&#10074;&#10074;</b></span></span></div>
-      <div class="y2k-nowtext"><b><span class="y2k-led"></span>NOW SPINNING</b><span class="y2k-now-title" id="deck-title"></span><span id="deck-artist"></span><span id="deck-meta"></span><span class="y2k-hint">picks another every three minutes, or click</span></div>
+      <div class="y2k-nowtext"><b><span class="y2k-led"></span>NOW SPINNING</b><span class="y2k-now-title" id="deck-title"></span><span id="deck-artist"></span><span id="deck-meta"></span><span class="y2k-hint">click to change music "playing"</span></div>
     </div>
   </div>
   <div class="y2k-marquee y2k-marquee-slow ticker" role="marquee" aria-label="New on the shelf">
@@ -178,21 +182,21 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="I Robot" data-artist="The Alan Parsons Project" data-year="1977" data-discs="1" data-cover="covers/the-alan-parsons-project-i-robot-cd.jpg" data-text="the alan parsons project i robot cooking vinyl">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="the-alan-parsons-project-i-robot-cd" data-copy="0" data-title="I Robot" data-artist="The Alan Parsons Project" data-year="1977" data-discs="1" data-cover="covers/the-alan-parsons-project-i-robot-cd.jpg" data-text="the alan parsons project i robot cooking vinyl">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/35435989" title="Data provided by Discogs"><img src="covers/the-alan-parsons-project-i-robot-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="I Robot">I Robot</span>
     <span class="y2k-card-artist" title="The Alan Parsons Project">The Alan Parsons Project</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">1977</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">1977</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="I Robot" data-artist="The Alan Parsons Project" data-year="1977" data-discs="1" data-cover="covers/the-alan-parsons-project-i-robot-vinyl.jpg" data-text="the alan parsons project i robot cooking vinyl">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="the-alan-parsons-project-i-robot-cd" data-copy="1" data-title="I Robot" data-artist="The Alan Parsons Project" data-year="1977" data-discs="1" data-cover="covers/the-alan-parsons-project-i-robot-vinyl.jpg" data-text="the alan parsons project i robot cooking vinyl">
   <div class="y2k-sleeve"><img src="covers/the-alan-parsons-project-i-robot-vinyl.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="I Robot">I Robot</span>
     <span class="y2k-card-artist" title="The Alan Parsons Project">The Alan Parsons Project</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-year">1977</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">1977</span></span>
     
   </div>
 </li>
@@ -205,57 +209,57 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="The Turn of a Friendly Card" data-artist="The Alan Parsons Project" data-year="1980" data-discs="1" data-cover="covers/the-alan-parsons-project-the-turn-of-a-friendly-card-cd.jpg" data-text="the alan parsons project the turn of a friendly card cooking vinyl 2026 remaster">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="the-alan-parsons-project-the-turn-of-a-friendly-card-cd" data-copy="0" data-title="The Turn of a Friendly Card" data-artist="The Alan Parsons Project" data-year="1980" data-discs="1" data-cover="covers/the-alan-parsons-project-the-turn-of-a-friendly-card-cd.jpg" data-text="the alan parsons project the turn of a friendly card cooking vinyl 2026 remaster">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/36911691" title="This release on Discogs"><img src="covers/the-alan-parsons-project-the-turn-of-a-friendly-card-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="The Turn of a Friendly Card">The Turn of a Friendly Card</span>
     <span class="y2k-card-artist" title="The Alan Parsons Project">The Alan Parsons Project</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">1980</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><button type="button" class="card-flip" title="Show the next copy">1/3</button></span><span class="y2k-card-year">1980</span></span>
     <span class="y2k-card-note">2026 remaster</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="The Turn of a Friendly Card" data-artist="The Alan Parsons Project" data-year="1980" data-discs="1" data-cover="covers/the-alan-parsons-project-the-turn-of-a-friendly-card-vinyl-arista.jpg" data-text="the alan parsons project the turn of a friendly card arista">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="the-alan-parsons-project-the-turn-of-a-friendly-card-cd" data-copy="2" data-title="The Turn of a Friendly Card" data-artist="The Alan Parsons Project" data-year="1980" data-discs="1" data-cover="covers/the-alan-parsons-project-the-turn-of-a-friendly-card-vinyl-arista.jpg" data-text="the alan parsons project the turn of a friendly card arista">
   <div class="y2k-sleeve"><img src="covers/the-alan-parsons-project-the-turn-of-a-friendly-card-vinyl-arista.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="The Turn of a Friendly Card">The Turn of a Friendly Card</span>
     <span class="y2k-card-artist" title="The Alan Parsons Project">The Alan Parsons Project</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-year">1980</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">3/3</button></span><span class="y2k-card-year">1980</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-special="1" data-title="The Turn of a Friendly Card" data-artist="The Alan Parsons Project" data-year="1980" data-discs="1" data-cover="covers/the-alan-parsons-project-the-turn-of-a-friendly-card-vinyl-cooking-vinyl.jpg" data-text="the alan parsons project the turn of a friendly card cooking vinyl blue vinyl, 2026 remaster">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="the-alan-parsons-project-the-turn-of-a-friendly-card-cd" data-copy="1" data-special="1" data-title="The Turn of a Friendly Card" data-artist="The Alan Parsons Project" data-year="1980" data-discs="1" data-cover="covers/the-alan-parsons-project-the-turn-of-a-friendly-card-vinyl-cooking-vinyl.jpg" data-text="the alan parsons project the turn of a friendly card cooking vinyl blue vinyl, 2026 remaster">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/37022802" title="This release on Discogs"><img src="covers/the-alan-parsons-project-the-turn-of-a-friendly-card-vinyl-cooking-vinyl.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-rec" aria-hidden="true" style="--vinyl: rgba(31, 62, 184, .88); --vinyl-hi: color-mix(in srgb, rgba(31, 62, 184, .88) 75%, white)"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="The Turn of a Friendly Card">The Turn of a Friendly Card</span>
     <span class="y2k-card-artist" title="The Alan Parsons Project">The Alan Parsons Project</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-kind">color</span><span class="y2k-card-year">1980</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">2/3</button></span><span class="y2k-card-kind">color</span><span class="y2k-card-year">1980</span></span>
     <span class="y2k-card-note">Blue vinyl, 2026 remaster</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Eye in the Sky" data-artist="The Alan Parsons Project" data-year="1982" data-discs="1" data-cover="covers/the-alan-parsons-project-eye-in-the-sky-cd.jpg" data-text="the alan parsons project eye in the sky cooking vinyl 2026 expanded remaster">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="the-alan-parsons-project-eye-in-the-sky-cd" data-copy="0" data-title="Eye in the Sky" data-artist="The Alan Parsons Project" data-year="1982" data-discs="1" data-cover="covers/the-alan-parsons-project-eye-in-the-sky-cd.jpg" data-text="the alan parsons project eye in the sky cooking vinyl 2026 expanded remaster">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/36945648" title="This release on Discogs"><img src="covers/the-alan-parsons-project-eye-in-the-sky-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Eye in the Sky">Eye in the Sky</span>
     <span class="y2k-card-artist" title="The Alan Parsons Project">The Alan Parsons Project</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">1982</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><button type="button" class="card-flip" title="Show the next copy">1/3</button></span><span class="y2k-card-year">1982</span></span>
     <span class="y2k-card-note">2026 expanded remaster</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="Eye In The Sky" data-artist="The Alan Parsons Project" data-year="1982" data-discs="1" data-cover="covers/the-alan-parsons-project-eye-in-the-sky-vinyl-arista.jpg" data-text="the alan parsons project eye in the sky arista">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="the-alan-parsons-project-eye-in-the-sky-cd" data-copy="2" data-title="Eye In The Sky" data-artist="The Alan Parsons Project" data-year="1982" data-discs="1" data-cover="covers/the-alan-parsons-project-eye-in-the-sky-vinyl-arista.jpg" data-text="the alan parsons project eye in the sky arista">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/13165237" title="Data provided by Discogs"><img src="covers/the-alan-parsons-project-eye-in-the-sky-vinyl-arista.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Eye In The Sky">Eye In The Sky</span>
     <span class="y2k-card-artist" title="The Alan Parsons Project">The Alan Parsons Project</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-year">1982</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">3/3</button></span><span class="y2k-card-year">1982</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-special="1" data-title="Eye In The Sky" data-artist="The Alan Parsons Project" data-year="1982" data-discs="1" data-cover="covers/the-alan-parsons-project-eye-in-the-sky-vinyl-cooking-vinyl.jpg" data-text="the alan parsons project eye in the sky cooking vinyl / sony music commercial music group coke bottle green vinyl, 2026 remaster">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="the-alan-parsons-project-eye-in-the-sky-cd" data-copy="1" data-special="1" data-title="Eye In The Sky" data-artist="The Alan Parsons Project" data-year="1982" data-discs="1" data-cover="covers/the-alan-parsons-project-eye-in-the-sky-vinyl-cooking-vinyl.jpg" data-text="the alan parsons project eye in the sky cooking vinyl / sony music commercial music group coke bottle green vinyl, 2026 remaster">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/36964191" title="Data provided by Discogs"><img src="covers/the-alan-parsons-project-eye-in-the-sky-vinyl-cooking-vinyl.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-rec" aria-hidden="true" style="--vinyl: rgba(150, 214, 202, .7); --vinyl-hi: color-mix(in srgb, rgba(150, 214, 202, .7) 75%, white)"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Eye In The Sky">Eye In The Sky</span>
     <span class="y2k-card-artist" title="The Alan Parsons Project">The Alan Parsons Project</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-kind">color</span><span class="y2k-card-year">1982</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">2/3</button></span><span class="y2k-card-kind">color</span><span class="y2k-card-year">1982</span></span>
     <span class="y2k-card-note">Coke Bottle Green vinyl, 2026 remaster</span>
   </div>
 </li>
@@ -275,15 +279,6 @@
     <span class="y2k-card-artist" title="The Alan Parsons Project">The Alan Parsons Project</span>
     <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">1997</span></span>
     <span class="y2k-card-note">Compilation, 2 CDs</span>
-  </div>
-</li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-unripped="1" data-title="A Decade of Hits 1969–1979" data-artist="The Allman Brothers Band" data-year="1991" data-discs="1" data-cover="covers/the-allman-brothers-band-a-decade-of-hits-1969-1979-cd.jpg" data-text="the allman brothers band a decade of hits 1969–1979 polydor compilation">
-  <div class="y2k-sleeve"><img src="covers/the-allman-brothers-band-a-decade-of-hits-1969-1979-cd.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-cd" aria-hidden="true"></span></div>
-  <div class="y2k-card-meta">
-    <span class="y2k-card-title" title="A Decade of Hits 1969–1979">A Decade of Hits 1969–1979</span>
-    <span class="y2k-card-artist" title="The Allman Brothers Band">The Allman Brothers Band</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">1991</span></span>
-    <span class="y2k-card-note">Compilation</span>
   </div>
 </li>
 <li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="Persona 3 Reload Megamix" data-artist="Atlus Sound Team" data-year="2025" data-discs="1" data-cover="covers/atlus-sound-team-persona-3-reload-megamix-vinyl.jpg" data-text="atlus sound team persona 3 reload megamix iam8bit soundtrack">
@@ -340,21 +335,21 @@
     <span class="y2k-card-note">Compilation</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="The Stranger" data-artist="Billy Joel" data-year="1977" data-discs="1" data-cover="covers/billy-joel-the-stranger-cd.jpg" data-text="billy joel the stranger columbia">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="billy-joel-the-stranger-cd" data-copy="0" data-title="The Stranger" data-artist="Billy Joel" data-year="1977" data-discs="1" data-cover="covers/billy-joel-the-stranger-cd.jpg" data-text="billy joel the stranger columbia">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/21621631" title="This release on Discogs"><img src="covers/billy-joel-the-stranger-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="The Stranger">The Stranger</span>
     <span class="y2k-card-artist" title="Billy Joel">Billy Joel</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">1977</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">1977</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="The Stranger" data-artist="Billy Joel" data-year="1977" data-discs="1" data-cover="covers/billy-joel-the-stranger-vinyl.jpg" data-text="billy joel the stranger columbia / legacy">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="billy-joel-the-stranger-cd" data-copy="1" data-title="The Stranger" data-artist="Billy Joel" data-year="1977" data-discs="1" data-cover="covers/billy-joel-the-stranger-vinyl.jpg" data-text="billy joel the stranger columbia / legacy">
   <div class="y2k-sleeve"><img src="covers/billy-joel-the-stranger-vinyl.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="The Stranger">The Stranger</span>
     <span class="y2k-card-artist" title="Billy Joel">Billy Joel</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-year">1977</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">1977</span></span>
     
   </div>
 </li>
@@ -385,21 +380,21 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Battle Lines" data-artist="Bob Moses" data-year="2018" data-discs="1" data-cover="covers/bob-moses-battle-lines-cd.jpg" data-text="bob moses battle lines domino">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="bob-moses-battle-lines-cd" data-copy="0" data-title="Battle Lines" data-artist="Bob Moses" data-year="2018" data-discs="1" data-cover="covers/bob-moses-battle-lines-cd.jpg" data-text="bob moses battle lines domino">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/12512825" title="This release on Discogs"><img src="covers/bob-moses-battle-lines-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Battle Lines">Battle Lines</span>
     <span class="y2k-card-artist" title="Bob Moses">Bob Moses</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2018</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2018</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="Battle Lines" data-artist="Bob Moses" data-year="2018" data-discs="1" data-cover="covers/bob-moses-battle-lines-vinyl.jpg" data-text="bob moses battle lines domino">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="bob-moses-battle-lines-cd" data-copy="1" data-title="Battle Lines" data-artist="Bob Moses" data-year="2018" data-discs="1" data-cover="covers/bob-moses-battle-lines-vinyl.jpg" data-text="bob moses battle lines domino">
   <div class="y2k-sleeve"><img src="covers/bob-moses-battle-lines-vinyl.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Battle Lines">Battle Lines</span>
     <span class="y2k-card-artist" title="Bob Moses">Bob Moses</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-year">2018</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2018</span></span>
     
   </div>
 </li>
@@ -808,7 +803,7 @@
     <span class="y2k-card-note">4 CDs</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-unripped="1" data-title="Greatest Hits" data-artist="Fleetwood Mac" data-year="1988" data-discs="1" data-cover="covers/fleetwood-mac-greatest-hits-cd.jpg" data-text="fleetwood mac greatest hits warner records compilation, deluxe edition, 2 cds">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Greatest Hits" data-artist="Fleetwood Mac" data-year="1988" data-discs="1" data-cover="covers/fleetwood-mac-greatest-hits-cd.jpg" data-text="fleetwood mac greatest hits warner records compilation, deluxe edition, 2 cds">
   <div class="y2k-sleeve"><img src="covers/fleetwood-mac-greatest-hits-cd.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Greatest Hits">Greatest Hits</span>
@@ -826,21 +821,21 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Autumn" data-artist="George Winston" data-year="1980" data-discs="1" data-cover="covers/george-winston-autumn-cd.jpg" data-text="george winston autumn valley entertainment">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="george-winston-autumn-digital" data-copy="1" data-title="Autumn" data-artist="George Winston" data-year="1980" data-discs="1" data-cover="covers/george-winston-autumn-cd.jpg" data-text="george winston autumn valley entertainment">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/12334857" title="Data provided by Discogs"><img src="covers/george-winston-autumn-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Autumn">Autumn</span>
     <span class="y2k-card-artist" title="George Winston">George Winston</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">1980</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">1980</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Autumn" data-artist="George Winston" data-year="1980" data-discs="1" data-cover="covers/george-winston-autumn-digital.jpg" data-text="george winston autumn dancing cat records 45th anniversary edition">
+<li class="y2k-card y2k-card-digital" data-format="digital" data-group="george-winston-autumn-digital" data-copy="0" data-title="Autumn" data-artist="George Winston" data-year="1980" data-discs="1" data-cover="covers/george-winston-autumn-digital.jpg" data-text="george winston autumn dancing cat records 45th anniversary edition">
   <div class="y2k-sleeve"><img src="covers/george-winston-autumn-digital.jpg" alt="" loading="lazy" width="300" height="300"><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i><i></i><i></i></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Autumn">Autumn</span>
     <span class="y2k-card-artist" title="George Winston">George Winston</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-year">1980</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">1980</span></span>
     <span class="y2k-card-note">45th anniversary edition</span>
   </div>
 </li>
@@ -880,21 +875,21 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Deep State" data-artist="Grum" data-year="2019" data-discs="1" data-cover="covers/grum-deep-state-cd.jpg" data-text="grum deep state anjunabeats">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="grum-deep-state-digital" data-copy="1" data-title="Deep State" data-artist="Grum" data-year="2019" data-discs="1" data-cover="covers/grum-deep-state-cd.jpg" data-text="grum deep state anjunabeats">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/14372734" title="Data provided by Discogs"><img src="covers/grum-deep-state-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Deep State">Deep State</span>
     <span class="y2k-card-artist" title="Grum">Grum</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2019</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2019</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Deep State" data-artist="Grum" data-year="2019" data-discs="1" data-cover="covers/grum-deep-state-digital.jpg" data-text="grum deep state anjunabeats">
+<li class="y2k-card y2k-card-digital" data-format="digital" data-group="grum-deep-state-digital" data-copy="0" data-title="Deep State" data-artist="Grum" data-year="2019" data-discs="1" data-cover="covers/grum-deep-state-digital.jpg" data-text="grum deep state anjunabeats">
   <div class="y2k-sleeve"><img src="covers/grum-deep-state-digital.jpg" alt="" loading="lazy" width="300" height="300"><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i><i></i><i></i></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Deep State">Deep State</span>
     <span class="y2k-card-artist" title="Grum">Grum</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-year">2019</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2019</span></span>
     
   </div>
 </li>
@@ -979,7 +974,7 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-unripped="1" data-title="Sleepy Time Dream Team" data-artist="Jenavieve and the Winding Boys" data-year="2022" data-discs="1" data-cover="covers/jenavieve-and-the-winding-boys-sleepy-time-dream-team-cd.jpg" data-text="jenavieve and the winding boys sleepy time dream team bigtone records">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Sleepy Time Dream Team" data-artist="Jenavieve and the Winding Boys" data-year="2022" data-discs="1" data-cover="covers/jenavieve-and-the-winding-boys-sleepy-time-dream-team-cd.jpg" data-text="jenavieve and the winding boys sleepy time dream team bigtone records">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/28712833" title="Data provided by Discogs"><img src="covers/jenavieve-and-the-winding-boys-sleepy-time-dream-team-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Sleepy Time Dream Team">Sleepy Time Dream Team</span>
@@ -1015,21 +1010,21 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-unripped="1" data-title="A Symphonic Celebration: Music from the Studio Ghibli Films of Hayao Miyazaki" data-artist="Joe Hisaishi" data-year="2023" data-discs="1" data-cover="covers/joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-cd.jpg" data-text="joe hisaishi a symphonic celebration: music from the studio ghibli films of hayao miyazaki deutsche grammophon royal philharmonic orchestra">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-digital" data-copy="1" data-unripped="1" data-title="A Symphonic Celebration: Music from the Studio Ghibli Films of Hayao Miyazaki" data-artist="Joe Hisaishi" data-year="2023" data-discs="1" data-cover="covers/joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-cd.jpg" data-text="joe hisaishi a symphonic celebration: music from the studio ghibli films of hayao miyazaki deutsche grammophon royal philharmonic orchestra">
   <div class="y2k-sleeve"><img src="covers/joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-cd.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="A Symphonic Celebration: Music from the Studio Ghibli Films of Hayao Miyazaki">A Symphonic Celebration: Music from the Studio Ghibli Films of Hayao Miyazaki</span>
     <span class="y2k-card-artist" title="Joe Hisaishi">Joe Hisaishi</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2023</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2023</span></span>
     <span class="y2k-card-note">Royal Philharmonic Orchestra</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-digital" data-format="digital" data-title="A Symphonic Celebration: Music from the Studio Ghibli Films of Hayao Miyazaki" data-artist="Joe Hisaishi" data-year="2023" data-discs="1" data-cover="covers/joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-digital.jpg" data-text="joe hisaishi a symphonic celebration: music from the studio ghibli films of hayao miyazaki deutsche grammophon royal philharmonic orchestra">
+<li class="y2k-card y2k-card-digital" data-format="digital" data-group="joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-digital" data-copy="0" data-title="A Symphonic Celebration: Music from the Studio Ghibli Films of Hayao Miyazaki" data-artist="Joe Hisaishi" data-year="2023" data-discs="1" data-cover="covers/joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-digital.jpg" data-text="joe hisaishi a symphonic celebration: music from the studio ghibli films of hayao miyazaki deutsche grammophon royal philharmonic orchestra">
   <div class="y2k-sleeve"><img src="covers/joe-hisaishi-a-symphonic-celebration-music-from-the-studio-ghibli-films-of-hayao-miyazaki-digital.jpg" alt="" loading="lazy" width="300" height="300"><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i><i></i><i></i></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="A Symphonic Celebration: Music from the Studio Ghibli Films of Hayao Miyazaki">A Symphonic Celebration: Music from the Studio Ghibli Films of Hayao Miyazaki</span>
     <span class="y2k-card-artist" title="Joe Hisaishi">Joe Hisaishi</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-year">2023</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2023</span></span>
     <span class="y2k-card-note">Royal Philharmonic Orchestra</span>
   </div>
 </li>
@@ -1042,21 +1037,21 @@
     <span class="y2k-card-note">Soundtrack</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Un Día Normal" data-artist="Juanes" data-year="2002" data-discs="1" data-cover="covers/juanes-un-dia-normal-cd.jpg" data-text="juanes un día normal surco records j.v.">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="juanes-un-dia-normal-cd" data-copy="0" data-title="Un Día Normal" data-artist="Juanes" data-year="2002" data-discs="1" data-cover="covers/juanes-un-dia-normal-cd.jpg" data-text="juanes un día normal surco records j.v.">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/3458729" title="Data provided by Discogs"><img src="covers/juanes-un-dia-normal-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Un Día Normal">Un Día Normal</span>
     <span class="y2k-card-artist" title="Juanes">Juanes</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2002</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2002</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="Un Día Normal" data-artist="Juanes" data-year="2002" data-discs="1" data-cover="covers/juanes-un-dia-normal-vinyl.jpg" data-text="juanes un día normal universal music latino 20th anniversary edition, 3 lps">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="juanes-un-dia-normal-cd" data-copy="1" data-title="Un Día Normal" data-artist="Juanes" data-year="2002" data-discs="1" data-cover="covers/juanes-un-dia-normal-vinyl.jpg" data-text="juanes un día normal universal music latino 20th anniversary edition, 3 lps">
   <div class="y2k-sleeve"><img src="covers/juanes-un-dia-normal-vinyl.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Un Día Normal">Un Día Normal</span>
     <span class="y2k-card-artist" title="Juanes">Juanes</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-year">2002</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2002</span></span>
     <span class="y2k-card-note">20th anniversary edition, 3 LPs</span>
   </div>
 </li>
@@ -1150,21 +1145,21 @@
     <span class="y2k-card-note">Deluxe</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Man On The Moon II: The Legend Of Mr. Rager" data-artist="Kid Cudi" data-year="2010" data-discs="1" data-cover="covers/kid-cudi-man-on-the-moon-ii-cd.jpg" data-text="kid cudi man on the moon ii: the legend of mr. rager universal motown">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="kid-cudi-man-on-the-moon-ii-digital" data-copy="1" data-title="Man On The Moon II: The Legend Of Mr. Rager" data-artist="Kid Cudi" data-year="2010" data-discs="1" data-cover="covers/kid-cudi-man-on-the-moon-ii-cd.jpg" data-text="kid cudi man on the moon ii: the legend of mr. rager universal motown">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/2617698" title="Data provided by Discogs"><img src="covers/kid-cudi-man-on-the-moon-ii-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Man On The Moon II: The Legend Of Mr. Rager">Man On The Moon II: The Legend Of Mr. Rager</span>
     <span class="y2k-card-artist" title="Kid Cudi">Kid Cudi</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2010</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2010</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Man On The Moon II: The Legend Of Mr. Rager" data-artist="Kid Cudi" data-year="2010" data-discs="1" data-cover="covers/kid-cudi-man-on-the-moon-ii-digital.jpg" data-text="kid cudi man on the moon ii: the legend of mr. rager universal motown deluxe">
+<li class="y2k-card y2k-card-digital" data-format="digital" data-group="kid-cudi-man-on-the-moon-ii-digital" data-copy="0" data-title="Man On The Moon II: The Legend Of Mr. Rager" data-artist="Kid Cudi" data-year="2010" data-discs="1" data-cover="covers/kid-cudi-man-on-the-moon-ii-digital.jpg" data-text="kid cudi man on the moon ii: the legend of mr. rager universal motown deluxe">
   <div class="y2k-sleeve"><img src="covers/kid-cudi-man-on-the-moon-ii-digital.jpg" alt="" loading="lazy" width="300" height="300"><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i><i></i><i></i></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Man On The Moon II: The Legend Of Mr. Rager">Man On The Moon II: The Legend Of Mr. Rager</span>
     <span class="y2k-card-artist" title="Kid Cudi">Kid Cudi</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-year">2010</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2010</span></span>
     <span class="y2k-card-note">Deluxe</span>
   </div>
 </li>
@@ -1330,21 +1325,21 @@
     <span class="y2k-card-note">Compilation</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-special="1" data-title="Summer&#39;s Gone" data-artist="ODESZA" data-year="2012" data-discs="1" data-cover="covers/odesza-summer-s-gone-vinyl.jpg" data-text="odesza summer&#39;s gone foreign family collective 10th anniversary edition, orange-in-clear lp + baby blue 7-inch">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="odesza-summers-gone-digital" data-copy="1" data-special="1" data-title="Summer&#39;s Gone" data-artist="ODESZA" data-year="2012" data-discs="1" data-cover="covers/odesza-summer-s-gone-vinyl.jpg" data-text="odesza summer&#39;s gone foreign family collective 10th anniversary edition, orange-in-clear lp + baby blue 7-inch">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/25276798" title="This release on Discogs"><img src="covers/odesza-summer-s-gone-vinyl.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-rec" aria-hidden="true" style="--vinyl: rgba(205, 225, 235, .55); --vinyl-hi: color-mix(in srgb, rgba(205, 225, 235, .55) 75%, white); background: repeating-radial-gradient(circle at center, rgba(255, 255, 255, .06) 0 1px, transparent 1px 3px), radial-gradient(circle closest-side at center, #e8742a 0 52%, color-mix(in srgb, #e8742a 55%, transparent) 66%, transparent 80%), radial-gradient(circle at center, var(--vinyl-hi) 0 30%, var(--vinyl) 31% 100%)"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Summer&#39;s Gone">Summer&#39;s Gone</span>
     <span class="y2k-card-artist" title="ODESZA">ODESZA</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-kind">color</span><span class="y2k-card-year">2012</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-kind">color</span><span class="y2k-card-year">2012</span></span>
     <span class="y2k-card-note">10th anniversary edition, orange-in-clear LP + baby blue 7-inch</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Summer&#39;s Gone" data-artist="ODESZA" data-year="2012" data-discs="1" data-cover="covers/odesza-summers-gone-digital.jpg" data-text="odesza summer&#39;s gone">
+<li class="y2k-card y2k-card-digital" data-format="digital" data-group="odesza-summers-gone-digital" data-copy="0" data-title="Summer&#39;s Gone" data-artist="ODESZA" data-year="2012" data-discs="1" data-cover="covers/odesza-summers-gone-digital.jpg" data-text="odesza summer&#39;s gone">
   <div class="y2k-sleeve"><img src="covers/odesza-summers-gone-digital.jpg" alt="" loading="lazy" width="300" height="300"><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i><i></i><i></i></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Summer&#39;s Gone">Summer&#39;s Gone</span>
     <span class="y2k-card-artist" title="ODESZA">ODESZA</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-year">2012</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="card-also"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2012</span></span>
     
   </div>
 </li>
@@ -1456,21 +1451,21 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Disco Elysium" data-artist="Sea Power" data-year="2020" data-discs="2" data-cover="covers/sea-power-disco-elysium-cd.jpg" data-text="sea power disco elysium golden chariot records extended, 2 cds">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="sea-power-disco-elysium-cd" data-copy="0" data-title="Disco Elysium" data-artist="Sea Power" data-year="2020" data-discs="2" data-cover="covers/sea-power-disco-elysium-cd.jpg" data-text="sea power disco elysium golden chariot records extended, 2 cds">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/36425494" title="Data provided by Discogs"><img src="covers/sea-power-disco-elysium-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd disc-back" aria-hidden="true"></span><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Disco Elysium">Disco Elysium</span>
     <span class="y2k-card-artist" title="Sea Power">Sea Power</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2020</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2020</span></span>
     <span class="y2k-card-note">Extended, 2 CDs</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Disco Elysium" data-artist="Sea Power" data-year="2020" data-discs="1" data-cover="covers/sea-power-disco-elysium-digital.jpg" data-text="sea power disco elysium golden chariot records soundtrack">
+<li class="y2k-card y2k-card-digital" data-format="digital" data-group="sea-power-disco-elysium-cd" data-copy="1" data-title="Disco Elysium" data-artist="Sea Power" data-year="2020" data-discs="1" data-cover="covers/sea-power-disco-elysium-digital.jpg" data-text="sea power disco elysium golden chariot records soundtrack">
   <div class="y2k-sleeve"><img src="covers/sea-power-disco-elysium-digital.jpg" alt="" loading="lazy" width="300" height="300"><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i><i></i><i></i></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Disco Elysium">Disco Elysium</span>
     <span class="y2k-card-artist" title="Sea Power">Sea Power</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-year">2020</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2020</span></span>
     <span class="y2k-card-note">Soundtrack</span>
   </div>
 </li>
@@ -1600,21 +1595,21 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Time&#39;s End: Majora&#39;s Mask Remixed" data-artist="Theophany" data-year="2012" data-discs="1" data-cover="covers/theophany-time-s-end-majora-s-mask-remixed-cd.jpg" data-text="theophany time&#39;s end: majora&#39;s mask remixed materia collective">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="theophany-time-s-end-majora-s-mask-remixed-cd" data-copy="0" data-title="Time&#39;s End: Majora&#39;s Mask Remixed" data-artist="Theophany" data-year="2012" data-discs="1" data-cover="covers/theophany-time-s-end-majora-s-mask-remixed-cd.jpg" data-text="theophany time&#39;s end: majora&#39;s mask remixed materia collective">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/16866723" title="Data provided by Discogs"><img src="covers/theophany-time-s-end-majora-s-mask-remixed-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Time&#39;s End: Majora&#39;s Mask Remixed">Time&#39;s End: Majora&#39;s Mask Remixed</span>
     <span class="y2k-card-artist" title="Theophany">Theophany</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2012</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2012</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="Time&#39;s End: Majora&#39;s Mask Remixed" data-artist="Theophany" data-year="2012" data-discs="1" data-cover="covers/theophany-time-s-end-majora-s-mask-remixed-vinyl.jpg" data-text="theophany time&#39;s end: majora&#39;s mask remixed materia collective">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="theophany-time-s-end-majora-s-mask-remixed-cd" data-copy="1" data-title="Time&#39;s End: Majora&#39;s Mask Remixed" data-artist="Theophany" data-year="2012" data-discs="1" data-cover="covers/theophany-time-s-end-majora-s-mask-remixed-vinyl.jpg" data-text="theophany time&#39;s end: majora&#39;s mask remixed materia collective">
   <div class="y2k-sleeve"><img src="covers/theophany-time-s-end-majora-s-mask-remixed-vinyl.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Time&#39;s End: Majora&#39;s Mask Remixed">Time&#39;s End: Majora&#39;s Mask Remixed</span>
     <span class="y2k-card-artist" title="Theophany">Theophany</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-year">2012</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2012</span></span>
     
   </div>
 </li>
@@ -1681,57 +1676,57 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Far Away Trains Passing By" data-artist="Ulrich Schnauss" data-year="2001" data-discs="2" data-cover="covers/ulrich-schnauss-far-away-trains-passing-by-cd.jpg" data-text="ulrich schnauss far away trains passing by domino 2 cds">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="ulrich-schnauss-far-away-trains-passing-by-cd" data-copy="0" data-title="Far Away Trains Passing By" data-artist="Ulrich Schnauss" data-year="2001" data-discs="2" data-cover="covers/ulrich-schnauss-far-away-trains-passing-by-cd.jpg" data-text="ulrich schnauss far away trains passing by domino 2 cds">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/557096" title="Data provided by Discogs"><img src="covers/ulrich-schnauss-far-away-trains-passing-by-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd disc-back" aria-hidden="true"></span><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Far Away Trains Passing By">Far Away Trains Passing By</span>
     <span class="y2k-card-artist" title="Ulrich Schnauss">Ulrich Schnauss</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2001</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2001</span></span>
     <span class="y2k-card-note">2 CDs</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="Far Away Trains Passing By" data-artist="Ulrich Schnauss" data-year="2001" data-discs="1" data-cover="covers/ulrich-schnauss-far-away-trains-passing-by-vinyl.jpg" data-text="ulrich schnauss far away trains passing by scripted realities 2020 reissue, 3 lps">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="ulrich-schnauss-far-away-trains-passing-by-cd" data-copy="1" data-title="Far Away Trains Passing By" data-artist="Ulrich Schnauss" data-year="2001" data-discs="1" data-cover="covers/ulrich-schnauss-far-away-trains-passing-by-vinyl.jpg" data-text="ulrich schnauss far away trains passing by scripted realities 2020 reissue, 3 lps">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/15427950" title="This release on Discogs"><img src="covers/ulrich-schnauss-far-away-trains-passing-by-vinyl.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Far Away Trains Passing By">Far Away Trains Passing By</span>
     <span class="y2k-card-artist" title="Ulrich Schnauss">Ulrich Schnauss</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-year">2001</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2001</span></span>
     <span class="y2k-card-note">2020 reissue, 3 LPs</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="A Strangely Isolated Place" data-artist="Ulrich Schnauss" data-year="2003" data-discs="1" data-cover="covers/ulrich-schnauss-a-strangely-isolated-place-cd.jpg" data-text="ulrich schnauss a strangely isolated place domino / city centre offices">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="ulrich-schnauss-a-strangely-isolated-place-cd" data-copy="0" data-title="A Strangely Isolated Place" data-artist="Ulrich Schnauss" data-year="2003" data-discs="1" data-cover="covers/ulrich-schnauss-a-strangely-isolated-place-cd.jpg" data-text="ulrich schnauss a strangely isolated place domino / city centre offices">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/11395678" title="Data provided by Discogs"><img src="covers/ulrich-schnauss-a-strangely-isolated-place-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="A Strangely Isolated Place">A Strangely Isolated Place</span>
     <span class="y2k-card-artist" title="Ulrich Schnauss">Ulrich Schnauss</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2003</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2003</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="A Strangely Isolated Place" data-artist="Ulrich Schnauss" data-year="2003" data-discs="1" data-cover="covers/ulrich-schnauss-a-strangely-isolated-place-vinyl.jpg" data-text="ulrich schnauss a strangely isolated place scripted realities 2020 reissue, 2 lps">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="ulrich-schnauss-a-strangely-isolated-place-cd" data-copy="1" data-title="A Strangely Isolated Place" data-artist="Ulrich Schnauss" data-year="2003" data-discs="1" data-cover="covers/ulrich-schnauss-a-strangely-isolated-place-vinyl.jpg" data-text="ulrich schnauss a strangely isolated place scripted realities 2020 reissue, 2 lps">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/15494329" title="This release on Discogs"><img src="covers/ulrich-schnauss-a-strangely-isolated-place-vinyl.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="A Strangely Isolated Place">A Strangely Isolated Place</span>
     <span class="y2k-card-artist" title="Ulrich Schnauss">Ulrich Schnauss</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-year">2003</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2003</span></span>
     <span class="y2k-card-note">2020 reissue, 2 LPs</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Goodbye" data-artist="Ulrich Schnauss" data-year="2007" data-discs="1" data-cover="covers/ulrich-schnauss-goodbye-cd.jpg" data-text="ulrich schnauss goodbye scripted realities">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="ulrich-schnauss-goodbye-cd" data-copy="0" data-title="Goodbye" data-artist="Ulrich Schnauss" data-year="2007" data-discs="1" data-cover="covers/ulrich-schnauss-goodbye-cd.jpg" data-text="ulrich schnauss goodbye scripted realities">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/15344679" title="Data provided by Discogs"><img src="covers/ulrich-schnauss-goodbye-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Goodbye">Goodbye</span>
     <span class="y2k-card-artist" title="Ulrich Schnauss">Ulrich Schnauss</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2007</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2007</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="Goodbye" data-artist="Ulrich Schnauss" data-year="2007" data-discs="1" data-cover="covers/ulrich-schnauss-goodbye-vinyl.jpg" data-text="ulrich schnauss goodbye scripted realities 2020 reissue">
+<li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-group="ulrich-schnauss-goodbye-cd" data-copy="1" data-title="Goodbye" data-artist="Ulrich Schnauss" data-year="2007" data-discs="1" data-cover="covers/ulrich-schnauss-goodbye-vinyl.jpg" data-text="ulrich schnauss goodbye scripted realities 2020 reissue">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/15460558" title="This release on Discogs"><img src="covers/ulrich-schnauss-goodbye-vinyl.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Goodbye">Goodbye</span>
     <span class="y2k-card-artist" title="Ulrich Schnauss">Ulrich Schnauss</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-year">2007</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2007</span></span>
     <span class="y2k-card-note">2020 reissue</span>
   </div>
 </li>
@@ -1780,21 +1775,21 @@
     
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-title="Tuesday Maybe" data-artist="Way Out West" data-year="2017" data-discs="1" data-cover="covers/way-out-west-tuesday-maybe-cd.jpg" data-text="way out west tuesday maybe anjunadeep">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="way-out-west-tuesday-maybe-digital" data-copy="1" data-title="Tuesday Maybe" data-artist="Way Out West" data-year="2017" data-discs="1" data-cover="covers/way-out-west-tuesday-maybe-cd.jpg" data-text="way out west tuesday maybe anjunadeep">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/10446428" title="This release on Discogs"><img src="covers/way-out-west-tuesday-maybe-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Tuesday Maybe">Tuesday Maybe</span>
     <span class="y2k-card-artist" title="Way Out West">Way Out West</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2017</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2017</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Tuesday Maybe" data-artist="Way Out West" data-year="2017" data-discs="1" data-cover="covers/way-out-west-tuesday-maybe-digital.jpg" data-text="way out west tuesday maybe anjunadeep">
+<li class="y2k-card y2k-card-digital" data-format="digital" data-group="way-out-west-tuesday-maybe-digital" data-copy="0" data-title="Tuesday Maybe" data-artist="Way Out West" data-year="2017" data-discs="1" data-cover="covers/way-out-west-tuesday-maybe-digital.jpg" data-text="way out west tuesday maybe anjunadeep">
   <div class="y2k-sleeve"><img src="covers/way-out-west-tuesday-maybe-digital.jpg" alt="" loading="lazy" width="300" height="300"><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i><i></i><i></i></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Tuesday Maybe">Tuesday Maybe</span>
     <span class="y2k-card-artist" title="Way Out West">Way Out West</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-year">2017</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2017</span></span>
     
   </div>
 </li>
@@ -1816,21 +1811,21 @@
     <span class="y2k-card-note">EP</span>
   </div>
 </li>
-<li class="y2k-card y2k-card-cd" data-format="cd" data-unripped="1" data-title="Hyperfall" data-artist="Yotto" data-year="2018" data-discs="1" data-cover="covers/yotto-hyperfall-cd.jpg" data-text="yotto hyperfall anjunadeep">
+<li class="y2k-card y2k-card-cd" data-format="cd" data-group="yotto-hyperfall-digital" data-copy="1" data-title="Hyperfall" data-artist="Yotto" data-year="2018" data-discs="1" data-cover="covers/yotto-hyperfall-cd.jpg" data-text="yotto hyperfall anjunadeep">
   <div class="y2k-sleeve"><img src="covers/yotto-hyperfall-cd.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Hyperfall">Hyperfall</span>
     <span class="y2k-card-artist" title="Yotto">Yotto</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2018</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="card-also"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><button type="button" class="card-flip" title="Show the next copy">2/2</button></span><span class="y2k-card-year">2018</span></span>
     
   </div>
 </li>
-<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Hyperfall" data-artist="Yotto" data-year="2018" data-discs="1" data-cover="covers/yotto-hyperfall-digital.jpg" data-text="yotto hyperfall anjunadeep">
+<li class="y2k-card y2k-card-digital" data-format="digital" data-group="yotto-hyperfall-digital" data-copy="0" data-title="Hyperfall" data-artist="Yotto" data-year="2018" data-discs="1" data-cover="covers/yotto-hyperfall-digital.jpg" data-text="yotto hyperfall anjunadeep">
   <div class="y2k-sleeve"><img src="covers/yotto-hyperfall-digital.jpg" alt="" loading="lazy" width="300" height="300"><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i><i></i><i></i></span></div>
   <div class="y2k-card-meta">
     <span class="y2k-card-title" title="Hyperfall">Hyperfall</span>
     <span class="y2k-card-artist" title="Yotto">Yotto</span>
-    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-year">2018</span></span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="card-also"><span class="y2k-badge y2k-badge-cd">CD</span><button type="button" class="card-flip" title="Show the next copy">1/2</button></span><span class="y2k-card-year">2018</span></span>
     
   </div>
 </li>
@@ -1856,8 +1851,8 @@
   </ul>
   <p class="empty y2k-bevel" id="empty">Nothing on the shelf matches that search. Keep spinning.</p>
   <footer class="y2k-footer foot">
-    <span>187 on the shelf &middot; 85 CD &middot; 33 Vinyl &middot; 69 digital records, 27 of them partial</span>
-    <span>updated 12.16.2026 &middot; <a href="albums.json">albums.json</a> &middot; <a href="plays.json">plays.json</a> &middot; <a href="playlists.json">playlists.json</a> &middot; <a href="months.json">months.json</a> &middot;<a href="https://siena.codes">siena.codes</a></span>
+    <span>186 on the shelf &middot; 84 CD &middot; 33 Vinyl &middot; 69 digital records, 27 of them partial</span>
+    <span>updated 12.18.2026 &middot; <a href="albums.json">albums.json</a> &middot; <a href="plays.json">plays.json</a> &middot; <a href="playlists.json">playlists.json</a> &middot; <a href="months.json">months.json</a> &middot;<a href="https://siena.codes">siena.codes</a></span>
     <span class="y2k-footer-notice">CD and vinyl covers: <a href="https://www.discogs.com">data provided by Discogs</a>, each linked to its release, except some from the <a href="https://coverartarchive.org">Cover Art Archive</a>. This site uses Discogs&rsquo; API but is not affiliated with, sponsored or endorsed by Discogs. &lsquo;Discogs&rsquo; is a trademark of Zink Media, LLC.</span>
   </footer>
 </div>
@@ -1868,14 +1863,22 @@
   const q = document.getElementById("q");
   const hits = document.getElementById("hits");
   const empty = document.getElementById("empty");
+  const grid = document.querySelector(".grid");
+  const front = new Map();
+  const isFront = c => (front.get(c.dataset.group) ?? "0") === c.dataset.copy;
   let format = formats.querySelector("input:checked").value;
   const subsets = { special: c => c.dataset.special === "1", unripped: c => c.dataset.unripped === "1" };
   const inFormat = c => format === "all" || (subsets[format] ? subsets[format](c) : c.dataset.format === format);
   const apply = () => {
     const words = q.value.toLowerCase().split(/ +/).filter(Boolean);
+    const matches = c => words.every(w => c.dataset.text.includes(w));
+    const all = format === "all";
+    const found = new Set();
+    if (all) cards.forEach(c => { if (c.dataset.group && matches(c)) found.add(c.dataset.group); });
+    grid.classList.toggle("is-all", all);
     let shown = 0;
     cards.forEach(c => {
-      const ok = inFormat(c) && words.every(w => c.dataset.text.includes(w));
+      const ok = all && c.dataset.group ? isFront(c) && found.has(c.dataset.group) : inFormat(c) && matches(c);
       c.hidden = !ok;
       if (ok) shown++;
     });
@@ -1889,7 +1892,17 @@
     if (!inFormat(current)) spinUp();
     else showWhenLoaded(current);
   });
-  if (format !== "all") apply();
+  apply();
+  grid.addEventListener("click", e => {
+    const card = e.target.closest(".y2k-card[data-group]");
+    if (format !== "all" || !card || e.target.closest("a")) return;
+    const group = [...cards].filter(c => c.dataset.group === card.dataset.group);
+    const copy = String((Number(card.dataset.copy) + 1) % group.length);
+    const next = group.find(c => c.dataset.copy === copy);
+    front.set(card.dataset.group, copy);
+    apply();
+    if (e.target.closest(".card-flip")) next.querySelector(".card-flip").focus();
+  });
   q.addEventListener("input", apply);
   document.getElementById("clear").addEventListener("click", () => { q.value = ""; apply(); q.focus(); });
 
@@ -1957,6 +1970,10 @@
     do { pick = pool[Math.floor(Math.random() * pool.length)]; } while (pick === not && pool.length > 1);
     return pick;
   };
+  const pickDeck = () => {
+    deckPlatter.hidden = format === "all";
+    deckHifi.hidden = format !== "all";
+  };
   let current = null, queued = null, turn = 0;
   const showWhenLoaded = pick => {
     const mine = ++turn;
@@ -1975,8 +1992,7 @@
     const isDigital = pick.dataset.format === "digital";
     const label = `url("${pick.dataset.cover}")`;
     const wasCd = !deckPlatter.hidden && !deckLid.hidden;
-    deckPlatter.hidden = format === "all";
-    deckHifi.hidden = format !== "all";
+    pickDeck();
     const copies = copiesOf(pick);
     deckHifi.querySelectorAll("[data-unit]").forEach(unit => {
       const on = unit.dataset.unit === pick.dataset.format;
@@ -2012,6 +2028,7 @@
       }, 30000);
     }
   };
+  pickDeck();
   spinUp();
   setInterval(spinUp, 180000);
   deck.addEventListener("click", spinUp);

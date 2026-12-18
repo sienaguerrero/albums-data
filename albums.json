@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T02:25:00Z",
+  "generated": "2026-12-18T22:00:23Z",
   "counts": {
-    "total": 187,
-    "cd": 85,
+    "total": 186,
+    "cd": 84,
     "vinyl": 33,
     "digital": 69,
     "partial": 27
@@ -137,17 +137,6 @@
       "label": "Arista",
       "notes": "Disc 1 only",
       "cover": "covers/the-alan-parsons-project-the-definitive-collection-cd.jpg"
-    },
-    {
-      "id": "the-allman-brothers-band-a-decade-of-hits-1969-1979-cd",
-      "artist": "The Allman Brothers Band",
-      "title": "A Decade of Hits 1969–1979",
-      "year": 1991,
-      "format": "cd",
-      "variant": "Compilation",
-      "label": "Polydor",
-      "notes": "Not ripped",
-      "cover": "covers/the-allman-brothers-band-a-decade-of-hits-1969-1979-cd.jpg"
     },
     {
       "id": "atlus-sound-team-persona-3-reload-megamix-vinyl",
@@ -745,7 +734,6 @@
       "format": "cd",
       "variant": "Compilation, deluxe edition, 2 CDs",
       "label": "Warner Records",
-      "notes": "Not ripped",
       "cover": "covers/fleetwood-mac-greatest-hits-cd.jpg"
     },
     {
@@ -944,7 +932,6 @@
       "format": "cd",
       "label": "Bigtone Records",
       "discogs": "https://www.discogs.com/release/28712833",
-      "notes": "Not ripped",
       "cover": "covers/jenavieve-and-the-winding-boys-sleepy-time-dream-team-cd.jpg"
     },
     {
@@ -1933,7 +1920,6 @@
       "year": 2018,
       "format": "cd",
       "label": "Anjunadeep",
-      "notes": "Not ripped",
       "cover": "covers/yotto-hyperfall-cd.jpg"
     },
     {
