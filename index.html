@@ -19,8 +19,8 @@
   .head { padding-bottom: 0; }
   .head .formats { margin: 14px 0 12px; }
   .formats small { font-size: inherit; font-weight: normal; color: var(--mute); }
-  .card-also { display: none; }
-  .grid.is-all .card-also { display: contents; }
+  .card-also { display: contents; }
+  .grid:not(.is-all) .card-flip { display: none; }
   .grid.is-all .y2k-card[data-group] { cursor: pointer; }
   .card-flip { padding: 0 5px; border: 1px solid var(--silver); border-radius: 3px; background: var(--white); font: inherit; color: var(--deep); cursor: pointer; }
   .card-flip:hover { border-color: var(--deep); }
@@ -122,13 +122,25 @@
   @media (prefers-reduced-motion: reduce) { .card-eq i { animation: none; } .card-notes { display: none; } }
   [data-motion="reduce"] .card-eq i { animation: none; }
   [data-motion="reduce"] .card-notes { display: none; }
-  .search .jump { margin-left: auto; font: bold 12px Tahoma, Verdana, sans-serif; color: var(--deep); }
-  .search .jump + .jump { margin-left: 6px; }
+  .search .jumps { margin-left: auto; display: flex; flex-wrap: wrap; gap: 0 14px; }
+  .search .jump { font: bold 12px Tahoma, Verdana, sans-serif; color: var(--deep); }
   .empty { display: none; margin: 30px auto; padding: 14px 18px; text-align: center; color: var(--deep); font-style: italic; }
   .empty.on { display: block; }
   .foot { margin: 16px 0 24px; }
   @media (max-width: 430px) {
-    #deck { flex-wrap: wrap; }
+    .page { margin: 8px auto; padding: 0 8px; }
+    .y2k-logo-row { align-items: center; gap: 10px 12px; }
+    .y2k-logo-row .y2k-tagline { order: 1; flex-basis: 100%; }
+    .shelf-count { padding: 3px 10px; font-size: 18px; }
+    .head .formats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .formats .y2k-radio, .formats .y2k-radio span { display: block; }
+    .formats .y2k-radio span { padding-inline: 4px; text-align: center; white-space: nowrap; }
+    .search label { flex-basis: 100%; }
+    .search .y2k-input { min-width: 0; }
+    .search .jumps { flex-basis: 100%; justify-content: space-between; }
+    .search .jump { padding: 6px 0; }
+    .deck-hifi, #deck .y2k-platter { zoom: .8; margin-right: 8px; }
+    #deck .y2k-nowtext { overflow-wrap: anywhere; }
     .grid { gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   .follower { position: fixed; left: 0; top: 0; z-index: 50; pointer-events: none; --s: 22px; margin: 10px 0 0 12px; opacity: .95; }
@@ -143,18 +155,20 @@
       <div class="y2k-logo-row">
         <h1 class="y2k-wordmark">albums</h1><span class="y2k-rec logo-rec" aria-hidden="true"><span class="y2k-shine"></span></span>
         <p class="y2k-tagline">every CD, record, and download I own, all on one shelf!</p>
-        <div class="y2k-lcd shelf-count">186<small>ON THE SHELF</small></div>
+        <div class="y2k-lcd shelf-count">202<small>ON THE SHELF</small></div>
       </div>
-      <fieldset class="y2k-radios formats" aria-label="Filter by format"><label class="y2k-radio"><input type="radio" name="format" value="all" checked><span>All <small>166</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="cd"><span>CD <small>84</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="vinyl"><span>Vinyl <small>33</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="digital"><span>Digital <small>69</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="special"><span>Special <small>7</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="unripped"><span>Not ripped <small>1</small></span></label></fieldset>
+      <fieldset class="y2k-radios formats" aria-label="Filter by format"><label class="y2k-radio"><input type="radio" name="format" value="all" checked><span>All <small>182</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="cd"><span>CD <small>84</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="vinyl"><span>Vinyl <small>33</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="digital"><span>Digital <small>85</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="special"><span>Special <small>7</small></span></label><label class="y2k-radio"><input type="radio" name="format" value="unripped"><span>Not ripped <small>1</small></span></label></fieldset>
     </div>
     <form class="y2k-search-row search" role="search" onsubmit="return false">
       <label for="q"><b>Search the shelf:</b></label>
       <input class="y2k-input" id="q" type="search" placeholder="woooow try ur fave title, track, album..." autocomplete="off">
       <button type="button" class="y2k-btn" id="clear">Clear</button>
       <span class="y2k-search-hits" id="hits"></span>
-      <a class="jump" href="months.html">this month &raquo;</a>
-      <a class="jump" href="playlists.html">playlists &raquo;</a>
-      <a class="jump" href="history.html">history &raquo;</a>
+      <span class="jumps">
+        <a class="jump" href="months.html">this month &raquo;</a>
+        <a class="jump" href="playlists.html">playlists &raquo;</a>
+        <a class="jump" href="history.html">history &raquo;</a>
+      </span>
     </form>
     <div class="y2k-deck" id="deck" title="Click for another">
       <div class="deck-hifi" id="deck-hifi" aria-hidden="true" hidden>
@@ -169,7 +183,7 @@
   </div>
   <div class="y2k-marquee y2k-marquee-slow ticker" role="marquee" aria-label="New on the shelf">
     <span class="y2k-marquee-label">New on the shelf</span>
-    <div class="y2k-marquee-track"><ul class="y2k-marquee-items"><li><b>Tame Impala</b> &middot; Innerspeaker</li><li><b>Ivy</b> &middot; Long Distance</li><li><b>Peter Murphy</b> &middot; Love Hysteria</li><li><b>Yotto</b> &middot; Anjuna Archive: YOTTO</li><li><b>Theophany</b> &middot; Time&#39;s End: Majora&#39;s Mask Remixed</li><li><b>Marina &amp; The Diamonds</b> &middot; Electra Heart</li><li><b>Martin O&#39;Donnell &amp; Michael Salvatori</b> &middot; Oni</li><li><b>Trevor Alan Gomes</b> &middot; Celeste Piano Collections</li><li><b>Theophany</b> &middot; Time&#39;s End II: Majora&#39;s Mask Remixed</li><li><b>Sebastian Skaf</b> &middot; Piano Stories: The Elder Scrolls</li></ul></div>
+    <div class="y2k-marquee-track"><ul class="y2k-marquee-items"><li><b>Tame Impala</b> &middot; Currents B-Sides &amp; Remixes</li><li><b>Peter Murphy</b> &middot; Deep</li><li><b>Napkey</b> &middot; At Least (Remixes)</li><li><b>Mike Posner</b> &middot; I Took a Pill in Ibiza</li><li><b>Varien &amp; Mr FijiWiji</b> &middot; We Are the Lights</li><li><b>Late Night Alumni</b> &middot; Haunted</li><li><b>Slightly Stoopid</b> &middot; Everything You Need</li><li><b>Anderson .Paak</b> &middot; Malibu</li><li><b>Claptone</b> &middot; Closer</li><li><b>Peter Murphy</b> &middot; Silver Shade</li></ul></div>
     <button type="button" class="y2k-marquee-pause" aria-pressed="false" aria-label="Pause the marquee">&#8214;</button>
   </div>
   <ul class="grid">
@@ -179,6 +193,15 @@
     <span class="y2k-card-title" title="Video Game LoFi: Super Mario 64">Video Game LoFi: Super Mario 64</span>
     <span class="y2k-card-artist" title="88bit &amp; Save Point">88bit &amp; Save Point</span>
     <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2022</span></span>
+    
+  </div>
+</li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Sound &amp; Color" data-artist="Alabama Shakes" data-year="2015" data-discs="1" data-cover="covers/alabama-shakes-sound-and-color-digital.jpg" data-text="alabama shakes sound &amp; color ato sound &amp; color">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/15650788" title="Data provided by Discogs"><img src="covers/alabama-shakes-sound-and-color-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Sound &amp; Color">Sound &amp; Color</span>
+    <span class="y2k-card-artist" title="Alabama Shakes">Alabama Shakes</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2015</span></span>
     
   </div>
 </li>
@@ -279,6 +302,15 @@
     <span class="y2k-card-artist" title="The Alan Parsons Project">The Alan Parsons Project</span>
     <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">1997</span></span>
     <span class="y2k-card-note">Compilation, 2 CDs</span>
+  </div>
+</li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Malibu" data-artist="Anderson .Paak" data-year="2016" data-discs="1" data-cover="covers/anderson-paak-malibu-digital.jpg" data-text="anderson .paak malibu steel wool your prime">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/8156304" title="Data provided by Discogs"><img src="covers/anderson-paak-malibu-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Malibu">Malibu</span>
+    <span class="y2k-card-artist" title="Anderson .Paak">Anderson .Paak</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2016</span></span>
+    
   </div>
 </li>
 <li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="Persona 3 Reload Megamix" data-artist="Atlus Sound Team" data-year="2025" data-discs="1" data-cover="covers/atlus-sound-team-persona-3-reload-megamix-vinyl.jpg" data-text="atlus sound team persona 3 reload megamix iam8bit soundtrack">
@@ -449,6 +481,15 @@
     <span class="y2k-card-title" title="London Sunrise">London Sunrise</span>
     <span class="y2k-card-artist" title="Chris Bekker &amp; Farius">Chris Bekker &amp; Farius</span>
     <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2016</span></span>
+    
+  </div>
+</li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Closer" data-artist="Claptone" data-year="2021" data-discs="1" data-cover="covers/claptone-closer-digital.jpg" data-text="claptone closer different recordings fade away (feat. spelles)">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/20952361" title="Data provided by Discogs"><img src="covers/claptone-closer-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Closer">Closer</span>
+    <span class="y2k-card-artist" title="Claptone">Claptone</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2021</span></span>
     
   </div>
 </li>
@@ -767,6 +808,15 @@
     
   </div>
 </li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Lark" data-artist="Direct" data-year="2015" data-discs="1" data-cover="covers/direct-lark-digital.jpg" data-text="direct lark monstercat lark">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/8001706" title="Data provided by Discogs"><img src="covers/direct-lark-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Lark">Lark</span>
+    <span class="y2k-card-artist" title="Direct">Direct</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2015</span></span>
+    
+  </div>
+</li>
 <li class="y2k-card y2k-card-digital" data-format="digital" data-title="Too far Away" data-artist="Direct" data-year="2017" data-discs="1" data-cover="covers/direct-too-far-away-digital.jpg" data-text="direct too far away monstercat too far away">
   <div class="y2k-sleeve"><img src="covers/direct-too-far-away-digital.jpg" alt="" loading="lazy" width="300" height="300"><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
   <div class="y2k-card-meta">
@@ -792,6 +842,15 @@
     <span class="y2k-card-artist" title="Eidola">Eidola</span>
     <span class="y2k-card-line"><span class="y2k-badge y2k-badge-cd">CD</span><span class="y2k-card-year">2021</span></span>
     
+  </div>
+</li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Temporary Fiction" data-artist="Fellini Félin" data-year="2017" data-discs="1" data-cover="covers/fellini-felin-temporary-fiction-digital.jpg" data-text="fellini félin temporary fiction délicieuse ep fiore &amp; i">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/11538172" title="Data provided by Discogs"><img src="covers/fellini-felin-temporary-fiction-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Temporary Fiction">Temporary Fiction</span>
+    <span class="y2k-card-artist" title="Fellini Félin">Fellini Félin</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2017</span></span>
+    <span class="y2k-card-note">EP</span>
   </div>
 </li>
 <li class="y2k-card y2k-card-cd" data-format="cd" data-title="First Collection 2006-2009" data-artist="Fleet Foxes" data-year="2018" data-discs="4" data-cover="covers/fleet-foxes-first-collection-2006-2009-cd.jpg" data-text="fleet foxes first collection 2006-2009 sub pop 4 cds">
@@ -1181,6 +1240,15 @@
     
   </div>
 </li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Haunted" data-artist="Late Night Alumni" data-year="2011" data-discs="1" data-cover="covers/late-night-alumni-haunted-digital.jpg" data-text="late night alumni haunted ultra in the ashes">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/2701172" title="Data provided by Discogs"><img src="covers/late-night-alumni-haunted-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Haunted">Haunted</span>
+    <span class="y2k-card-artist" title="Late Night Alumni">Late Night Alumni</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2011</span></span>
+    
+  </div>
+</li>
 <li class="y2k-card y2k-card-cd" data-format="cd" data-title="The Miseducation Of Lauryn Hill" data-artist="Lauryn Hill" data-year="1998" data-discs="1" data-cover="covers/lauryn-hill-the-miseducation-of-lauryn-hill-cd.jpg" data-text="lauryn hill the miseducation of lauryn hill ruffhouse records">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/3871638" title="Data provided by Discogs"><img src="covers/lauryn-hill-the-miseducation-of-lauryn-hill-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
@@ -1280,6 +1348,15 @@
     
   </div>
 </li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="I Took a Pill in Ibiza" data-artist="Mike Posner" data-year="2015" data-discs="1" data-cover="covers/mike-posner-i-took-a-pill-in-ibiza-digital.jpg" data-text="mike posner i took a pill in ibiza island i took a pill in ibiza (seeb remix)">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/7748383" title="Data provided by Discogs"><img src="covers/mike-posner-i-took-a-pill-in-ibiza-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="I Took a Pill in Ibiza">I Took a Pill in Ibiza</span>
+    <span class="y2k-card-artist" title="Mike Posner">Mike Posner</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2015</span></span>
+    
+  </div>
+</li>
 <li class="y2k-card y2k-card-cd" data-format="cd" data-title="Good News for People Who Love Bad News" data-artist="Modest Mouse" data-year="2004" data-discs="1" data-cover="covers/modest-mouse-good-news-for-people-who-love-bad-news-cd.jpg" data-text="modest mouse good news for people who love bad news">
   <div class="y2k-sleeve"><a href="https://www.discogs.com/release/397686" title="This release on Discogs"><img src="covers/modest-mouse-good-news-for-people-who-love-bad-news-cd.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="y2k-cd" aria-hidden="true"></span></div>
   <div class="y2k-card-meta">
@@ -1305,6 +1382,15 @@
     <span class="y2k-card-artist" title="Morgan Page">Morgan Page</span>
     <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2008</span></span>
     
+  </div>
+</li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="At Least (Remixes)" data-artist="Napkey" data-year="2017" data-discs="1" data-cover="covers/napkey-at-least-remixes-digital.jpg" data-text="napkey at least (remixes) kitsuné ep at least">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/11461050" title="Data provided by Discogs"><img src="covers/napkey-at-least-remixes-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="At Least (Remixes)">At Least (Remixes)</span>
+    <span class="y2k-card-artist" title="Napkey">Napkey</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2017</span></span>
+    <span class="y2k-card-note">EP</span>
   </div>
 </li>
 <li class="y2k-card y2k-card-digital" data-format="digital" data-title="2" data-artist="Netsky" data-year="2012" data-discs="1" data-cover="covers/netsky-2-digital.jpg" data-text="netsky 2 give &amp; take">
@@ -1377,6 +1463,24 @@
     <span class="y2k-card-artist" title="Peter Murphy">Peter Murphy</span>
     <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-year">1988</span></span>
     <span class="y2k-card-note">Expanded Edition</span>
+  </div>
+</li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Deep" data-artist="Peter Murphy" data-year="1989" data-discs="1" data-cover="covers/peter-murphy-deep-digital.jpg" data-text="peter murphy deep beggars banquet cuts you up">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/13729584" title="Data provided by Discogs"><img src="covers/peter-murphy-deep-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Deep">Deep</span>
+    <span class="y2k-card-artist" title="Peter Murphy">Peter Murphy</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">1989</span></span>
+    
+  </div>
+</li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Silver Shade" data-artist="Peter Murphy" data-year="2025" data-discs="1" data-cover="covers/peter-murphy-silver-shade-digital.jpg" data-text="peter murphy silver shade metropolis sherpa">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/33935025" title="Data provided by Discogs"><img src="covers/peter-murphy-silver-shade-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Silver Shade">Silver Shade</span>
+    <span class="y2k-card-artist" title="Peter Murphy">Peter Murphy</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2025</span></span>
+    
   </div>
 </li>
 <li class="y2k-card y2k-card-cd" data-format="cd" data-title="Wolfgang Amadeus Phoenix" data-artist="Phoenix" data-year="2009" data-discs="1" data-cover="covers/phoenix-wolfgang-amadeus-phoenix-cd.jpg" data-text="phoenix wolfgang amadeus phoenix loyauté / glassnote">
@@ -1487,6 +1591,15 @@
     
   </div>
 </li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Everything You Need" data-artist="Slightly Stoopid" data-year="2003" data-discs="1" data-cover="covers/slightly-stoopid-everything-you-need-digital.jpg" data-text="slightly stoopid everything you need surfdog collie man">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/38284581" title="Data provided by Discogs"><img src="covers/slightly-stoopid-everything-you-need-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Everything You Need">Everything You Need</span>
+    <span class="y2k-card-artist" title="Slightly Stoopid">Slightly Stoopid</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2003</span></span>
+    
+  </div>
+</li>
 <li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="Snowboard Kids" data-artist="Snowboard Kids Sound Team" data-year="2022" data-discs="1" data-cover="covers/snowboard-kids-sound-team-snowboard-kids-vinyl.jpg" data-text="snowboard kids sound team snowboard kids fangamer soundtrack">
   <div class="y2k-sleeve"><img src="covers/snowboard-kids-sound-team-snowboard-kids-vinyl.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
@@ -1529,6 +1642,15 @@
     <span class="y2k-card-title" title="Set in Stone">Set in Stone</span>
     <span class="y2k-card-artist" title="Stick Figure">Stick Figure</span>
     <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">partial</span><span class="y2k-card-year">2015</span></span>
+    
+  </div>
+</li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="World on Fire" data-artist="Stick Figure" data-year="2019" data-discs="1" data-cover="covers/stick-figure-world-on-fire-digital.jpg" data-text="stick figure world on fire ruffwood all for you">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/14241381" title="Data provided by Discogs"><img src="covers/stick-figure-world-on-fire-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="World on Fire">World on Fire</span>
+    <span class="y2k-card-artist" title="Stick Figure">Stick Figure</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2019</span></span>
     
   </div>
 </li>
@@ -1584,6 +1706,24 @@
     <span class="y2k-card-artist" title="Tame Impala">Tame Impala</span>
     <span class="y2k-card-line"><span class="y2k-badge y2k-badge-butter y2k-badge-vinyl">Vinyl</span><span class="y2k-card-year">2015</span></span>
     <span class="y2k-card-note">2 LPs</span>
+  </div>
+</li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Currents B-Sides &amp; Remixes" data-artist="Tame Impala" data-year="2017" data-discs="1" data-cover="covers/tame-impala-currents-b-sides-and-remixes-digital.jpg" data-text="tame impala currents b-sides &amp; remixes modular ep powerlines list of people (to try and forget about)">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/11235620" title="Data provided by Discogs"><img src="covers/tame-impala-currents-b-sides-and-remixes-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i><i></i><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Currents B-Sides &amp; Remixes">Currents B-Sides &amp; Remixes</span>
+    <span class="y2k-card-artist" title="Tame Impala">Tame Impala</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">partial</span><span class="y2k-card-year">2017</span></span>
+    <span class="y2k-card-note">EP</span>
+  </div>
+</li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Patience" data-artist="Tame Impala" data-year="2019" data-discs="1" data-cover="covers/tame-impala-patience-digital.jpg" data-text="tame impala patience modular patience">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/13580414" title="Data provided by Discogs"><img src="covers/tame-impala-patience-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Patience">Patience</span>
+    <span class="y2k-card-artist" title="Tame Impala">Tame Impala</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2019</span></span>
+    
   </div>
 </li>
 <li class="y2k-card y2k-card-cd" data-format="cd" data-title="Severance: Season 2 (Apple TV+ Original Series Soundtrack)" data-artist="Theodore Shapiro" data-year="2026" data-discs="1" data-cover="covers/theodore-shapiro-severance-season-2-cd.jpg" data-text="theodore shapiro severance: season 2 (apple tv+ original series soundtrack) mutant">
@@ -1739,6 +1879,15 @@
     <span class="y2k-card-note">2 LPs</span>
   </div>
 </li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="We Are the Lights" data-artist="Varien &amp; Mr FijiWiji" data-year="2015" data-discs="1" data-cover="covers/varien-and-mr-fijiwiji-we-are-the-lights-digital.jpg" data-text="varien &amp; mr fijiwiji we are the lights monstercat we are the lights">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/7753617" title="Data provided by Discogs"><img src="covers/varien-and-mr-fijiwiji-we-are-the-lights-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="We Are the Lights">We Are the Lights</span>
+    <span class="y2k-card-artist" title="Varien &amp; Mr FijiWiji">Varien &amp; Mr FijiWiji</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2015</span></span>
+    
+  </div>
+</li>
 <li class="y2k-card y2k-card-vinyl" data-format="vinyl" data-title="Shrek 2" data-artist="Various Artists" data-year="2004" data-discs="1" data-cover="covers/various-artists-shrek-2-vinyl.jpg" data-text="various artists shrek 2 geffen records soundtrack">
   <div class="y2k-sleeve"><img src="covers/various-artists-shrek-2-vinyl.jpg" alt="" loading="lazy" width="300" height="300"><span class="y2k-rec" aria-hidden="true"><span class="y2k-shine"></span></span></div>
   <div class="y2k-card-meta">
@@ -1829,6 +1978,15 @@
     
   </div>
 </li>
+<li class="y2k-card y2k-card-digital" data-format="digital" data-title="Is This Trance?" data-artist="Yotto" data-year="2019" data-discs="1" data-cover="covers/yotto-is-this-trance-digital.jpg" data-text="yotto is this trance? odd one out is this trance?">
+  <div class="y2k-sleeve"><a href="https://www.discogs.com/release/14252179" title="Data provided by Discogs"><img src="covers/yotto-is-this-trance-digital.jpg" alt="" loading="lazy" width="300" height="300"></a><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i></span></div>
+  <div class="y2k-card-meta">
+    <span class="y2k-card-title" title="Is This Trance?">Is This Trance?</span>
+    <span class="y2k-card-artist" title="Yotto">Yotto</span>
+    <span class="y2k-card-line"><span class="y2k-badge y2k-badge-lime y2k-badge-digital">Digital</span><span class="y2k-card-kind">single</span><span class="y2k-card-year">2019</span></span>
+    
+  </div>
+</li>
 <li class="y2k-card y2k-card-digital" data-format="digital" data-title="Anjuna Archive: YOTTO" data-artist="Yotto" data-year="2026" data-discs="1" data-cover="covers/yotto-anjuna-archive-yotto-digital.jpg" data-text="yotto anjuna archive: yotto">
   <div class="y2k-sleeve"><img src="covers/yotto-anjuna-archive-yotto-digital.jpg" alt="" loading="lazy" width="300" height="300"><span class="card-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="card-notes" aria-hidden="true"><i></i><i></i><i></i></span></div>
   <div class="y2k-card-meta">
@@ -1851,7 +2009,7 @@
   </ul>
   <p class="empty y2k-bevel" id="empty">Nothing on the shelf matches that search. Keep spinning.</p>
   <footer class="y2k-footer foot">
-    <span>186 on the shelf &middot; 84 CD &middot; 33 Vinyl &middot; 69 digital records, 27 of them partial</span>
+    <span>202 on the shelf &middot; 84 CD &middot; 33 Vinyl &middot; 85 digital records, 43 of them partial</span>
     <span>updated 12.18.2026 &middot; <a href="albums.json">albums.json</a> &middot; <a href="plays.json">plays.json</a> &middot; <a href="playlists.json">playlists.json</a> &middot; <a href="months.json">months.json</a> &middot;<a href="https://siena.codes">siena.codes</a></span>
     <span class="y2k-footer-notice">CD and vinyl covers: <a href="https://www.discogs.com">data provided by Discogs</a>, each linked to its release, except some from the <a href="https://coverartarchive.org">Cover Art Archive</a>. This site uses Discogs&rsquo; API but is not affiliated with, sponsored or endorsed by Discogs. &lsquo;Discogs&rsquo; is a trademark of Zink Media, LLC.</span>
   </footer>
