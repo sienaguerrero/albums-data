@@ -104,11 +104,28 @@
   footer { margin: 16px 0 24px; padding: 6px 10px; font-size: 11px; color: var(--deep); background: linear-gradient(180deg, #ffffff 0%, var(--foam) 100%); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
   footer a { color: var(--deep); }
   footer .notice { flex-basis: 100%; color: var(--silver-lo); font-size: 10px; }
+  .picker { display: contents; }
+  .pick { display: none; }
   @media (max-width: 760px) {
     .changer { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
-    .rack { flex-direction: row; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--silver-lo); }
+    .picker { display: block; position: relative; z-index: 5; }
+    .pick {
+      display: flex; align-items: baseline; gap: 8px; width: 100%; padding: 10px 12px; cursor: pointer; text-align: left;
+      font: bold 13px Tahoma, Verdana, sans-serif; color: var(--deep);
+      background: linear-gradient(180deg, var(--silver) 0%, #c3c9d4 100%); border: 0; border-bottom: 1px solid var(--silver-lo);
+    }
+    .pick .label { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--silver-lo); }
+    .pick .pick-n { margin-left: auto; font: 12px "Courier New", monospace; color: var(--silver-lo); }
+    .pick .arrow { transition: transform .15s; }
+    .pick[aria-expanded="true"] .arrow { transform: rotate(180deg); }
+    .pick:focus-visible { outline: 2px solid var(--deep); outline-offset: -2px; }
+    .rack {
+      display: none; position: absolute; top: 100%; left: 0; right: 0; max-height: 70vh; overflow-y: auto;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); border-right: 0; box-shadow: 0 8px 18px rgba(0,0,0,.45);
+    }
+    .picker.open .rack { display: grid; }
     .rack .head { display: none; }
-    .rack button { width: auto; flex: none; }
+    .rack button { width: 100%; min-width: 0; min-height: 46px; align-items: center; }
     .tracks li { grid-template-columns: 26px minmax(0, 1fr) 44px 40px; }
     .tracks .a, .tracks .al { grid-column: 2; font-size: 11px; }
     .tracks .a { color: var(--butter); }
@@ -121,7 +138,8 @@
   .rack .now { margin-left: 6px; padding: 0 5px; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink); background: var(--lime); }
   .tracks li { grid-template-columns: 30px minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1.2fr); }
   @media (max-width: 760px) {
-    .rack .head.year { display: block; align-self: center; padding: 0 4px 0 10px; }
+    .rack .head.year { display: block; grid-column: 1 / -1; padding: 8px 4px 2px; }
+    .rack .head.year:first-child { padding-top: 2px; }
     .tracks li { grid-template-columns: 26px minmax(0, 1fr); }
   }
 </style>
@@ -138,8 +156,10 @@
       </div>
     </div>
     <div class="changer">
-      <nav class="rack" aria-label="Months">
-        <span class="head year">2026</span>
+      <div class="picker">
+        <button type="button" class="pick" aria-expanded="false" aria-controls="rack"><span class="label">Month</span><span class="pick-name">December 2026</span><span class="pick-n">1</span><span class="arrow" aria-hidden="true">&#9662;</span></button>
+        <nav class="rack" id="rack" aria-label="Months">
+          <span class="head year">2026</span>
 <button type="button" data-list="2026-12" class="on"><span class="name">December <span class="now">now</span></span><span class="n">1</span></button>
 <button type="button" data-list="2026-10"><span class="name">October</span><span class="n">8</span></button>
 <button type="button" data-list="2026-09"><span class="name">September</span><span class="n">3</span></button>
@@ -197,7 +217,8 @@
 <button type="button" data-list="2020-06"><span class="name">June</span><span class="n">1</span></button>
 <button type="button" data-list="2020-05"><span class="name">May</span><span class="n">14</span></button>
 <button type="button" data-list="2020-04"><span class="name">April</span><span class="n">10</span></button>
-      </nav>
+        </nav>
+      </div>
       <div class="panels">
         <section class="list" id="list-2026-12" data-count="1">
   <header>
@@ -2532,14 +2553,26 @@
   const buttons = [...document.querySelectorAll(".rack button")];
   const lists = [...document.querySelectorAll(".list")];
   const lcd = document.getElementById("lcd-n");
+  const picker = document.querySelector(".picker");
+  const pick = picker.querySelector(".pick");
+  const setOpen = open => {
+    picker.classList.toggle("open", open);
+    pick.setAttribute("aria-expanded", String(open));
+  };
   const show = (slug, push) => {
     const target = lists.find(l => l.id === "list-" + slug) || lists[0];
     lists.forEach(l => { l.hidden = l !== target; });
     buttons.forEach(b => b.classList.toggle("on", "list-" + b.dataset.list === target.id));
     lcd.textContent = String(target.dataset.count).padStart(3, "0");
+    pick.querySelector(".pick-name").textContent = target.querySelector(".lname").textContent;
+    pick.querySelector(".pick-n").textContent = target.dataset.count;
+    setOpen(false);
     if (push) history.replaceState(null, "", "#" + target.id.slice(5));
   };
   buttons.forEach(b => b.addEventListener("click", () => show(b.dataset.list, true)));
+  pick.addEventListener("click", () => setOpen(!picker.classList.contains("open")));
+  document.addEventListener("click", e => { if (!picker.contains(e.target)) setOpen(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && picker.classList.contains("open")) { setOpen(false); pick.focus(); } });
   window.addEventListener("hashchange", () => show(location.hash.slice(1), false));
   if (location.hash) show(location.hash.slice(1), false);
 </script>
