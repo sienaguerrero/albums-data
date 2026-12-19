@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T22:00:23Z",
+  "generated": "2026-12-19T04:04:40Z",
   "counts": {
-    "total": 186,
+    "total": 202,
     "cd": 84,
     "vinyl": 33,
-    "digital": 69,
-    "partial": 27
+    "digital": 85,
+    "partial": 43
   },
   "albums": [
     {
@@ -18,6 +18,20 @@
       "acquired": "2026-12",
       "discogs": "https://www.discogs.com/release/38130783",
       "cover": "covers/88bit-and-save-point-video-game-lofi-super-mario-64-cd.jpg"
+    },
+    {
+      "id": "alabama-shakes-sound-and-color-digital",
+      "artist": "Alabama Shakes",
+      "title": "Sound & Color",
+      "year": 2015,
+      "format": "digital",
+      "tracks": [
+        "Sound & Color"
+      ],
+      "label": "ATO",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/15650788",
+      "cover": "covers/alabama-shakes-sound-and-color-digital.jpg"
     },
     {
       "id": "the-alan-parsons-project-i-robot-cd",
@@ -137,6 +151,20 @@
       "label": "Arista",
       "notes": "Disc 1 only",
       "cover": "covers/the-alan-parsons-project-the-definitive-collection-cd.jpg"
+    },
+    {
+      "id": "anderson-paak-malibu-digital",
+      "artist": "Anderson .Paak",
+      "title": "Malibu",
+      "year": 2016,
+      "format": "digital",
+      "tracks": [
+        "Your Prime"
+      ],
+      "label": "Steel Wool",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/8156304",
+      "cover": "covers/anderson-paak-malibu-digital.jpg"
     },
     {
       "id": "atlus-sound-team-persona-3-reload-megamix-vinyl",
@@ -340,6 +368,20 @@
       ],
       "label": "VANDIT Records",
       "cover": "covers/chris-bekker-and-farius-london-sunrise-digital.jpg"
+    },
+    {
+      "id": "claptone-closer-digital",
+      "artist": "Claptone",
+      "title": "Closer",
+      "year": 2021,
+      "format": "digital",
+      "tracks": [
+        "Fade Away (feat. SPELLES)"
+      ],
+      "label": "Different Recordings",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/20952361",
+      "cover": "covers/claptone-closer-digital.jpg"
     },
     {
       "id": "the-clash-sandinista-cd",
@@ -682,6 +724,20 @@
       "cover": "covers/deadmau5-and-kaskade-i-remember-digital.jpg"
     },
     {
+      "id": "direct-lark-digital",
+      "artist": "Direct",
+      "title": "Lark",
+      "year": 2015,
+      "format": "digital",
+      "tracks": [
+        "Lark"
+      ],
+      "label": "Monstercat",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/8001706",
+      "cover": "covers/direct-lark-digital.jpg"
+    },
+    {
       "id": "direct-too-far-away-digital",
       "artist": "Direct",
       "title": "Too far Away",
@@ -713,6 +769,21 @@
       "label": "Blue Swan Records / Rise Records",
       "discogs": "https://www.discogs.com/release/20614147",
       "cover": "covers/eidola-the-architect-cd.jpg"
+    },
+    {
+      "id": "fellini-felin-temporary-fiction-digital",
+      "artist": "Fellini Félin",
+      "title": "Temporary Fiction",
+      "year": 2017,
+      "format": "digital",
+      "tracks": [
+        "Fiore & I"
+      ],
+      "variant": "EP",
+      "label": "Délicieuse",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/11538172",
+      "cover": "covers/fellini-felin-temporary-fiction-digital.jpg"
     },
     {
       "id": "fleet-foxes-first-collection-2006-2009-cd",
@@ -1170,6 +1241,20 @@
       "cover": "covers/late-night-alumni-uncharted-digital.jpg"
     },
     {
+      "id": "late-night-alumni-haunted-digital",
+      "artist": "Late Night Alumni",
+      "title": "Haunted",
+      "year": 2011,
+      "format": "digital",
+      "tracks": [
+        "In the Ashes"
+      ],
+      "label": "Ultra",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/2701172",
+      "cover": "covers/late-night-alumni-haunted-digital.jpg"
+    },
+    {
       "id": "lauryn-hill-the-miseducation-of-lauryn-hill-cd",
       "artist": "Lauryn Hill",
       "title": "The Miseducation Of Lauryn Hill",
@@ -1285,6 +1370,20 @@
       "cover": "covers/miike-snow-miike-snow-cd.jpg"
     },
     {
+      "id": "mike-posner-i-took-a-pill-in-ibiza-digital",
+      "artist": "Mike Posner",
+      "title": "I Took a Pill in Ibiza",
+      "year": 2015,
+      "format": "digital",
+      "tracks": [
+        "I Took A Pill In Ibiza (SeeB Remix)"
+      ],
+      "label": "Island",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/7748383",
+      "cover": "covers/mike-posner-i-took-a-pill-in-ibiza-digital.jpg"
+    },
+    {
       "id": "modest-mouse-good-news-for-people-who-love-bad-news-cd",
       "artist": "Modest Mouse",
       "title": "Good News for People Who Love Bad News",
@@ -1314,6 +1413,21 @@
       ],
       "label": "Nettwerk",
       "cover": "covers/morgan-page-the-longest-road-digital.jpg"
+    },
+    {
+      "id": "napkey-at-least-remixes-digital",
+      "artist": "Napkey",
+      "title": "At Least (Remixes)",
+      "year": 2017,
+      "format": "digital",
+      "tracks": [
+        "At Least"
+      ],
+      "variant": "EP",
+      "label": "Kitsuné",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/11461050",
+      "cover": "covers/napkey-at-least-remixes-digital.jpg"
     },
     {
       "id": "netsky-2-digital",
@@ -1400,6 +1514,34 @@
       "variant": "Expanded Edition",
       "acquired": "2026-12-05",
       "cover": "covers/peter-murphy-love-hysteria-digital.jpg"
+    },
+    {
+      "id": "peter-murphy-deep-digital",
+      "artist": "Peter Murphy",
+      "title": "Deep",
+      "year": 1989,
+      "format": "digital",
+      "tracks": [
+        "Cuts You Up"
+      ],
+      "label": "Beggars Banquet",
+      "acquired": "2026-12-17",
+      "discogs": "https://www.discogs.com/release/13729584",
+      "cover": "covers/peter-murphy-deep-digital.jpg"
+    },
+    {
+      "id": "peter-murphy-silver-shade-digital",
+      "artist": "Peter Murphy",
+      "title": "Silver Shade",
+      "year": 2025,
+      "format": "digital",
+      "tracks": [
+        "Sherpa"
+      ],
+      "label": "Metropolis",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/33935025",
+      "cover": "covers/peter-murphy-silver-shade-digital.jpg"
     },
     {
       "id": "phoenix-wolfgang-amadeus-phoenix-cd",
@@ -1533,6 +1675,20 @@
       "cover": "covers/simon-and-garfunkel-sounds-of-silence-cd.jpg"
     },
     {
+      "id": "slightly-stoopid-everything-you-need-digital",
+      "artist": "Slightly Stoopid",
+      "title": "Everything You Need",
+      "year": 2003,
+      "format": "digital",
+      "tracks": [
+        "Collie Man"
+      ],
+      "label": "Surfdog",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/38284581",
+      "cover": "covers/slightly-stoopid-everything-you-need-digital.jpg"
+    },
+    {
       "id": "snowboard-kids-sound-team-snowboard-kids-vinyl",
       "artist": "Snowboard Kids Sound Team",
       "title": "Snowboard Kids",
@@ -1588,6 +1744,20 @@
       ],
       "acquired": "2026-08-05",
       "cover": "covers/stick-figure-set-in-stone-digital.jpg"
+    },
+    {
+      "id": "stick-figure-world-on-fire-digital",
+      "artist": "Stick Figure",
+      "title": "World on Fire",
+      "year": 2019,
+      "format": "digital",
+      "tracks": [
+        "All for You"
+      ],
+      "label": "Ruffwood",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/14241381",
+      "cover": "covers/stick-figure-world-on-fire-digital.jpg"
     },
     {
       "id": "sting-brand-new-day-cd",
@@ -1651,6 +1821,36 @@
       "variant": "2 LPs",
       "label": "Modular Recordings / Interscope Records",
       "cover": "covers/tame-impala-currents-vinyl.jpg"
+    },
+    {
+      "id": "tame-impala-currents-b-sides-and-remixes-digital",
+      "artist": "Tame Impala",
+      "title": "Currents B-Sides & Remixes",
+      "year": 2017,
+      "format": "digital",
+      "tracks": [
+        "Powerlines",
+        "List of People (To Try and Forget About)"
+      ],
+      "variant": "EP",
+      "label": "Modular",
+      "acquired": "2026-12-18",
+      "discogs": "https://www.discogs.com/release/11235620",
+      "cover": "covers/tame-impala-currents-b-sides-and-remixes-digital.jpg"
+    },
+    {
+      "id": "tame-impala-patience-digital",
+      "artist": "Tame Impala",
+      "title": "Patience",
+      "year": 2019,
+      "format": "digital",
+      "tracks": [
+        "Patience"
+      ],
+      "label": "Modular",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/13580414",
+      "cover": "covers/tame-impala-patience-digital.jpg"
     },
     {
       "id": "theodore-shapiro-severance-season-2-cd",
@@ -1833,6 +2033,20 @@
       "cover": "covers/ulrich-schnauss-no-further-ahead-than-tomorrow-vinyl.jpg"
     },
     {
+      "id": "varien-and-mr-fijiwiji-we-are-the-lights-digital",
+      "artist": "Varien & Mr FijiWiji",
+      "title": "We Are the Lights",
+      "year": 2015,
+      "format": "digital",
+      "tracks": [
+        "We Are the Lights"
+      ],
+      "label": "Monstercat",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/7753617",
+      "cover": "covers/varien-and-mr-fijiwiji-we-are-the-lights-digital.jpg"
+    },
+    {
       "id": "various-artists-shrek-2-vinyl",
       "artist": "Various Artists",
       "title": "Shrek 2",
@@ -1931,6 +2145,20 @@
       "label": "Anjunadeep",
       "acquired": "2022-12-06",
       "cover": "covers/yotto-hyperfall-digital.jpg"
+    },
+    {
+      "id": "yotto-is-this-trance-digital",
+      "artist": "Yotto",
+      "title": "Is This Trance?",
+      "year": 2019,
+      "format": "digital",
+      "tracks": [
+        "Is This Trance?"
+      ],
+      "label": "Odd One Out",
+      "acquired": "2026-12-12",
+      "discogs": "https://www.discogs.com/release/14252179",
+      "cover": "covers/yotto-is-this-trance-digital.jpg"
     },
     {
       "id": "yotto-anjuna-archive-yotto-digital",

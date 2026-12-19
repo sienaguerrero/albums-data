@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T22:00:23Z",
+  "generated": "2026-12-19T04:04:40Z",
   "counts": {
     "playlists": 17,
-    "tracks": 583
+    "tracks": 600
   },
   "playlists": [
     {
@@ -5268,7 +5268,7 @@
     {
       "name": "Shelf Crossover",
       "slug": "shelf-crossover",
-      "count": 115,
+      "count": 132,
       "tracks": [
         {
           "title": "The Less I Know the Better",
@@ -5334,6 +5334,17 @@
           "loved": true,
           "plays": 139,
           "added": "2018-03-08",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "In the Ashes",
+          "artist": "Late Night Alumni",
+          "album": "Haunted (Bonus Version)",
+          "length": "4:06",
+          "genre": "Electronic",
+          "loved": true,
+          "plays": 131,
+          "added": "2017-11-17",
           "captured": "2026-11-16"
         },
         {
@@ -5436,17 +5447,6 @@
           "captured": "2026-11-16"
         },
         {
-          "title": "Nothing Left to Lose",
-          "artist": "The Alan Parsons Project",
-          "album": "The Turn of a Friendly Card",
-          "length": "4:07",
-          "genre": "Rock",
-          "loved": true,
-          "plays": 96,
-          "added": "2017-06-20",
-          "captured": "2026-11-16"
-        },
-        {
           "title": "Resonance",
           "artist": "Home",
           "album": "Odyssey",
@@ -5455,6 +5455,17 @@
           "loved": true,
           "plays": 96,
           "added": "2018-03-19",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Nothing Left to Lose",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card",
+          "length": "4:07",
+          "genre": "Rock",
+          "loved": true,
+          "plays": 96,
+          "added": "2017-06-20",
           "captured": "2026-11-16"
         },
         {
@@ -5623,36 +5634,14 @@
           "captured": "2026-11-16"
         },
         {
-          "title": "Uncharted",
-          "artist": "Late Night Alumni",
-          "album": "Of Birds, Bees, Butterflies, Etc.",
-          "length": "3:47",
-          "genre": "Electronic",
-          "loved": true,
-          "plays": 69,
-          "added": "2017-10-23",
-          "captured": "2026-11-16"
-        },
-        {
-          "title": "I Want You",
-          "artist": "ODESZA",
-          "album": "Summer's Gone",
-          "length": "2:41",
-          "genre": "Electronic",
+          "title": "Eye in the Sky",
+          "artist": "The Alan Parsons Project",
+          "album": "Eye In the Sky",
+          "length": "4:45",
+          "genre": "Rock",
           "loved": false,
           "plays": 69,
-          "added": "2017-09-10",
-          "captured": "2026-11-16"
-        },
-        {
-          "title": "Endors Toi",
-          "artist": "Tame Impala",
-          "album": "Lonerism",
-          "length": "3:07",
-          "genre": "Alternative",
-          "loved": true,
-          "plays": 69,
-          "added": "2019-06-20",
+          "added": "2025-10-11",
           "captured": "2026-11-16"
         },
         {
@@ -5667,14 +5656,36 @@
           "captured": "2026-11-16"
         },
         {
-          "title": "Eye in the Sky",
-          "artist": "The Alan Parsons Project",
-          "album": "Eye In the Sky",
-          "length": "4:45",
-          "genre": "Rock",
+          "title": "Uncharted",
+          "artist": "Late Night Alumni",
+          "album": "Of Birds, Bees, Butterflies, Etc.",
+          "length": "3:47",
+          "genre": "Electronic",
+          "loved": true,
+          "plays": 69,
+          "added": "2017-10-23",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Endors Toi",
+          "artist": "Tame Impala",
+          "album": "Lonerism",
+          "length": "3:07",
+          "genre": "Alternative",
+          "loved": true,
+          "plays": 69,
+          "added": "2019-06-20",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "I Want You",
+          "artist": "ODESZA",
+          "album": "Summer's Gone",
+          "length": "2:41",
+          "genre": "Electronic",
           "loved": false,
           "plays": 69,
-          "added": "2025-10-11",
+          "added": "2017-09-10",
           "captured": "2026-11-16"
         },
         {
@@ -5711,6 +5722,17 @@
           "captured": "2026-11-16"
         },
         {
+          "title": "Patience",
+          "artist": "Tame Impala",
+          "album": "Patience - Single",
+          "length": "4:52",
+          "genre": "Alternative",
+          "loved": true,
+          "plays": 66,
+          "added": "2019-05-13",
+          "captured": "2026-11-16"
+        },
+        {
           "title": "Talk",
           "artist": "Bob Moses",
           "album": "Days Gone By",
@@ -5730,6 +5752,17 @@
           "loved": false,
           "plays": 63,
           "added": "2017-06-20",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Cuts You Up",
+          "artist": "Peter Murphy",
+          "album": "Deep",
+          "length": "5:27",
+          "genre": "Alternative",
+          "loved": false,
+          "plays": 62,
+          "added": "2025-12-10",
           "captured": "2026-11-16"
         },
         {
@@ -5788,14 +5821,14 @@
           "captured": "2026-12-04"
         },
         {
-          "title": "Tearing Me Up",
-          "artist": "Bob Moses",
-          "album": "Days Gone By",
-          "length": "7:50",
-          "genre": "Dance & House",
-          "loved": false,
+          "title": "List of People (To Try and Forget About)",
+          "artist": "Tame Impala",
+          "album": "Currents B-Sides & Remixes - EP",
+          "length": "4:40",
+          "genre": "Alternative",
+          "loved": true,
           "plays": 56,
-          "added": "2026-04-18",
+          "added": "2017-11-17",
           "captured": "2026-12-04"
         },
         {
@@ -5810,6 +5843,17 @@
           "captured": "2026-12-04"
         },
         {
+          "title": "Tearing Me Up",
+          "artist": "Bob Moses",
+          "album": "Days Gone By",
+          "length": "7:50",
+          "genre": "Dance & House",
+          "loved": false,
+          "plays": 56,
+          "added": "2026-04-18",
+          "captured": "2026-12-04"
+        },
+        {
           "title": "I Got",
           "artist": "Young The Giant",
           "album": "Young The Giant",
@@ -5818,17 +5862,6 @@
           "loved": false,
           "plays": 56,
           "added": "2014-04-04",
-          "captured": "2026-12-04"
-        },
-        {
-          "title": "Today",
-          "artist": "ODESZA",
-          "album": "Summer's Gone",
-          "length": "4:05",
-          "genre": "Electronic",
-          "loved": false,
-          "plays": 55,
-          "added": "2017-09-10",
           "captured": "2026-12-04"
         },
         {
@@ -5843,14 +5876,14 @@
           "captured": "2026-12-04"
         },
         {
-          "title": "Screen door",
-          "artist": "deadmau5",
-          "album": "stuff i used to do",
-          "length": "4:39",
-          "genre": "Dance",
+          "title": "Today",
+          "artist": "ODESZA",
+          "album": "Summer's Gone",
+          "length": "4:05",
+          "genre": "Electronic",
           "loved": false,
-          "plays": 54,
-          "added": "2017-04-04",
+          "plays": 55,
+          "added": "2017-09-10",
           "captured": "2026-12-04"
         },
         {
@@ -5862,6 +5895,28 @@
           "loved": true,
           "plays": 54,
           "added": "2017-06-20",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Screen door",
+          "artist": "deadmau5",
+          "album": "stuff i used to do",
+          "length": "4:39",
+          "genre": "Dance",
+          "loved": false,
+          "plays": 54,
+          "added": "2017-04-04",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Powerlines",
+          "artist": "Tame Impala",
+          "album": "Currents B-Sides & Remixes - EP",
+          "length": "4:19",
+          "genre": "Alternative",
+          "loved": false,
+          "plays": 53,
+          "added": "2017-11-17",
           "captured": "2026-12-04"
         },
         {
@@ -5931,17 +5986,6 @@
           "captured": "2026-12-04"
         },
         {
-          "title": "Bad Karma",
-          "artist": "Axel Thesleff",
-          "album": "Bad Karma - Single",
-          "length": "6:56",
-          "genre": "Hip-Hop/Rap",
-          "loved": false,
-          "plays": 48,
-          "added": "2017-05-16",
-          "captured": "2026-12-04"
-        },
-        {
           "title": "Faxing Berlin (Piano Acoustic Mix)",
           "artist": "deadmau5",
           "album": "Random Album Title",
@@ -5950,6 +5994,17 @@
           "loved": false,
           "plays": 48,
           "added": "2017-04-04",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Bad Karma",
+          "artist": "Axel Thesleff",
+          "album": "Bad Karma - Single",
+          "length": "6:56",
+          "genre": "Hip-Hop/Rap",
+          "loved": false,
+          "plays": 48,
+          "added": "2017-05-16",
           "captured": "2026-12-04"
         },
         {
@@ -5997,25 +6052,14 @@
           "captured": "2026-12-04"
         },
         {
-          "title": "Apartment",
-          "artist": "Young The Giant",
-          "album": "Young The Giant",
-          "length": "3:54",
-          "genre": "Alternative",
-          "loved": false,
-          "plays": 45,
-          "added": "2014-04-04",
-          "captured": "2026-12-04"
-        },
-        {
-          "title": "Here Today Gone Tomorrow",
-          "artist": "Ulrich Schnauss",
-          "album": "Goodbye",
-          "length": "5:05",
+          "title": "Until the Sun Needs to Rise",
+          "artist": "RÜFÜS DU SOL",
+          "album": "Bloom",
+          "length": "4:52",
           "genre": "Electronic",
-          "loved": false,
+          "loved": true,
           "plays": 45,
-          "added": "2020-05-07",
+          "added": "2026-07-22",
           "captured": "2026-12-04"
         },
         {
@@ -6030,47 +6074,25 @@
           "captured": "2026-12-04"
         },
         {
-          "title": "Until the Sun Needs to Rise",
-          "artist": "RÜFÜS DU SOL",
-          "album": "Bloom",
-          "length": "4:52",
+          "title": "Here Today Gone Tomorrow",
+          "artist": "Ulrich Schnauss",
+          "album": "Goodbye",
+          "length": "5:05",
           "genre": "Electronic",
-          "loved": true,
-          "plays": 45,
-          "added": "2026-07-22",
-          "captured": "2026-12-04"
-        },
-        {
-          "title": "Love Hurts",
-          "artist": "Incubus",
-          "album": "Light Grenades",
-          "length": "3:57",
-          "genre": "Rock",
-          "loved": true,
-          "plays": 44,
-          "added": "2019-03-04",
-          "captured": "2026-12-04"
-        },
-        {
-          "title": "Recto Verso",
-          "artist": "Paradis",
-          "album": "Recto Verso",
-          "length": "6:25",
-          "genre": "Electronic",
-          "loved": true,
-          "plays": 44,
-          "added": "2019-10-30",
-          "captured": "2026-12-04"
-        },
-        {
-          "title": "Time",
-          "artist": "The Alan Parsons Project",
-          "album": "The Turn of a Friendly Card",
-          "length": "5:04",
-          "genre": "Rock",
           "loved": false,
-          "plays": 44,
-          "added": "2017-06-20",
+          "plays": 45,
+          "added": "2020-05-07",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Apartment",
+          "artist": "Young The Giant",
+          "album": "Young The Giant",
+          "length": "3:54",
+          "genre": "Alternative",
+          "loved": false,
+          "plays": 45,
+          "added": "2014-04-04",
           "captured": "2026-12-04"
         },
         {
@@ -6085,14 +6107,47 @@
           "captured": "2026-12-04"
         },
         {
-          "title": "Police On My Back",
-          "artist": "The Clash",
-          "album": "Sandinista!",
-          "length": "3:17",
-          "genre": "Alternative",
+          "title": "Time",
+          "artist": "The Alan Parsons Project",
+          "album": "The Turn of a Friendly Card",
+          "length": "5:04",
+          "genre": "Rock",
+          "loved": false,
+          "plays": 44,
+          "added": "2017-06-20",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Recto Verso",
+          "artist": "Paradis",
+          "album": "Recto Verso",
+          "length": "6:25",
+          "genre": "Electronic",
+          "loved": true,
+          "plays": 44,
+          "added": "2019-10-30",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Love Hurts",
+          "artist": "Incubus",
+          "album": "Light Grenades",
+          "length": "3:57",
+          "genre": "Rock",
+          "loved": true,
+          "plays": 44,
+          "added": "2019-03-04",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Faxing Berlin",
+          "artist": "deadmau5",
+          "album": "Random Album Title",
+          "length": "2:30",
+          "genre": "Dance",
           "loved": false,
           "plays": 43,
-          "added": "2012-09-23",
+          "added": "2017-04-04",
           "captured": "2026-12-04"
         },
         {
@@ -6107,14 +6162,14 @@
           "captured": "2026-12-04"
         },
         {
-          "title": "Faxing Berlin",
-          "artist": "deadmau5",
-          "album": "Random Album Title",
-          "length": "2:30",
-          "genre": "Dance",
+          "title": "Police On My Back",
+          "artist": "The Clash",
+          "album": "Sandinista!",
+          "length": "3:17",
+          "genre": "Alternative",
           "loved": false,
           "plays": 43,
-          "added": "2017-04-04",
+          "added": "2012-09-23",
           "captured": "2026-12-04"
         },
         {
@@ -6140,17 +6195,6 @@
           "captured": "2026-12-04"
         },
         {
-          "title": "Enough To Believe",
-          "artist": "Bob Moses",
-          "album": "Battle Lines",
-          "length": "4:40",
-          "genre": "Dance & House",
-          "loved": false,
-          "plays": 41,
-          "added": "2026-04-18",
-          "captured": "2026-11-16"
-        },
-        {
           "title": "Cassette",
           "artist": "Crinkles",
           "album": "Soundtrack from a Box 21",
@@ -6159,6 +6203,17 @@
           "loved": true,
           "plays": 41,
           "added": "2021-01-19",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Enough To Believe",
+          "artist": "Bob Moses",
+          "album": "Battle Lines",
+          "length": "4:40",
+          "genre": "Dance & House",
+          "loved": false,
+          "plays": 41,
+          "added": "2026-04-18",
           "captured": "2026-11-16"
         },
         {
@@ -6217,6 +6272,17 @@
           "captured": "2026-12-04"
         },
         {
+          "title": "We Are the Lights",
+          "artist": "Varien & Mr FijiWiji",
+          "album": "We Are the Lights - Single",
+          "length": "4:06",
+          "genre": "Dance",
+          "loved": false,
+          "plays": 38,
+          "added": "2017-09-26",
+          "captured": "2026-12-04"
+        },
+        {
           "title": "Goodbye (2019 remaster)",
           "artist": "Ulrich Schnauss",
           "album": "Now Is a Timeless Present: A Retrospective",
@@ -6261,6 +6327,17 @@
           "captured": "2026-12-04"
         },
         {
+          "title": "Fade Away (feat. SPELLES)",
+          "artist": "Claptone",
+          "album": "Closer",
+          "length": "2:57",
+          "genre": "Electronic",
+          "loved": false,
+          "plays": 36,
+          "added": "2024-03-04",
+          "captured": "2026-12-04"
+        },
+        {
           "title": "Starry Night",
           "artist": "Peggy Gou",
           "album": "Moment - EP",
@@ -6283,14 +6360,14 @@
           "captured": "2026-12-04"
         },
         {
-          "title": "Surge",
-          "artist": "Crinkles",
-          "album": "Soundtrack from a Box 17",
-          "length": "4:34",
-          "genre": null,
-          "loved": true,
-          "plays": 35,
-          "added": "2021-01-19",
+          "title": "Is This Trance?",
+          "artist": "Yotto",
+          "album": "Is This Trance? - Single",
+          "length": "4:49",
+          "genre": "Dance",
+          "loved": false,
+          "plays": 36,
+          "added": "2019-12-09",
           "captured": "2026-12-04"
         },
         {
@@ -6302,6 +6379,39 @@
           "loved": false,
           "plays": 35,
           "added": "2025-10-14",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "At Least",
+          "artist": "Napkey",
+          "album": "At Least (Remixes) - EP",
+          "length": "2:48",
+          "genre": "Electronic",
+          "loved": true,
+          "plays": 35,
+          "added": "2019-08-29",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Lark",
+          "artist": "Direct",
+          "album": "Lark - Single",
+          "length": "4:11",
+          "genre": "Dance",
+          "loved": false,
+          "plays": 35,
+          "added": "2017-09-28",
+          "captured": "2026-11-16"
+        },
+        {
+          "title": "Surge",
+          "artist": "Crinkles",
+          "album": "Soundtrack from a Box 17",
+          "length": "4:34",
+          "genre": null,
+          "loved": true,
+          "plays": 35,
+          "added": "2021-01-19",
           "captured": "2026-12-04"
         },
         {
@@ -6404,6 +6514,17 @@
           "captured": "2026-12-04"
         },
         {
+          "title": "I Took A Pill In Ibiza (SeeB Remix)",
+          "artist": "Mike Posner",
+          "album": null,
+          "length": "3:20",
+          "genre": null,
+          "loved": false,
+          "plays": 33,
+          "added": "2016-09-17",
+          "captured": "2026-12-04"
+        },
+        {
           "title": "Black Wave",
           "artist": "K.Flay",
           "album": "Every Where Is Some Where",
@@ -6459,6 +6580,17 @@
           "captured": "2026-12-04"
         },
         {
+          "title": "Fiore & I",
+          "artist": "Fellini Félin",
+          "album": "Temporary Fiction - EP",
+          "length": "4:54",
+          "genre": "Electronic",
+          "loved": true,
+          "plays": 32,
+          "added": "2019-09-24",
+          "captured": "2026-12-04"
+        },
+        {
           "title": "Paradis (Reprise)",
           "artist": "Paradis",
           "album": "Recto Verso",
@@ -6470,14 +6602,47 @@
           "captured": "2026-12-04"
         },
         {
-          "title": "Mieux Que Tout",
-          "artist": "Paradis",
-          "album": "Recto Verso",
-          "length": "4:22",
+          "title": "Sherpa",
+          "artist": "Peter Murphy",
+          "album": "Silver Shade",
+          "length": "3:32",
+          "genre": "Alternative",
+          "loved": false,
+          "plays": 32,
+          "added": "2025-11-14",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Collie Man",
+          "artist": "Slightly Stoopid",
+          "album": "Everything You Need",
+          "length": "2:13",
+          "genre": "Rock",
+          "loved": true,
+          "plays": 32,
+          "added": "2019-09-20",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "In All the Wrong Places",
+          "artist": "Ulrich Schnauss",
+          "album": "A Strangely Isolated Place",
+          "length": "7:04",
           "genre": "Electronic",
+          "loved": false,
+          "plays": 31,
+          "added": "2017-11-03",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "All for You",
+          "artist": "Stick Figure",
+          "album": "World on Fire",
+          "length": "4:26",
+          "genre": "Reggae",
           "loved": true,
           "plays": 31,
-          "added": "2019-10-31",
+          "added": "2019-09-26",
           "captured": "2026-12-04"
         },
         {
@@ -6492,14 +6657,36 @@
           "captured": "2026-12-04"
         },
         {
-          "title": "In All the Wrong Places",
-          "artist": "Ulrich Schnauss",
-          "album": "A Strangely Isolated Place",
-          "length": "7:04",
+          "title": "Mieux Que Tout",
+          "artist": "Paradis",
+          "album": "Recto Verso",
+          "length": "4:22",
           "genre": "Electronic",
+          "loved": true,
+          "plays": 31,
+          "added": "2019-10-31",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Your Prime",
+          "artist": "Anderson .Paak",
+          "album": "Malibu",
+          "length": "3:57",
+          "genre": "R&B/Soul",
           "loved": false,
           "plays": 31,
-          "added": "2017-11-03",
+          "added": "2018-10-17",
+          "captured": "2026-12-04"
+        },
+        {
+          "title": "Sound & Color",
+          "artist": "Alabama Shakes",
+          "album": "Sound & Color",
+          "length": "3:02",
+          "genre": "R&B/Soul",
+          "loved": false,
+          "plays": 30,
+          "added": "2016-07-19",
           "captured": "2026-12-04"
         },
         {
